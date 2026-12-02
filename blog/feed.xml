@@ -6,7 +6,31 @@
   <atom:link href="https://www.rito0223.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>디스코드 서버 세팅·서버부스트·니트로·보안 정보 가이드</description>
   <language>ko</language>
-  <lastBuildDate>Sat, 28 Nov 2026 00:37:02 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 15:29:34 +0900</lastBuildDate>
+  <item>
+   <title>디스코드 사용법 완벽 가이드: 처음 시작부터 친구·서버·채팅·통화·설정까지 9단계</title>
+   <link>https://www.rito0223.com/blog/discord-usage-complete-guide/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-usage-complete-guide/</guid>
+   <category>디스코드 사용법</category>
+   <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드(디코)를 처음 쓰는 분을 위한 사용법 총정리예요. 설치·가입, 친구 추가, 서버 들어가기, 채팅, 통화, 화면공유, 알림, 프로필, 계정 보안까지 9단계 순서와 단계별 자세한 가이드 링크를 한 페이지에 모았어요.</description>
+  </item>
+  <item>
+   <title>디스코드 서버 나가기·삭제·양도하는 법: 소유권 이전, 되돌릴 수 있는지 (PC·모바일)</title>
+   <link>https://www.rito0223.com/blog/discord-server-leave-delete-transfer/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-server-leave-delete-transfer/</guid>
+   <category>운영 팁</category>
+   <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드(디코) 서버를 나가는 법, 내 서버를 삭제하는 법, 다른 사람에게 서버 주인을 넘기는 소유권 이전(양도)까지 PC·모바일 순서로 정리했어요. 서버 주인이 못 나가는 이유, 삭제한 서버 복구 여부, 다시 들어가는 법도 담았어요.</description>
+  </item>
+  <item>
+   <title>디스코드 탈퇴 방법: 계정 삭제·비활성화 차이, 14일 복구, 탈퇴 안 될 때 (PC·모바일)</title>
+   <link>https://www.rito0223.com/blog/discord-delete-account/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-delete-account/</guid>
+   <category>디스코드 사용법</category>
+   <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드(디코) 계정을 탈퇴하는 방법을 정리했어요. 계정 비활성화와 계정 삭제 차이, PC·모바일 삭제 순서, 신청 후 14일 안에 복구하는 법, ‘서버를 소유하고 있어요’ 때문에 탈퇴가 안 될 때 해결법과 탈퇴 전에 챙길 것까지 담았어요.</description>
+  </item>
   <item>
    <title>디스코드 서버 완벽 가이드: 만들기부터 채널·역할·봇·꾸미기·보안까지 9단계</title>
    <link>https://www.rito0223.com/blog/discord-server-complete-guide/</link>
