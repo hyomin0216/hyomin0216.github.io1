@@ -278,7 +278,7 @@ def breadcrumb(items):
 # ---------------------------------------------------------------- 글 페이지
 def render_post(p, posts):
     url = f"{SITE}/blog/{p['slug']}/"
-    title = f"{p['title']} | 리토(Rito0223)"
+    title = f"{p.get('seo_title') or p['title']} | Rito(리토)"
     extra = (f'<meta property="article:published_time" content="{iso(p["date"])}">\n'
              f'<meta property="article:modified_time" content="{iso(p["updated"])}">\n'
              f'<meta property="article:section" content="{esc(p["category"])}">\n')
@@ -375,7 +375,7 @@ def render_post(p, posts):
 # ---------------------------------------------------------------- 목록 페이지
 def render_index(posts):
     url = SITE + "/blog/"
-    title = "디스코드 가이드 블로그 | 리토(Rito0223)"
+    title = "디스코드 가이드 블로그 | Rito(리토)"
     desc = "디스코드 서버 만드는 법, 채널 꾸미기, 서버부스트, 니트로, 테러·사기 예방까지. 디스코드를 더 잘 쓰기 위한 정보를 정리합니다."
     graph = [
         {"@type": "Blog", "@id": url + "#blog", "name": "리토(Rito0223) 디스코드 가이드 블로그", "description": desc, "url": url,
