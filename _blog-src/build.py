@@ -635,7 +635,7 @@ Sitemap: https://www.rito0223.com/sitemap.xml
 def render_about():
     a = json.load(open(os.path.join(HERE, "about.json"), encoding="utf-8"))
     url = SITE + "/about/"
-    title = "리토(Rito0223) 소개 | 디스코드 리토"
+    title = "Rito(리토) 소개 | 디스코드 리토"
     body_html = render_blocks(a["content"], "about.json")
     toc = []
 
