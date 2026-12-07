@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>디스코드 역할 만들기와 권한 설정 | Rito(리토)</title>
-<meta name="description" content="디스코드(디코) 역할 만드는 법, 역할 색깔과 따로 표시하기, 역할 순서가 중요한 이유, 위험한 권한, 채널별 권한 설정, 역할 아이콘(부스트 레벨 2)까지 적었어요.">
+<meta name="description" content="디스코드 역할 만드는 법과 색깔·순서 정하기, 채널별 권한 설정을 한 번에 정리했어요. 주면 위험한 권한과 역할 아이콘도 담았어요.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Rito0223">
 <link rel="canonical" href="https://www.rito0223.com/blog/discord-role-permission/">
@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="리토 Rito0223">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="디스코드 역할 만들기와 권한 설정 | Rito(리토)">
-<meta property="og:description" content="디스코드(디코) 역할 만드는 법, 역할 색깔과 따로 표시하기, 역할 순서가 중요한 이유, 위험한 권한, 채널별 권한 설정, 역할 아이콘(부스트 레벨 2)까지 적었어요.">
+<meta property="og:description" content="디스코드 역할 만드는 법과 색깔·순서 정하기, 채널별 권한 설정을 한 번에 정리했어요. 주면 위험한 권한과 역할 아이콘도 담았어요.">
 <meta property="og:url" content="https://www.rito0223.com/blog/discord-role-permission/">
 <meta property="og:image" content="https://www.rito0223.com/images/brand/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="디스코드 역할 만들기와 권한 설정 | Rito(리토)">
-<meta name="twitter:description" content="디스코드(디코) 역할 만드는 법, 역할 색깔과 따로 표시하기, 역할 순서가 중요한 이유, 위험한 권한, 채널별 권한 설정, 역할 아이콘(부스트 레벨 2)까지 적었어요.">
+<meta name="twitter:description" content="디스코드 역할 만드는 법과 색깔·순서 정하기, 채널별 권한 설정을 한 번에 정리했어요. 주면 위험한 권한과 역할 아이콘도 담았어요.">
 <meta name="twitter:image" content="https://www.rito0223.com/images/brand/og-image.png">
 <meta name="keywords" content="디스코드 역할, 디스코드 권한, 디스코드 역할 만들기, 디스코드 권한 설정, 디코 역할, 디스코드 역할 색깔, 디스코드 채널 권한, 디스코드 역할 아이콘">
 <meta property="article:published_time" content="2026-11-11T00:00:00+09:00">
@@ -61,7 +61,7 @@
    "inLanguage": "ko-KR",
    "articleSection": "서버 세팅 가이드",
    "keywords": "디스코드 역할, 디스코드 권한, 디스코드 역할 만들기, 디스코드 권한 설정, 디코 역할, 디스코드 역할 색깔, 디스코드 채널 권한, 디스코드 역할 아이콘",
-   "wordCount": 1466,
+   "wordCount": 1529,
    "author": {
     "@id": "https://www.rito0223.com/#org"
    },
@@ -278,6 +278,7 @@
 <p>부스트 레벨을 올리는 방법은 <a href="/blog/how-to-boost-discord-server/">서버 부스트 하는 법</a>에, 부스트 문의는 <a href="/discord-server-boost/">디스코드 서버부스트</a>에 있어요.</p>
 <h2 id="역할은-몇-개까지-만들-수-있나요">역할은 몇 개까지 만들 수 있나요?</h2>
 <p>서버 하나에 최대 250개까지 만들 수 있어요. 많아 보여도 색깔 역할, 게임 역할, 알림 역할을 다 만들다 보면 금방 늘어나니 처음부터 꼭 필요한 것만 만드는 게 좋아요.</p>
+<p>멤버 별명을 정리하는 ‘별명 변경·관리’ 권한은 <a href="/blog/discord-nickname-change/">디스코드 닉네임 변경하는 법</a>에, 서버 세팅 전체 순서는 <a href="/blog/discord-server-complete-guide/">디스코드 서버 완벽 가이드</a>에 정리해 뒀어요.</p>
 <p>역할 등급 설계부터 봇으로 역할 자동 지급까지 한 번에 맞추고 싶다면 <a href="/discord-server-creation/">디스코드 서버제작</a>으로 맡기셔도 돼요.</p>
 </div>
 <section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드 역할은 어떻게 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>서버 설정 → 역할 → 역할 만들기에서 이름·색깔·권한을 정하고 저장하면 돼요. 멤버에게는 멤버 목록에서 이름을 우클릭해 역할을 체크하면 돼요.</p></details><details class="faq-item"><summary><span>봇이 역할을 못 줘요.</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>봇 역할이 주려는 역할보다 아래에 있어서 그래요. 서버 설정 → 역할에서 봇 역할을 위로 끌어 올리세요.</p></details><details class="faq-item"><summary><span>특정 역할만 채널을 보게 하려면 어떻게 해요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>채널 편집 → 권한에서 @everyone의 &#x27;채널 보기&#x27;를 거부(✗)로, 보여 줄 역할의 &#x27;채널 보기&#x27;를 허용(✓)으로 바꾸면 돼요.</p></details><details class="faq-item"><summary><span>디스코드 역할 아이콘은 어떻게 넣어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>서버 부스트 레벨 2부터 서버 설정 → 역할 → 표시에서 64×64, 256KB 이하 이미지를 올릴 수 있어요. 아직 PC에서만 설정할 수 있어요.</p></details><details class="faq-item"><summary><span>디스코드 역할은 몇 개까지 만들 수 있어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>서버 하나에 최대 250개까지 만들 수 있어요.</p></details></section>

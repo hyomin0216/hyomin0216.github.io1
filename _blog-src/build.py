@@ -297,7 +297,7 @@ def render_post(p, posts):
     ]
     if p["faq"]:
         graph.append(faq_schema(url, p["faq"]))
-    head = (head_meta(esc(title), esc(p["description"]), url, og_type="article", extra=extra)
+    head = (head_meta(esc(title), esc(p.get("meta_description") or p["description"]), url, og_type="article", extra=extra)
             + f'\n<link rel="stylesheet" href="/blog/blog.css?v={ASSET_V}">\n' + ld_json(graph))
 
     tldr = ""
@@ -376,7 +376,7 @@ def render_post(p, posts):
 def render_index(posts):
     url = SITE + "/blog/"
     title = "디스코드 가이드 블로그 | Rito(리토)"
-    desc = "디스코드 서버 만드는 법, 채널 꾸미기, 서버부스트, 니트로, 테러·사기 예방까지. 디스코드를 더 잘 쓰기 위한 정보를 정리합니다."
+    desc = "디스코드 사용법부터 오류 해결, 서버 만들기·꾸미기, 니트로·부스트까지. 디스코드를 처음 쓰는 사람도 따라 할 수 있게 정리한 가이드 모음이에요."
     graph = [
         {"@type": "Blog", "@id": url + "#blog", "name": "리토(Rito0223) 디스코드 가이드 블로그", "description": desc, "url": url,
          "inLanguage": "ko-KR", "publisher": {"@id": SITE + "/#org"},
@@ -656,7 +656,7 @@ def render_about():
         breadcrumb([("홈", SITE + "/"), ("리토 소개", url)]),
         faq_schema(url, faq_items),
     ]
-    head = (head_meta(esc(title), esc(a["description"]), url)
+    head = (head_meta(esc(title), esc(a.get("meta_description") or a["description"]), url)
             + f'\n<link rel="stylesheet" href="/blog/blog.css?v={ASSET_V}">\n' + ld_json(graph))
     tldr = ('<aside class="tldr" aria-label="핵심 요약"><p class="tldr-h">한눈에 보기</p><ul>'
             + "".join(f"<li>{md(t)}</li>" for t in a["tldr"]) + "</ul></aside>")

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>디스코드 초대 링크 만들기·만료 해결 | Rito(리토)</title>
-<meta name="description" content="디스코드(디코) 서버 초대 링크 만드는 법을 PC·모바일로 적었어요. 만료 기간·사용 횟수 설정, 만료 안 되는 링크 만드는 조건, 커스텀 초대 링크(discord.gg/내이름), 초대 링크가 안 될 때 확인할 것까지 담았어요.">
+<meta name="description" content="디스코드 초대 링크 만드는 법과 만료 안 되게 설정하는 법, 커스텀 링크(discord.gg/이름), 초대가 안 될 때 확인할 것까지 정리했어요.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Rito0223">
 <link rel="canonical" href="https://www.rito0223.com/blog/discord-invite-link/">
@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="리토 Rito0223">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="디스코드 초대 링크 만들기·만료 해결 | Rito(리토)">
-<meta property="og:description" content="디스코드(디코) 서버 초대 링크 만드는 법을 PC·모바일로 적었어요. 만료 기간·사용 횟수 설정, 만료 안 되는 링크 만드는 조건, 커스텀 초대 링크(discord.gg/내이름), 초대 링크가 안 될 때 확인할 것까지 담았어요.">
+<meta property="og:description" content="디스코드 초대 링크 만드는 법과 만료 안 되게 설정하는 법, 커스텀 링크(discord.gg/이름), 초대가 안 될 때 확인할 것까지 정리했어요.">
 <meta property="og:url" content="https://www.rito0223.com/blog/discord-invite-link/">
 <meta property="og:image" content="https://www.rito0223.com/images/brand/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="디스코드 초대 링크 만들기·만료 해결 | Rito(리토)">
-<meta name="twitter:description" content="디스코드(디코) 서버 초대 링크 만드는 법을 PC·모바일로 적었어요. 만료 기간·사용 횟수 설정, 만료 안 되는 링크 만드는 조건, 커스텀 초대 링크(discord.gg/내이름), 초대 링크가 안 될 때 확인할 것까지 담았어요.">
+<meta name="twitter:description" content="디스코드 초대 링크 만드는 법과 만료 안 되게 설정하는 법, 커스텀 링크(discord.gg/이름), 초대가 안 될 때 확인할 것까지 정리했어요.">
 <meta name="twitter:image" content="https://www.rito0223.com/images/brand/og-image.png">
 <meta name="keywords" content="디스코드 초대 링크, 디스코드 링크, 디스코드 초대, 디스코드 서버 초대, 디코 초대 링크, 디스코드 초대 링크 만료, 디스코드 커스텀 초대 링크, 디스코드 초대 링크 안됨">
 <meta property="article:published_time" content="2026-11-10T00:00:00+09:00">
@@ -61,7 +61,7 @@
    "inLanguage": "ko-KR",
    "articleSection": "서버 세팅 가이드",
    "keywords": "디스코드 초대 링크, 디스코드 링크, 디스코드 초대, 디스코드 서버 초대, 디코 초대 링크, 디스코드 초대 링크 만료, 디스코드 커스텀 초대 링크, 디스코드 초대 링크 안됨",
-   "wordCount": 1305,
+   "wordCount": 1369,
    "author": {
     "@id": "https://www.rito0223.com/#org"
    },
@@ -277,6 +277,7 @@
 <ul><li><strong>만료</strong>: 기간이 지났어요. 새로 만들면 돼요</li><li><strong>사용 횟수 다 참</strong>: 정해 둔 횟수만큼 이미 들어왔어요</li><li><strong>삭제됨</strong>: 관리자가 서버 설정 → 초대에서 지웠어요. 지운 링크는 같은 주소로 다시 못 살려요</li><li><strong>초대 일시 중지</strong>: 관리자가 서버 초대를 잠깐 막아 둔 상태예요</li><li><strong>차단됨</strong>: 들어가려는 사람이 그 서버에서 차단당했으면 링크가 맞아도 못 들어가요</li><li><strong>서버 수 꽉 참</strong>: 들어가려는 사람이 이미 서버 100개(니트로는 200개)에 들어가 있어요</li></ul>
 <blockquote><p>초대 링크를 아무나 만들 수 있게 열어 두면, 모르는 사람이 링크를 퍼뜨려 테러 계정이 몰려올 수 있어요. 초대 만들기 권한은 운영진만 갖게 해 두는 게 안전해요. (<a href="/blog/discord-server-raid-protection/">서버 테러 막는 보안 설정</a>)</p></blockquote>
 <h2 id="초대받은-사람이-잘-정착하게-하려면">초대받은 사람이 잘 정착하게 하려면?</h2>
+<p>‘초대가 유효하지 않아요’ 말고 다른 오류가 뜬다면 <a href="/blog/discord-error-guide/">디스코드 오류 총정리</a>를, 서버를 정리하거나 넘기려면 <a href="/blog/discord-server-leave-delete-transfer/">서버 나가기·삭제·양도하는 법</a>을 보세요.</p>
 <p>링크로 들어온 사람이 첫 화면에서 길을 잃으면 바로 나가요. 규칙 채널, 공지, 역할 받기 채널이 눈에 잘 띄게 정리돼 있으면 남는 사람이 확 늘어요. 처음부터 구조를 잡기 어렵다면 <a href="/discord-server-creation/">디스코드 서버제작</a>으로 한 번에 맡기셔도 돼요.</p>
 </div>
 <section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드 초대 링크는 어떻게 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>채널 이름 옆 사람 모양 아이콘(초대 만들기)을 누르거나, 서버 이름 메뉴에서 초대하기를 누르면 링크가 만들어져요.</p></details><details class="faq-item"><summary><span>디스코드 초대 링크는 며칠 뒤에 만료돼요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>기본은 7일이에요. 초대 링크 편집에서 30분부터 최대 30일까지 바꿀 수 있어요.</p></details><details class="faq-item"><summary><span>만료 안 되는 초대 링크는 어떻게 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>서버를 커뮤니티 서버로 바꾸면 만료 기간에서 &#x27;만료 없음&#x27;을 고를 수 있어요. 일반 서버는 최대 30일까지예요.</p></details><details class="faq-item"><summary><span>discord.gg/서버이름 같은 링크는 어떻게 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>커스텀 초대 링크는 서버 부스트 레벨 3(부스트 14개)부터 쓸 수 있어요. 서버 설정에서 원하는 주소를 정하면 돼요.</p></details><details class="faq-item"><summary><span>초대 링크가 유효하지 않다고 나와요.</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>링크가 만료됐거나, 사용 횟수가 다 찼거나, 관리자가 삭제·일시 중지했을 수 있어요. 들어가려는 사람이 그 서버에서 차단됐거나 서버 100개가 꽉 찬 경우에도 못 들어가요.</p></details></section>

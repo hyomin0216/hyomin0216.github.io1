@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>디스코드 서버 테러 예방과 대응법 | Rito(리토)</title>
-<meta name="description" content="디스코드 서버 테러(레이드·관리자 계정 탈취·악성 봇)가 어떻게 일어나는지, 미리 막는 설정 8가지와 테러가 터졌을 때 바로 해야 할 대응 순서를 정리했어요.">
+<meta name="description" content="디스코드 서버 테러를 미리 막는 설정 8가지와 터졌을 때 바로 할 대응 순서를 정리했어요. 레이드·운영진 계정 탈취·악성 봇 유형까지.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Rito0223">
 <link rel="canonical" href="https://www.rito0223.com/blog/discord-server-raid-protection/">
@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="리토 Rito0223">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="디스코드 서버 테러 예방과 대응법 | Rito(리토)">
-<meta property="og:description" content="디스코드 서버 테러(레이드·관리자 계정 탈취·악성 봇)가 어떻게 일어나는지, 미리 막는 설정 8가지와 테러가 터졌을 때 바로 해야 할 대응 순서를 정리했어요.">
+<meta property="og:description" content="디스코드 서버 테러를 미리 막는 설정 8가지와 터졌을 때 바로 할 대응 순서를 정리했어요. 레이드·운영진 계정 탈취·악성 봇 유형까지.">
 <meta property="og:url" content="https://www.rito0223.com/blog/discord-server-raid-protection/">
 <meta property="og:image" content="https://www.rito0223.com/images/brand/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -33,7 +33,7 @@
 <meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="디스코드 서버 테러 예방과 대응법 | Rito(리토)">
-<meta name="twitter:description" content="디스코드 서버 테러(레이드·관리자 계정 탈취·악성 봇)가 어떻게 일어나는지, 미리 막는 설정 8가지와 테러가 터졌을 때 바로 해야 할 대응 순서를 정리했어요.">
+<meta name="twitter:description" content="디스코드 서버 테러를 미리 막는 설정 8가지와 터졌을 때 바로 할 대응 순서를 정리했어요. 레이드·운영진 계정 탈취·악성 봇 유형까지.">
 <meta name="twitter:image" content="https://www.rito0223.com/images/brand/og-image.png">
 <meta name="keywords" content="디스코드 서버 테러, 디스코드 레이드, 디스코드 테러 방지, 디스코드 보안 설정">
 <meta property="article:published_time" content="2026-10-10T00:00:00+09:00">
@@ -61,7 +61,7 @@
    "inLanguage": "ko-KR",
    "articleSection": "운영 팁",
    "keywords": "디스코드 서버 테러, 디스코드 레이드, 디스코드 테러 방지, 디스코드 보안 설정",
-   "wordCount": 2103,
+   "wordCount": 2163,
    "author": {
     "@id": "https://www.rito0223.com/#org"
    },
@@ -277,6 +277,7 @@
 <ol><li><strong>더 들어오지 못하게 막기</strong>: 보안 조치에서 <strong>초대 일시 중지</strong>를 켜고, 필요하면 멤버 간 <strong>DM 일시 중지</strong>도 켜세요.</li><li><strong>채팅 잠그기</strong>: 피해 채널에 슬로우모드를 걸거나, @everyone의 메시지 보내기 권한을 잠시 꺼서 도배를 멈추세요.</li><li><strong>원인 차단하기</strong>: 레이드 계정은 추방·차단하고, 탈취가 의심되는 운영진 계정과 봇은 <strong>역할부터 회수</strong>하세요.</li><li><strong>계정 복구하기</strong>: 탈취된 계정은 비밀번호 변경, 2단계 인증 재설정, 모든 기기에서 로그아웃을 진행하세요.</li><li><strong>피해 확인 후 복구하기</strong>: 감사 로그와 로그 채널로 지워진 채널·역할을 확인하고, 템플릿이나 기록을 보고 다시 만드세요.</li><li><strong>신고하기</strong>: 커뮤니티 서버라면 서버 메뉴의 <strong>레이드 신고</strong>로, 그 외에는 디스코드 고객센터로 신고하세요.</li></ol>
 <h2 id="마무리">마무리</h2>
 <p>서버 테러는 <strong>권한 정리 + 2단계 인증 + 인증 구조 + 로그</strong>만 갖춰도 대부분 막거나 피해를 크게 줄일 수 있어요. 문제는 이 설정들이 여기저기 흩어져 있고, 봇 권한과 역할 순서까지 맞추려면 시간이 꽤 든다는 점이에요.</p>
+<p>서버 세팅 전체 순서는 <a href="/blog/discord-server-complete-guide/">디스코드 서버 완벽 가이드</a>에, 털린 서버를 정리하거나 넘겨야 할 때는 <a href="/blog/discord-server-leave-delete-transfer/">서버 나가기·삭제·양도하는 법</a>에 정리해 뒀어요.</p>
 <p>처음부터 안전하게 세팅하고 싶다면 <a href="/discord-server-creation/">디스코드 서버제작</a>을, 서버를 처음 만드는 중이라면 <a href="/blog/how-to-make-discord-server/">디스코드 서버 만드는 법</a> 글도 함께 확인해 보세요.</p>
 </div>
 <section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드 서버 테러를 당하면 삭제된 채널이나 메시지를 되살릴 수 있나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>디스코드에는 삭제된 채널·메시지를 되돌리는 기능이 없어요. 서버 템플릿으로 채널·역할 구조를 미리 저장해 두면 구조는 빠르게 복구할 수 있지만, 메시지는 복구되지 않아요.</p></details><details class="faq-item"><summary><span>레이드 보호(CAPTCHA) 기능은 모든 서버에서 쓸 수 있나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>디스코드 공식 안내에 따르면 레이드 보호 알림은 커뮤니티 서버를 중심으로 순차 적용되고 있어요. 서버 설정의 안전 설정 메뉴에서 사용할 수 있는지 확인해 보세요.</p></details><details class="faq-item"><summary><span>봇에 관리자 권한을 주면 안 되나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>봇이 해킹되거나 악성 업데이트가 되면 관리자 권한으로 서버 전체가 망가질 수 있어요. 봇에는 기능에 필요한 권한만 주는 게 안전해요.</p></details><details class="faq-item"><summary><span>테러 방지 세팅을 대신 맡길 수 있나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>네. Rito0223 프리미엄 서버제작에는 테러 방지봇과 모든 행동을 기록하는 로그 채널 세팅이 포함돼 있어요.</p></details></section>
