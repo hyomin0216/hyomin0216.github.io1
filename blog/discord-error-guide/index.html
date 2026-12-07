@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>디스코드 오류 총정리: 증상별 해결법과 오류 메시지 뜻 (안 켜짐·로그인·메시지·음성·화면공유) | 리토(Rito0223)</title>
+<meta name="description" content="디스코드(디코) 오류를 증상별로 정리했어요. 앱이 안 켜질 때, 로그인이 안 될 때, 메시지 전송 실패, RTC 연결 중·경로 없음, 마이크·소리, 화면공유 검은 화면까지 원인과 해결 순서, 자주 뜨는 오류 메시지 뜻, 디스코드 서버 장애 확인법을 한 페이지에 모았어요.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Rito0223">
+<link rel="canonical" href="https://www.rito0223.com/blog/discord-error-guide/">
+<link rel="alternate" hreflang="ko" href="https://www.rito0223.com/blog/discord-error-guide/">
+<link rel="alternate" hreflang="x-default" href="https://www.rito0223.com/blog/discord-error-guide/">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="https://www.rito0223.com/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="https://www.rito0223.com/images/brand/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://www.rito0223.com/images/brand/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://www.rito0223.com/images/brand/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.rito0223.com/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="https://www.rito0223.com/site.webmanifest">
+<meta name="application-name" content="리토 Rito0223">
+<meta name="apple-mobile-web-app-title" content="리토">
+<link rel="alternate" type="application/rss+xml" title="Rito0223 블로그" href="https://www.rito0223.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="리토 Rito0223">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="디스코드 오류 총정리: 증상별 해결법과 오류 메시지 뜻 (안 켜짐·로그인·메시지·음성·화면공유) | 리토(Rito0223)">
+<meta property="og:description" content="디스코드(디코) 오류를 증상별로 정리했어요. 앱이 안 켜질 때, 로그인이 안 될 때, 메시지 전송 실패, RTC 연결 중·경로 없음, 마이크·소리, 화면공유 검은 화면까지 원인과 해결 순서, 자주 뜨는 오류 메시지 뜻, 디스코드 서버 장애 확인법을 한 페이지에 모았어요.">
+<meta property="og:url" content="https://www.rito0223.com/blog/discord-error-guide/">
+<meta property="og:image" content="https://www.rito0223.com/images/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="디스코드 오류 총정리: 증상별 해결법과 오류 메시지 뜻 (안 켜짐·로그인·메시지·음성·화면공유) | 리토(Rito0223)">
+<meta name="twitter:description" content="디스코드(디코) 오류를 증상별로 정리했어요. 앱이 안 켜질 때, 로그인이 안 될 때, 메시지 전송 실패, RTC 연결 중·경로 없음, 마이크·소리, 화면공유 검은 화면까지 원인과 해결 순서, 자주 뜨는 오류 메시지 뜻, 디스코드 서버 장애 확인법을 한 페이지에 모았어요.">
+<meta name="twitter:image" content="https://www.rito0223.com/images/brand/og-image.png">
+<meta name="keywords" content="디스코드 오류, 디스코드 에러, 디스코드 안됨, 디코 오류, 디스코드 오류 해결, 디스코드 메시지 전송 실패, 디스코드 서버 장애, 디스코드 오류 메시지">
+<meta property="article:published_time" content="2026-12-05T00:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-05T00:00:00+09:00">
+<meta property="article:section" content="디스코드 사용법">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="/blog/blog.css?v=19c60af3">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://www.rito0223.com/blog/discord-error-guide/#article",
+   "headline": "디스코드 오류 총정리: 증상별 해결법과 오류 메시지 뜻 (안 켜짐·로그인·메시지·음성·화면공유)",
+   "description": "디스코드(디코) 오류를 증상별로 정리했어요. 앱이 안 켜질 때, 로그인이 안 될 때, 메시지 전송 실패, RTC 연결 중·경로 없음, 마이크·소리, 화면공유 검은 화면까지 원인과 해결 순서, 자주 뜨는 오류 메시지 뜻, 디스코드 서버 장애 확인법을 한 페이지에 모았어요.",
+   "image": "https://www.rito0223.com/images/brand/og-image.png",
+   "url": "https://www.rito0223.com/blog/discord-error-guide/",
+   "mainEntityOfPage": "https://www.rito0223.com/blog/discord-error-guide/",
+   "datePublished": "2026-12-05T00:00:00+09:00",
+   "dateModified": "2026-12-05T00:00:00+09:00",
+   "inLanguage": "ko-KR",
+   "articleSection": "디스코드 사용법",
+   "keywords": "디스코드 오류, 디스코드 에러, 디스코드 안됨, 디코 오류, 디스코드 오류 해결, 디스코드 메시지 전송 실패, 디스코드 서버 장애, 디스코드 오류 메시지",
+   "wordCount": 2029,
+   "author": {
+    "@id": "https://www.rito0223.com/#org"
+   },
+   "publisher": {
+    "@id": "https://www.rito0223.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.rito0223.com/blog/#blog"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".post h1",
+     ".tldr"
+    ]
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.rito0223.com/#org",
+   "name": "리토",
+   "alternateName": [
+    "Rito0223",
+    "리토 디스코드",
+    "디스코드 리토",
+    "Rito"
+   ],
+   "url": "https://www.rito0223.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.rito0223.com/images/brand/logo-square.png",
+    "width": 1080,
+    "height": 1080
+   },
+   "image": "https://www.rito0223.com/images/brand/og-image.png",
+   "description": "디스코드 서버제작(4,000원~), 디스코드 니트로·니트로 베이직, 디스코드 서버부스트(레벨 1·2·3)를 판매·대행하는 한국 서비스. 번개장터 기준 누적 판매 450건·후기 300건 이상.",
+   "areaServed": {
+    "@type": "Country",
+    "name": "대한민국"
+   },
+   "knowsAbout": [
+    "디스코드 서버제작",
+    "디스코드 서버 세팅",
+    "디스코드 니트로",
+    "디스코드 니트로 베이직",
+    "디스코드 서버부스트",
+    "디스코드 봇 세팅",
+    "Discord"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "url": "https://pf.kakao.com/_mSqYxj/chat",
+    "availableLanguage": [
+     "ko"
+    ]
+   },
+   "sameAs": [
+    "https://pf.kakao.com/_mSqYxj",
+    "https://m.bunjang.co.kr/shops/78481327/products"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "홈",
+     "item": "https://www.rito0223.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "블로그",
+     "item": "https://www.rito0223.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "디스코드 오류 총정리: 증상별 해결법과 오류 메시지 뜻 (안 켜짐·로그인·메시지·음성·화면공유)",
+     "item": "https://www.rito0223.com/blog/discord-error-guide/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.rito0223.com/blog/discord-error-guide/#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "디스코드가 안 될 때 디스코드 문제인지 어떻게 알아요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "discordstatus.com에서 디스코드 서비스 상태를 확인하세요. 장애가 표시돼 있다면 내 기기 문제가 아니라서 기다리는 수밖에 없어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 오류가 나면 뭐부터 해야 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "트레이 아이콘에서 디스코드를 완전히 종료하고 다시 켜고, VPN을 끄고, 앱을 업데이트해 보세요. 그래도 안 되면 증상별 해결법으로 넘어가면 돼요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 메시지를 전송할 수 없다고 나와요.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "상대와 같은 서버에 있지 않거나, 상대가 친구에게만 DM을 받도록 설정했거나, 나를 차단했을 때 나와요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 RTC 연결 중에서 안 넘어가요.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "내 PC와 음성 서버가 연결되지 못한 상태예요. VPN을 끄고, 방화벽에서 디스코드를 허용하고, 공유기를 재시작해 보세요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 JavaScript error 오류는 어떻게 고쳐요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PC 앱 설치 파일이 손상돼서 나는 오류예요. 디스코드를 지우고 남은 디스코드 폴더까지 삭제한 뒤 새로 설치하면 대부분 해결돼요."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="/analytics.js" async></script>
+<script src="/popup.js?v=20261124" defer></script>
+</head>
+<body>
+<div id="pageLoader" class="pl" role="status" aria-live="polite">
+<div class="pl-box"><img src="https://www.rito0223.com/images/brand/logo-rito.png" alt="" width="112" height="48"><span class="pl-ring" aria-hidden="true"></span><p>불러오는 중…</p></div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('pageLoader'), done = false;
+  var t = setTimeout(function () { if (!done) el.classList.add('show'); }, 350);
+  function hide() {
+    if (done) return; done = true; clearTimeout(t);
+    el.classList.add('hide');
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 400);
+  }
+  if (document.readyState === 'complete') hide();
+  else { window.addEventListener('load', hide); setTimeout(hide, 8000); }
+})();
+</script>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="hd">
+<div class="hd-in">
+<a class="brand" href="/" aria-label="Rito0223 홈"><span class="brand-logo"><img src="/images/brand/logo-rito.png" alt="리토 Rito0223" width="70" height="30" onerror="this.parentNode.outerHTML='<span class=&quot;brand-txt&quot;>Rito0223</span>'"></span></a>
+<nav class="hd-nav" id="hdNav" aria-label="주요 메뉴">
+<a href="/#products">상품</a>
+<a href="/#guide">부스트 가이드</a>
+<a href="/#why">진행 방식</a>
+<a href="/#faq">자주 묻는 질문</a>
+<a href="/blog/" aria-current="page">블로그</a>
+</nav>
+<div class="hd-right">
+<div class="ask">
+<button type="button" id="askBtn" aria-expanded="false" aria-controls="askMenu">문의하기<svg class="ask-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="ask-menu ask-duo" id="askMenu" role="menu" aria-label="문의 방법" hidden>
+<a role="menuitem" class="ask-pill" href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"></path><path d="M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"></path><path d="M5 13v7h14v-7"></path></svg>번개장터 상점</a>
+<a role="menuitem" class="ask-pill" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a>
+</div>
+</div>
+<button type="button" class="hd-burger" id="hdBurger" aria-controls="hdNav" aria-expanded="false" aria-label="메뉴 열기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="hb1" d="M4 7h16"></path><path class="hb2" d="M4 12h16"></path><path class="hb3" d="M4 17h16"></path></svg></button>
+</div>
+</div>
+</header>
+<main id="main">
+<div class="bl-wrap">
+<div class="post-layout">
+<article class="post">
+<nav class="crumb" aria-label="현재 위치"><a href="/">홈</a><svg class="ico" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg><a href="/blog/">블로그</a><svg class="ico" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg><span class="cur">디스코드 사용법</span></nav>
+<span class="chip">디스코드 사용법</span>
+<h1>디스코드 오류 총정리: 증상별 해결법과 오류 메시지 뜻 (안 켜짐·로그인·메시지·음성·화면공유)</h1>
+<p class="lead">디스코드(디코) 오류를 증상별로 정리했어요. 앱이 안 켜질 때, 로그인이 안 될 때, 메시지 전송 실패, RTC 연결 중·경로 없음, 마이크·소리, 화면공유 검은 화면까지 원인과 해결 순서, 자주 뜨는 오류 메시지 뜻, 디스코드 서버 장애 확인법을 한 페이지에 모았어요.</p>
+<p class="meta"><time datetime="2026-12-05T00:00:00+09:00">2026년 12월 5일</time> 작성<span>· 리토(Rito0223)</span></p>
+<aside class="tldr" aria-label="핵심 요약"><p class="tldr-h">핵심 요약</p><ul><li>디스코드 오류는 앱 실행, 로그인, 메시지, 음성, 마이크·소리, 화면공유 여섯 갈래로 나뉘어요. 내 증상부터 고르세요.</li><li>나만 안 되는 건지부터 확인하세요. 디스코드 자체 장애라면 discordstatus.com에 표시되고, 기다리는 것 말고는 방법이 없어요.</li><li>대부분은 완전히 종료 후 다시 켜기 → 인터넷·VPN 확인 → 캐시 삭제 → 재설치 순서로 해결돼요.</li><li>증상마다 자세한 해결법 글을 따로 써 뒀어요. 이 글은 증상에서 해결법으로 가는 지도예요.</li></ul></aside>
+<div class="post-body">
+<p>디스코드가 갑자기 안 될 때 제일 답답한 건 “이게 내 문제인지, 디스코드 문제인지” 모른다는 거예요. 재설치까지 했는데 알고 보니 디스코드 서버 장애였던 경우도 많아요.</p>
+<p>그래서 이 글은 순서가 중요해요. 먼저 나만 안 되는지 확인하고, 그다음 증상을 골라 해결법으로 넘어가세요.</p>
+<figure class="dg"><svg class="dg-w" viewBox="0 0 720 262" role="img" aria-label="디스코드 오류를 증상별로 나눈 그림"><defs><marker id="dgA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="dg-ah"/></marker></defs><rect class="dg-box dg-on" x="230" y="10" width="260" height="56" rx="14"/><text class="dg-t-on" x="248" y="44.0">어디서 막혔나요?</text><line class="dg-ln" x1="360" y1="66" x2="360" y2="82"/><line class="dg-ln" x1="122" y1="82" x2="598" y2="82"/><line class="dg-ln" x1="122" y1="82" x2="122" y2="94" marker-end="url(#dgA)"/><rect class="dg-box" x="12" y="96" width="220" height="70" rx="14"/><text class="dg-t" x="30" y="127.0">앱이 안 켜져요</text><text class="dg-s" x="30" y="147.0">무한 로딩·업데이트 실패</text><line class="dg-ln" x1="360" y1="82" x2="360" y2="94" marker-end="url(#dgA)"/><rect class="dg-box" x="250" y="96" width="220" height="70" rx="14"/><text class="dg-t" x="268" y="127.0">로그인이 안 돼요</text><text class="dg-s" x="268" y="147.0">인증·비밀번호·QR</text><line class="dg-ln" x1="598" y1="82" x2="598" y2="94" marker-end="url(#dgA)"/><rect class="dg-box" x="488" y="96" width="220" height="70" rx="14"/><text class="dg-t" x="506" y="127.0">메시지가 안 가요</text><text class="dg-s" x="506" y="147.0">전송 실패·속도 제한</text><rect class="dg-box" x="12" y="182" width="220" height="70" rx="14"/><text class="dg-t" x="30" y="213.0">음성에 못 들어가요</text><text class="dg-s" x="30" y="233.0">RTC 연결 중·경로 없음</text><rect class="dg-box" x="250" y="182" width="220" height="70" rx="14"/><text class="dg-t" x="268" y="213.0">마이크·소리 문제</text><text class="dg-s" x="268" y="233.0">내 목소리·상대 소리</text><rect class="dg-box" x="488" y="182" width="220" height="70" rx="14"/><text class="dg-t" x="506" y="213.0">화면공유·방송</text><text class="dg-s" x="506" y="233.0">검은 화면·소리 없음</text></svg><svg class="dg-n" viewBox="0 0 360 534" role="img" aria-label="디스코드 오류를 증상별로 나눈 그림"><defs><marker id="dgA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="dg-ah"/></marker></defs><rect class="dg-box dg-on" x="8" y="8" width="344" height="62" rx="14"/><text class="dg-t-on" x="26" y="45.0">어디서 막혔나요?</text><line class="dg-ln" x1="180.0" y1="71" x2="180.0" y2="83" marker-end="url(#dgA)"/><rect class="dg-box" x="8" y="84" width="344" height="62" rx="14"/><text class="dg-t" x="26" y="111.0">앱이 안 켜져요</text><text class="dg-s" x="26" y="131.0">무한 로딩·업데이트 실패</text><line class="dg-ln" x1="180.0" y1="147" x2="180.0" y2="159" marker-end="url(#dgA)"/><rect class="dg-box" x="8" y="160" width="344" height="62" rx="14"/><text class="dg-t" x="26" y="187.0">로그인이 안 돼요</text><text class="dg-s" x="26" y="207.0">인증·비밀번호·QR</text><line class="dg-ln" x1="180.0" y1="223" x2="180.0" y2="235" marker-end="url(#dgA)"/><rect class="dg-box" x="8" y="236" width="344" height="62" rx="14"/><text class="dg-t" x="26" y="263.0">메시지가 안 가요</text><text class="dg-s" x="26" y="283.0">전송 실패·속도 제한</text><line class="dg-ln" x1="180.0" y1="299" x2="180.0" y2="311" marker-end="url(#dgA)"/><rect class="dg-box" x="8" y="312" width="344" height="62" rx="14"/><text class="dg-t" x="26" y="339.0">음성에 못 들어가요</text><text class="dg-s" x="26" y="359.0">RTC 연결 중·경로 없음</text><line class="dg-ln" x1="180.0" y1="375" x2="180.0" y2="387" marker-end="url(#dgA)"/><rect class="dg-box" x="8" y="388" width="344" height="62" rx="14"/><text class="dg-t" x="26" y="415.0">마이크·소리 문제</text><text class="dg-s" x="26" y="435.0">내 목소리·상대 소리</text><line class="dg-ln" x1="180.0" y1="451" x2="180.0" y2="463" marker-end="url(#dgA)"/><rect class="dg-box" x="8" y="464" width="344" height="62" rx="14"/><text class="dg-t" x="26" y="491.0">화면공유·방송</text><text class="dg-s" x="26" y="511.0">검은 화면·소리 없음</text></svg><figcaption>디스코드 오류는 대부분 이 여섯 갈래 중 하나예요. 내 증상부터 고르면 해결법이 훨씬 빨리 나와요.</figcaption></figure>
+<h2 id="먼저-나만-안-되는-건가요">먼저, 나만 안 되는 건가요?</h2>
+<ul><li><strong>디스코드 상태 페이지</strong>: discordstatus.com에서 메시지·음성·API 상태를 보여 줘요. 빨간색이나 주황색이면 디스코드 쪽 문제예요</li><li><strong>친구에게 물어보기</strong>: 같은 서버 친구도 안 된다면 장애일 가능성이 커요</li><li><strong>다른 기기로 열어 보기</strong>: 휴대폰이나 웹 브라우저에서는 되는데 PC 앱만 안 된다면, PC 쪽 문제예요</li></ul>
+<p>디스코드 장애라면 앱을 지우거나 설정을 바꿔도 소용없어요. 보통 몇십 분에서 몇 시간 안에 풀리니 기다리는 게 답이에요.</p>
+<h2 id="어떤-오류든-먼저-해-볼-세-가지">어떤 오류든 먼저 해 볼 세 가지</h2>
+<ol><li><strong>완전히 종료하고 다시 켜기</strong>: 창을 닫는 것만으론 안 꺼져요. 작업 표시줄 트레이의 디스코드 아이콘을 우클릭해 ‘종료’를 누르세요.</li><li><strong>인터넷·VPN 확인</strong>: VPN이나 프록시를 쓰고 있다면 끄고 다시 시도해 보세요. 와이파이를 바꿔 보는 것도 방법이에요.</li><li><strong>앱 업데이트</strong>: 휴대폰은 스토어에서 업데이트, PC는 재시작하면 자동으로 업데이트돼요.</li></ol>
+<h2 id="1-앱이-안-켜져요">1. 앱이 안 켜져요</h2>
+<p>회색 화면, 무한 로딩, ‘업데이트 실패’가 반복되는 경우예요. 캐시 폴더를 지우고, 그래도 안 되면 남은 파일까지 지운 뒤 재설치하면 대부분 해결돼요.</p>
+<ul><li><a href="/blog/discord-not-opening-fix/">디스코드 안 켜질 때·업데이트 실패·렉 해결법</a></li></ul>
+<h2 id="2-로그인이-안-돼요">2. 로그인이 안 돼요</h2>
+<ul><li><strong>비밀번호가 틀렸다고 나와요</strong>: 로그인 화면의 ‘비밀번호를 잊으셨나요?’로 재설정하세요</li><li><strong>인증 코드를 계속 달래요</strong>: 새 기기나 새 장소에서 로그인하면 이메일 인증을 요구해요. 가입한 메일함(스팸함까지)을 확인하세요</li><li><strong>2단계 인증 코드를 못 받아요</strong>: 인증 앱을 지웠다면 백업 코드를 쓰세요</li><li><strong>QR 로그인이 안 돼요</strong>: 휴대폰 앱으로 찍어야 해요. 일반 카메라 앱으로는 안 돼요</li></ul>
+<ul><li><a href="/blog/discord-web-login-download/">디스코드 웹 로그인·다운로드</a></li><li><a href="/blog/discord-account-security/">디스코드 계정 보안</a>: 비밀번호 변경, 해킹당했을 때</li></ul>
+<h2 id="3-메시지가-안-가요">3. 메시지가 안 가요</h2>
+<ul><li><strong>DM이 ‘전송할 수 없다’고 나와요</strong>: 상대와 같은 서버에 있지 않거나, 상대가 친구에게만 DM을 받도록 설정했거나, 나를 차단했을 때 떠요</li><li><strong>채널에 글이 안 써져요</strong>: 그 채널에 내 역할의 메시지 보내기 권한이 없거나, 아직 서버 인증을 안 했을 수 있어요. 공지·규칙 채널을 확인하세요</li><li><strong>‘속도 제한’이 떠요</strong>: 짧은 시간에 메시지를 많이 보내면 잠깐 막혀요. 슬로우 모드가 걸린 채널이라면 정해진 시간마다 한 번만 쓸 수 있어요</li><li><strong>사진·파일이 안 올라가요</strong>: 용량 제한에 걸렸을 가능성이 커요. (<a href="/blog/discord-photo-file-upload/">사진·파일 보내는 법</a>)</li></ul>
+<ul><li><a href="/blog/discord-chat-basics/">디스코드 채팅 기초</a>: 메시지 요청함과 DM 설정</li><li><a href="/blog/discord-block-ignore/">차단·무시</a>: 차단당했을 때 보이는 모습</li></ul>
+<h2 id="4-음성-채널에-못-들어가요">4. 음성 채널에 못 들어가요</h2>
+<p>‘RTC 연결 중’, ‘경로 없음’, ‘ICE 확인 중’에서 멈추는 경우예요. 모두 내 PC와 디스코드 음성 서버가 연결되지 못했다는 뜻이고, 원인은 대부분 VPN, 방화벽, 공유기예요.</p>
+<ul><li><a href="/blog/discord-rtc-connecting-fix/">디스코드 RTC 연결 중 해결법</a>: 경로 없음·ICE 확인 중까지</li></ul>
+<h2 id="5-마이크소리가-안-돼요">5. 마이크·소리가 안 돼요</h2>
+<p>음성 채널엔 들어갔는데 내 목소리가 안 가거나 상대 소리가 안 들리는 경우예요. 디스코드 음성 설정에서 입력·출력 장치가 맞게 골라져 있는지부터 보세요. 윈도우 마이크 권한이 꺼져 있는 경우도 많아요.</p>
+<ul><li><a href="/blog/discord-mic-sound-fix/">디스코드 마이크·소리 안 될 때</a></li></ul>
+<h2 id="6-화면공유방송이-이상해요">6. 화면공유·방송이 이상해요</h2>
+<ul><li><strong>보는 사람에게 검은 화면만 보여요</strong>: 하드웨어 가속 설정이나 관리자 권한 문제인 경우가 많아요. (<a href="/blog/discord-screen-share/">화면공유 하는 법</a>)</li><li><strong>내가 남의 방송을 볼 때 끊기거나 안 보여요</strong>: <a href="/blog/discord-stream-watch/">디스코드 방송 보는 법</a></li><li><strong>게임 중에 디스코드 창이 안 보여요</strong>: <a href="/blog/discord-overlay/">디스코드 오버레이</a></li></ul>
+<h2 id="자주-뜨는-오류-메시지-무슨-뜻인가요">자주 뜨는 오류 메시지, 무슨 뜻인가요?</h2>
+<ul><li><strong>RTC 연결 중 / 경로 없음 / ICE 확인 중</strong>: 음성 서버 연결 실패. VPN·방화벽·공유기 확인</li><li><strong>업데이트 실패 (Update Failed)</strong>: 업데이트 파일이 꼬였어요. 캐시 삭제 후 재설치</li><li><strong>JavaScript error occurred in the main process</strong>: PC 앱 설치 파일이 손상됐어요. 남은 폴더까지 지우고 재설치</li><li><strong>메시지를 전송할 수 없어요</strong>: 같은 서버가 아니거나, DM 설정이나 차단 때문</li><li><strong>속도 제한 (rate limited)</strong>: 너무 빨리 많이 보냈어요. 잠깐 기다리기</li><li><strong>초대가 유효하지 않아요</strong>: 링크가 만료됐거나, 그 서버에서 차단당했어요. (<a href="/blog/discord-invite-link/">초대 링크</a>)</li></ul>
+<h2 id="서버-운영자라면">서버 운영자라면</h2>
+<p>멤버들이 “글이 안 써져요”, “채널이 안 보여요”라고 자주 묻는다면 오류가 아니라 권한 설정 문제일 때가 많아요. 역할 순서와 채널별 권한을 한 번 점검해 보세요. (<a href="/blog/discord-role-permission/">역할·권한 설정</a>) 권한이 너무 꼬였다면 <a href="/discord-server-creation/">디스코드 서버제작</a>으로 처음부터 깔끔하게 다시 짜는 것도 방법이에요.</p>
+</div>
+<section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드가 안 될 때 디스코드 문제인지 어떻게 알아요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>discordstatus.com에서 디스코드 서비스 상태를 확인하세요. 장애가 표시돼 있다면 내 기기 문제가 아니라서 기다리는 수밖에 없어요.</p></details><details class="faq-item"><summary><span>디스코드 오류가 나면 뭐부터 해야 하나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>트레이 아이콘에서 디스코드를 완전히 종료하고 다시 켜고, VPN을 끄고, 앱을 업데이트해 보세요. 그래도 안 되면 증상별 해결법으로 넘어가면 돼요.</p></details><details class="faq-item"><summary><span>디스코드 메시지를 전송할 수 없다고 나와요.</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>상대와 같은 서버에 있지 않거나, 상대가 친구에게만 DM을 받도록 설정했거나, 나를 차단했을 때 나와요.</p></details><details class="faq-item"><summary><span>디스코드 RTC 연결 중에서 안 넘어가요.</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>내 PC와 음성 서버가 연결되지 못한 상태예요. VPN을 끄고, 방화벽에서 디스코드를 허용하고, 공유기를 재시작해 보세요.</p></details><details class="faq-item"><summary><span>디스코드 JavaScript error 오류는 어떻게 고쳐요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>PC 앱 설치 파일이 손상돼서 나는 오류예요. 디스코드를 지우고 남은 디스코드 폴더까지 삭제한 뒤 새로 설치하면 대부분 해결돼요.</p></details></section>
+
+<div class="cta-card"><h2>서버 세팅, 직접 하기 번거롭다면</h2><div class="cta-prods"><a class="cta-prod best" href="/#product-premium" data-product="premium"><img src="/images/premium/1.webp" alt="프리미엄 서버제작 상품 사진" width="56" height="56" loading="lazy"><span class="cp-t"><span class="cp-n">프리미엄 서버제작<em>추천</em></span><span class="cp-p">10,000원<small>맞춤 제작</small></span></span><svg class="cp-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a><a class="cta-prod" href="/#product-basic" data-product="basic"><img src="/images/thumbs/basic.webp" alt="일반 서버제작 상품 사진" width="56" height="56" loading="lazy"><span class="cp-t"><span class="cp-n">일반 서버제작</span><span class="cp-p">4,000원<small>기본 구성</small></span></span><svg class="cp-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a></div><dialog id="pd" aria-labelledby="pdTitle">
+<div class="pd-wrap">
+<button type="button" class="pd-close" id="pdClose" aria-label="닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></button>
+<div class="pd-gallery">
+<div class="pd-main">
+<img id="pdImg" alt="">
+<button type="button" class="pd-nav" id="pdPrev" aria-label="이전 사진" style="left: 12px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" class="pd-nav" id="pdNext" aria-label="다음 사진" style="right: 12px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></button>
+<span class="pd-count" id="pdCount">1 / 1</span>
+</div>
+<div class="pd-thumbs" id="pdThumbs"></div>
+</div>
+<div class="pd-info">
+<p class="pd-kicker">DISCORD</p>
+<h2 class="pd-title" id="pdTitle"></h2>
+<div class="pd-tags" id="pdTags"></div>
+<p class="pd-price" id="pdPrice"></p>
+<p class="pd-desc" id="pdDesc"></p>
+<h3 class="pd-sub">포함 내용</h3>
+<ul class="pd-list" id="pdList"></ul>
+<div class="pd-actions">
+<a class="pd-kakao" href="https://pf.kakao.com/_mSqYxj/chat">카카오톡 문의</a>
+<a class="pd-bunjang" id="pdBunjang" href="https://m.bunjang.co.kr/shops/78481327/products">번개장터 문의</a>
+</div>
+<a class="pd-more" id="pdMore" href="#">자세히 알아보기 →</a>
+</div>
+</div>
+</dialog><script type="application/json" id="pd-data">{"premium": {"title": "디스코드 서버제작 (프리미엄)", "price": "10,000원", "note": "맞춤 제작", "tags": ["rocket", "as"], "desc": "#디스코드\n\n🏆상품 판매 450회 돌파!! 🏆\n\n✨ Rito 상점 ✨\n\n함께한 3년, 함께할 300년\n번개장터 디스코드 관련 1등 샵 rito0223입니다!\n\n👑 프리미엄 디스코드 서버제작 & 기존 서버 수정\n\n기존 서버제작과는 다른 서비스를 가지고 왔습니다\n\n✔️ 출고시간 1시간 이내\n       ㄴ 기존 24시간 이내 -> 1시간으로 단축\n\n✔️ 출고 후 수정 5회 가능\n       ㄴ 기존 0회 수정 -> 5회 수정 가능\n\n✔️ 제작 후 무제한 수정 가능\n       ㄴ 기존 5회 수정 -> 무제한 수정 가능\n\n✔️ 유행하는 이모지 추가\n       ㄴ 유행에 맞는 이모지 추가!\n\n✔️ 모든 봇 세팅\n       ㄴ 어떤 봇이던 세팅해드립니다\n\n✔️ 테러 방지봇\n       ㄴ 테러 방지봇도 추가해드려요\n\n✔️ 이모티콘, 특수문자로 더 이쁘게 채널 제작!\n       ㄴ 텍스트만 있는 채널보다 100배 이뻐지는 채널\n\n✔️ 테러 방지를 위한 모든 행동 로그화\n       ㄴ 다수의 로그 채널을 세팅해 해당 채널들을 통해 모든 행동을 감시해 테러를 방지\n\n✔️ 프리미엄 고객 문의 최우선\n       ㄴ 프리미엄 서버제작을 구매해주신 고객님의 문의 지원을 최우선으로 답장\n\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n\n차원이 다른 빠른 출고,\n더 예쁘게 채널 설정,\n체계적인 역할 설정,\n테러 방지 시스템 설정,\n출고 후 5회 수정 가능,\n제작 후 무제한 수정 가능,\n\n완전한 프리미엄으로 보답드리겠습니다.", "list": ["출고시간 1시간 이내", "출고 후 수정 5회 가능", "제작 후 무제한 수정 가능", "유행하는 이모지 추가", "이모티콘, 특수문자로 더 이쁘게 채널 제작!", "모든 봇 세팅", "테러 방지를 위한 모든 행동 로그화", "테러 방지봇", "프리미엄 고객 문의 최우선"], "images": [{"src": "https://www.rito0223.com/images/premium/1.png", "alt": "디스코드 서버제작 프리미엄 상세 1"}, {"src": "https://www.rito0223.com/images/premium/2.png", "alt": "디스코드 서버제작 프리미엄 상세 2"}, {"src": "https://www.rito0223.com/images/premium/3.png", "alt": "디스코드 서버제작 프리미엄 상세 3"}, {"src": "https://www.rito0223.com/images/premium/4.png", "alt": "디스코드 서버제작 프리미엄 상세 4"}, {"src": "https://www.rito0223.com/images/premium/5.png", "alt": "디스코드 서버제작 프리미엄 상세 5"}, {"src": "https://www.rito0223.com/images/premium/6.png", "alt": "디스코드 서버제작 프리미엄 상세 6"}, {"src": "https://www.rito0223.com/images/premium/7.png", "alt": "디스코드 서버제작 프리미엄 상세 7"}], "bunjang": "https://go.bgzt.link/9pou6p", "more": "https://www.rito0223.com/discord-server-creation/"}, "basic": {"title": "디스코드 서버제작 (일반)", "price": "4,000원", "note": "기본 구성", "tags": [], "desc": "기본 채널 구조와 권한, 봇 1종 연동으로 서버를 빠르게 완성해 드립니다. 처음 서버를 만드시는 분께 적합합니다.", "list": ["기본 채널·카테고리 구성", "기본 역할·권한 설정", "봇 1종 기본 연동"], "images": [{"src": "https://media.bunjang.co.kr/product/245685708_1_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 문의·투표·운영시간 채널 구성 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_2_1789573703_w900.jpg", "alt": "번개장터 디스코드 전문 상점 판매 400회 돌파"}, {"src": "https://media.bunjang.co.kr/product/245685708_3_1789573703_w900.jpg", "alt": "번개장터 거래 내역 450건·후기 300건 이상"}, {"src": "https://media.bunjang.co.kr/product/245685708_4_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 이벤트·티켓·상품 카테고리 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_5_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 명령어·권한부여·음성채널 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_6_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 상단배너·이벤트·커뮤니티 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_7_1789573703_w900.jpg", "alt": "Rito0223 번개장터 상점 가입 정보"}, {"src": "https://media.bunjang.co.kr/product/245685708_8_1789573703_w900.jpg", "alt": "Rito0223 기부 인증"}, {"src": "https://media.bunjang.co.kr/product/245685708_9_1789573703_w900.jpg", "alt": "Rito0223 기부금 결제 완료 내역"}], "bunjang": "https://go.bgzt.link/f98msp", "more": "https://www.rito0223.com/discord-server-creation/"}, "_tags": {"rocket": "<span class=\"tag tag-rocket\" data-tag=\"rocket\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2\"><\/path><path d=\"M9 15l-3-3c1.8-5 6-9 13-9 0 7-4 11.2-9 13z\"><\/path><circle cx=\"15\" cy=\"9\" r=\"1.6\"><\/circle><\/svg>로켓지급<\/span>", "as": "<span class=\"tag tag-as\" data-tag=\"as\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"><\/path><path d=\"m9 12 2 2 4-4\"><\/path><\/svg>무상 AS<\/span>"}}</script><div class="cta-btns"><a class="btn btn-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a><a class="btn btn-line" href="/discord-server-creation/">디스코드 서버제작 자세히 보기</a></div></div>
+<section class="post-section" aria-labelledby="rel-h"><h2 id="rel-h">함께 보면 좋은 글</h2><div class="related"><a href="/blog/discord-stream-watch/">디스코드 방송 보는 법: 시청하기, 크게 보기, 방송 소리 조절, 끊김·검은 화면 해결<small>디스코드 사용법 · 2026.12.05</small></a><a href="/blog/discord-nickname-change/">디스코드 닉네임 변경하는 법: 표시 이름·사용자명·서버 별명 차이와 바꾸기 (PC·모바일)<small>디스코드 사용법 · 2026.12.05</small></a></div></section>
+<a class="back" href="/blog/">← 블로그 전체 글 보기</a>
+</article>
+<aside class="toc" aria-label="목차">
+<div class="toc-in">
+<nav class="toc-box"><p>CONTENTS</p><ol><li><a href="#먼저-나만-안-되는-건가요">먼저, 나만 안 되는 건가요?</a></li><li><a href="#어떤-오류든-먼저-해-볼-세-가지">어떤 오류든 먼저 해 볼 세 가지</a></li><li><a href="#1-앱이-안-켜져요">1. 앱이 안 켜져요</a></li><li><a href="#2-로그인이-안-돼요">2. 로그인이 안 돼요</a></li><li><a href="#3-메시지가-안-가요">3. 메시지가 안 가요</a></li><li><a href="#4-음성-채널에-못-들어가요">4. 음성 채널에 못 들어가요</a></li><li><a href="#5-마이크소리가-안-돼요">5. 마이크·소리가 안 돼요</a></li><li><a href="#6-화면공유방송이-이상해요">6. 화면공유·방송이 이상해요</a></li><li><a href="#자주-뜨는-오류-메시지-무슨-뜻인가요">자주 뜨는 오류 메시지, 무슨 뜻인가요?</a></li><li><a href="#서버-운영자라면">서버 운영자라면</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></nav>
+<div class="toc-cta"><b>직접 하기 번거롭다면</b><span>서버제작·니트로·부스트, 카톡 한 번이면 끝나요.</span><a class="btn btn-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a></div>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="ft">
+<div class="ft-in">
+<span class="ft-brand"><b>리토 Rito0223</b><span class="sep">|</span><span>디스코드 서버제작 · 니트로 · 서버부스트</span></span>
+<nav aria-label="푸터 메뉴"><a href="/discord-server-creation/">서버제작</a><a href="/discord-nitro/">니트로</a><a href="/discord-server-boost/">서버부스트</a><a href="/about/">리토 소개</a><a href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 문의</a><a href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener noreferrer">번개장터</a></nav>
+<span class="ft-copy">© 2026 리토(Rito0223). All rights reserved.</span>
+</div>
+</footer>
+<div class="mbar" role="region" aria-label="빠른 문의">
+<a class="mbar-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a>
+<a class="mbar-bj" href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener">번개장터 상점</a>
+</div>
+<script src="/blog/blog.js?v=19c60af3" defer></script>
+</body>
+</html>
