@@ -528,16 +528,90 @@ html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100
 }
 
 /* ---------- 로딩 표시 (늦게 열릴 때만) ---------- */
+/* ---------- 로딩 윤곽 (Skeleton Screen) ---------- */
+.sk-root{container-type:inline-size;position:absolute;inset:0;background:#0A0A0A;overflow:hidden;font-size:0}
+.sk{display:block;background:#1E1E1E;border-radius:8px;position:relative;overflow:hidden}
+.sk::after{content:'';position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.07) 50%,transparent);animation:skShine 1.4s ease-in-out infinite}
+.sk-line{height:14px;border-radius:6px}
+.sk-pill{border-radius:999px}
+.sk-box{background:#121212;border:1px solid #1F1F1F;border-radius:16px;position:relative;overflow:hidden}
+@keyframes skShine{to{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){.sk::after{animation:none}}
+
+.sk-hd{height:68px;border-bottom:1px solid #1F1F1F}
+.sk-hd-in{max-width:1280px;height:100%;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.sk-logo{width:70px;height:30px}
+.sk-nav{display:flex;gap:26px}
+.sk-nav .sk{width:56px;height:14px}
+.sk-ask{width:110px;height:44px;border-radius:12px}
+.sk-wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.sk-col{display:flex;flex-direction:column}
+
+/* 메인 */
+.sk-main{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;padding-top:64px}
+.sk-h1{height:56px;border-radius:10px;margin-bottom:14px}
+.sk-btns{display:flex;gap:16px;margin-top:36px}
+.sk-btns .sk{width:214px;height:54px;border-radius:12px}
+.sk-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:512px;margin-top:24px;padding-top:24px;border-top:1px solid #1F1F1F}
+.sk-stats .sk-box{height:84px;padding:18px 16px}
+.sk-mock{height:620px;padding:20px}
+.sk-mock-top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sk-ava{width:40px;height:40px;border-radius:12px;flex-shrink:0}
+.sk-bar{height:44px;border-radius:999px;margin-bottom:24px}
+.sk-row{display:flex;align-items:center;gap:10px;height:37px}
+.sk-row .sk:first-child{width:14px;height:14px;border-radius:4px}
+
+/* 블로그 목록 */
+.sk-list{padding-top:40px}
+.sk-search{height:48px;max-width:576px;border-radius:12px;margin-top:28px}
+.sk-cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;padding-bottom:20px;border-bottom:1px solid #1F1F1F}
+.sk-cats .sk{height:36px;border-radius:12px}
+.sk-feat{display:grid;grid-template-columns:4fr 8fr;gap:32px;align-items:center;padding:32px;margin-top:32px}
+.sk-feat-vis{height:222px;border-radius:12px}
+.sk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
+.sk-grid .sk-box{height:220px;padding:24px}
+
+/* 블로그 글 */
+.sk-post{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:56px;padding-top:40px}
+.sk-post-main{max-width:760px}
+.sk-tldr{height:206px;margin-top:28px;padding:24px}
+.sk-toc{height:380px;padding:20px}
+.sk-toc2{height:172px;padding:20px;margin-top:14px}
+
+@container (max-width:860px){
+  .sk-nav{display:none}
+  .sk-hd{height:62px}
+  .sk-hd-in{padding:0 16px}
+  .sk-ask{margin-left:auto;width:100px}
+  .sk-burger{display:block !important}
+  .sk-post{grid-template-columns:minmax(0,1fr)}
+  .sk-toc-col{display:none}
+}
+@container (max-width:760px){
+  .sk-wrap{padding:0 16px}
+  .sk-main{grid-template-columns:minmax(0,1fr);padding-top:32px;gap:32px}
+  .sk-h1{height:40px;margin-bottom:10px}
+  .sk-btns{flex-direction:column;gap:12px;margin-top:28px}
+  .sk-btns .sk{width:100%}
+  .sk-stats{gap:8px}
+  .sk-stats .sk-box{height:76px;padding:12px 10px}
+  .sk-mock{height:540px}
+  .sk-list{padding-top:28px}
+  .sk-cats{flex-wrap:nowrap;overflow:hidden}
+  .sk-cats .sk{flex:0 0 auto}
+  .sk-feat{grid-template-columns:minmax(0,1fr);padding:20px;gap:20px}
+  .sk-feat-vis{height:auto;aspect-ratio:16/9}
+  .sk-grid{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:40px}
+  .sk-post{padding-top:24px}
+  .sk-tldr{height:250px;padding:18px}
+}
+.sk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
 .pl{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:#0A0A0A;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}
 .pl.show{opacity:1;visibility:visible}
 .pl.hide{opacity:0;visibility:hidden}
-.pl-box{display:flex;flex-direction:column;align-items:center;gap:18px}
-.pl-box img{height:48px;width:auto;animation:plPulse 1.4s ease-in-out infinite}
-.pl-ring{width:44px;height:44px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:#FFFFFF;animation:plSpin .8s linear infinite}
-.pl-box p{margin:0;font-size:14px;color:#9CA3AF;font-family:'Noto Sans KR',system-ui,sans-serif}
 @keyframes plSpin{to{transform:rotate(360deg)}}
 @keyframes plPulse{0%,100%{opacity:1}50%{opacity:.55}}
-@media (prefers-reduced-motion:reduce){.pl-box img,.pl-ring{animation:none}}
 .pd-main.loading::after{content:'';position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:#FFFFFF;animation:plSpin .8s linear infinite}
 .pd-main.loading img{opacity:.25}
 .pd-main img{transition:opacity .2s ease}
@@ -758,7 +832,7 @@ button.x-chip:hover{background:rgba(255,255,255,.18)}
 </head>
 <body>
 <div id="pageLoader" class="pl" role="status" aria-live="polite">
-<div class="pl-box"><img src="https://www.rito0223.com/images/brand/logo-rito.png" alt="" width="112" height="48"><span class="pl-ring" aria-hidden="true"></span><p>불러오는 중…</p></div>
+<span class="sk-sr">불러오는 중…</span><div class="sk-root" aria-hidden="true"><div class="sk-hd"><div class="sk-hd-in"><i class="sk sk-logo"></i><div class="sk-nav"><i class="sk " style="width:36px"></i><i class="sk " style="width:78px"></i><i class="sk " style="width:58px"></i><i class="sk " style="width:86px"></i><i class="sk " style="width:40px"></i></div><div style="display:flex;gap:8px"><i class="sk sk-ask"></i><i class="sk sk-burger" style="display:none;width:44px;height:44px;border-radius:12px"></i></div></div></div><div class="sk-wrap sk-main"><div class="sk-col"><i class="sk sk-h1" style="width:64%"></i><i class="sk sk-h1" style="width:82%"></i><i class="sk sk-h1" style="width:74%"></i><i class="sk sk-line" style="width:92%;height:15px;margin-top:18px"></i><i class="sk sk-line" style="width:70%;height:15px;margin-top:12px"></i><div class="sk-btns"><i class="sk "></i><i class="sk "></i></div><div class="sk-stats"><div class="sk-box"><i class="sk sk-line" style="width:62%;height:22px;margin-top:0"></i><i class="sk sk-line" style="width:80%;height:11px;margin-top:12px"></i></div><div class="sk-box"><i class="sk sk-line" style="width:62%;height:22px;margin-top:0"></i><i class="sk sk-line" style="width:80%;height:11px;margin-top:12px"></i></div><div class="sk-box"><i class="sk sk-line" style="width:62%;height:22px;margin-top:0"></i><i class="sk sk-line" style="width:80%;height:11px;margin-top:12px"></i></div></div><i class="sk sk-line" style="width:210px;height:11px;margin-top:24px"></i></div><div class="sk-box sk-mock"><div class="sk-mock-top"><i class="sk sk-ava"></i><div class="sk-col" style="flex:1;gap:8px"><i class="sk sk-line" style="width:46%;height:14px;margin-top:0"></i><i class="sk sk-line" style="width:30%;height:10px;margin-top:0"></i></div><i class="sk sk-pill" style="width:92px;height:28px"></i></div><i class="sk sk-bar"></i><i class="sk sk-line" style="width:70px;height:10px;margin-top:18px"></i><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:90px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:113px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:136px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:109px;height:13px;margin-top:0"></i></div><i class="sk sk-line" style="width:40px;height:10px;margin-top:18px"></i><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:90px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:113px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:136px;height:13px;margin-top:0"></i></div><i class="sk sk-line" style="width:86px;height:10px;margin-top:18px"></i><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:90px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:113px;height:13px;margin-top:0"></i></div><div class="sk-row"><i class="sk "></i><i class="sk sk-line" style="width:136px;height:13px;margin-top:0"></i></div></div></div></div>
 </div>
 <script>
 (function () {

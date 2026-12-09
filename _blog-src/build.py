@@ -36,6 +36,8 @@ KST = ZoneInfo("Asia/Seoul")
 HOME_MODIFIED = "2026-11-02"   # 메인 페이지를 고치면 이 날짜도 바꿔 주세요
 SERVICE_MODIFIED = "2026-11-02"
 esc = html.escape
+import skeleton
+SK_MARKUP = {"post": skeleton.blog_post(), "list": skeleton.blog_list(), "main": skeleton.main()}
 import hashlib
 # 디자인 파일이 바뀌면 주소 뒤 ?v= 값이 자동으로 바뀌어서, 방문자 브라우저에 남은 옛 디자인 대신 새 파일을 받아요
 ASSET_V = hashlib.md5(b"".join(open(os.path.join(HERE, "assets", n), "rb").read() for n in ("blog.css", "blog.js"))).hexdigest()[:8]
@@ -240,7 +242,7 @@ PD_DATA = json.dumps(json.load(open(os.path.join(_PD_DIR, "products.json"), enco
 FAQ_ICO = '<svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>'
 
 
-def page(head, body):
+def page(head, body, sk="post"):
     return f'''<!doctype html>
 <html lang="ko">
 <head>
@@ -250,7 +252,7 @@ def page(head, body):
 </head>
 <body>
 <div id="pageLoader" class="pl" role="status" aria-live="polite">
-<div class="pl-box"><img src="https://www.rito0223.com/images/brand/logo-rito.png" alt="" width="112" height="48"><span class="pl-ring" aria-hidden="true"></span><p>불러오는 중…</p></div>
+<span class="sk-sr">불러오는 중…</span><div class="sk-root" aria-hidden="true">{SK_MARKUP[sk]}</div>
 </div>
 <script>
 (function () {{
@@ -447,7 +449,7 @@ def render_index(posts):
 </div>
 </main>
 {FOOTER}'''
-    return page(head, body)
+    return page(head, body, "list")
 
 # ---------------------------------------------------------------- RSS · 사이트맵 · llms.txt
 def render_feed(posts):
