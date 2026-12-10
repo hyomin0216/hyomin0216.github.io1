@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>디스코드 투표 만드는 법 (PC·모바일) | Rito(리토)</title>
+<meta name="description" content="디스코드 투표는 채팅창 + 버튼 → 투표에서 만들어요. 답 10개, 기간 1시간~1주, 여러 개 고르기, 일찍 끝내기, 투표 권한 설정까지 정리했어요.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Rito0223">
+<link rel="canonical" href="https://www.rito0223.com/blog/discord-poll/">
+<link rel="alternate" hreflang="ko" href="https://www.rito0223.com/blog/discord-poll/">
+<link rel="alternate" hreflang="x-default" href="https://www.rito0223.com/blog/discord-poll/">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="https://www.rito0223.com/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="https://www.rito0223.com/images/brand/favicon-48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://www.rito0223.com/images/brand/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://www.rito0223.com/images/brand/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.rito0223.com/images/brand/apple-touch-icon.png">
+<link rel="manifest" href="https://www.rito0223.com/site.webmanifest">
+<meta name="application-name" content="리토 Rito0223">
+<meta name="apple-mobile-web-app-title" content="리토">
+<link rel="alternate" type="application/rss+xml" title="Rito0223 블로그" href="https://www.rito0223.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="리토 Rito0223">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="디스코드 투표 만드는 법 (PC·모바일) | Rito(리토)">
+<meta property="og:description" content="디스코드 투표는 채팅창 + 버튼 → 투표에서 만들어요. 답 10개, 기간 1시간~1주, 여러 개 고르기, 일찍 끝내기, 투표 권한 설정까지 정리했어요.">
+<meta property="og:url" content="https://www.rito0223.com/blog/discord-poll/">
+<meta property="og:image" content="https://www.rito0223.com/images/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="디스코드 투표 만드는 법 (PC·모바일) | Rito(리토)">
+<meta name="twitter:description" content="디스코드 투표는 채팅창 + 버튼 → 투표에서 만들어요. 답 10개, 기간 1시간~1주, 여러 개 고르기, 일찍 끝내기, 투표 권한 설정까지 정리했어요.">
+<meta name="twitter:image" content="https://www.rito0223.com/images/brand/og-image.png">
+<meta name="keywords" content="디스코드 투표, 디스코드 투표 만들기, 디코 투표, 디스코드 투표 기능, 디스코드 투표 기간, 디스코드 투표 권한, 디스코드 poll, 디스코드 투표 익명">
+<meta property="article:published_time" content="2026-12-10T00:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-10T00:00:00+09:00">
+<meta property="article:section" content="디스코드 사용법">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="/blog/blog.css?v=938f0ddf">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://www.rito0223.com/blog/discord-poll/#article",
+   "headline": "디스코드 투표 만드는 법: 투표 기간, 여러 개 고르기, 투표 권한까지 (PC·모바일)",
+   "description": "디스코드(디코) 투표 기능으로 서버나 DM에서 투표 올리는 법을 PC·모바일로 적었어요. 답 10개까지, 기간 1시간~1주, 여러 개 고르기, 투표 일찍 끝내기, 투표 만들기 권한 막는 법까지 담았어요.",
+   "image": "https://www.rito0223.com/images/brand/og-image.png",
+   "url": "https://www.rito0223.com/blog/discord-poll/",
+   "mainEntityOfPage": "https://www.rito0223.com/blog/discord-poll/",
+   "datePublished": "2026-12-10T00:00:00+09:00",
+   "dateModified": "2026-12-10T00:00:00+09:00",
+   "inLanguage": "ko-KR",
+   "articleSection": "디스코드 사용법",
+   "keywords": "디스코드 투표, 디스코드 투표 만들기, 디코 투표, 디스코드 투표 기능, 디스코드 투표 기간, 디스코드 투표 권한, 디스코드 poll, 디스코드 투표 익명",
+   "wordCount": 1427,
+   "author": {
+    "@id": "https://www.rito0223.com/#org"
+   },
+   "publisher": {
+    "@id": "https://www.rito0223.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://www.rito0223.com/blog/#blog"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".post h1",
+     ".tldr"
+    ]
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.rito0223.com/#org",
+   "name": "리토",
+   "alternateName": [
+    "Rito0223",
+    "리토 디스코드",
+    "디스코드 리토",
+    "Rito"
+   ],
+   "url": "https://www.rito0223.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.rito0223.com/images/brand/logo-square.png",
+    "width": 1080,
+    "height": 1080
+   },
+   "image": "https://www.rito0223.com/images/brand/og-image.png",
+   "description": "디스코드 서버제작(4,000원~), 디스코드 니트로·니트로 베이직, 디스코드 서버부스트(레벨 1·2·3)를 판매·대행하는 한국 서비스. 번개장터 기준 누적 판매 450건·후기 300건 이상.",
+   "areaServed": {
+    "@type": "Country",
+    "name": "대한민국"
+   },
+   "knowsAbout": [
+    "디스코드 서버제작",
+    "디스코드 서버 세팅",
+    "디스코드 니트로",
+    "디스코드 니트로 베이직",
+    "디스코드 서버부스트",
+    "디스코드 봇 세팅",
+    "Discord"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "url": "https://pf.kakao.com/_mSqYxj/chat",
+    "availableLanguage": [
+     "ko"
+    ]
+   },
+   "sameAs": [
+    "https://pf.kakao.com/_mSqYxj",
+    "https://m.bunjang.co.kr/shops/78481327/products"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "홈",
+     "item": "https://www.rito0223.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "블로그",
+     "item": "https://www.rito0223.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "디스코드 투표 만드는 법: 투표 기간, 여러 개 고르기, 투표 권한까지 (PC·모바일)",
+     "item": "https://www.rito0223.com/blog/discord-poll/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.rito0223.com/blog/discord-poll/#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "디스코드 투표는 어디서 만들어요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "채팅 입력창 왼쪽 + 버튼을 누르고 투표를 고르면 돼요. 서버 채널, DM, 그룹 DM, 공지 채널에서 만들 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 투표 답은 몇 개까지 돼요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "최대 10개까지 넣을 수 있어요. 답마다 이모지를 붙일 수도 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 투표 기간은 얼마까지 돼요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "1시간, 4시간, 8시간, 24시간, 3일, 1주 중에서 고를 수 있고 1주가 가장 길어요. 만든 사람은 언제든 일찍 끝낼 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "디스코드 투표는 익명이에요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 익명으로 할 수 없어서 누가 어떤 답을 골랐는지 볼 수 있어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "투표 버튼이 안 보여요.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "앱이 오래된 버전이거나 그 채널에서 투표 만들기 권한이 꺼져 있는 경우예요. 앱을 업데이트해 보고, 그래도 안 보이면 서버 관리자에게 권한을 확인해 달라고 하세요."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script src="/analytics.js" async></script>
+<script src="/popup.js?v=20261124" defer></script>
+</head>
+<body>
+<div id="pageLoader" class="pl" role="status" aria-live="polite">
+<span class="sk-sr">불러오는 중…</span><div class="sk-root" aria-hidden="true"><div class="sk-hd"><div class="sk-hd-in"><i class="sk sk-logo"></i><div class="sk-nav"><i class="sk " style="width:36px"></i><i class="sk " style="width:78px"></i><i class="sk " style="width:58px"></i><i class="sk " style="width:86px"></i><i class="sk " style="width:40px"></i></div><div style="display:flex;gap:8px"><i class="sk sk-ask"></i><i class="sk sk-burger" style="display:none;width:44px;height:44px;border-radius:12px"></i></div></div></div><div class="sk-wrap sk-post"><div class="sk-post-main"><i class="sk sk-line" style="width:180px;height:12px;margin-top:0"></i><i class="sk " style="width:100px;height:24px;margin-top:24px"></i><i class="sk sk-line" style="width:96%;height:44px;margin-top:18px"></i><i class="sk sk-line" style="width:56%;height:44px;margin-top:14px"></i><i class="sk sk-line" style="width:98%;height:16px;margin-top:22px"></i><i class="sk sk-line" style="width:62%;height:16px;margin-top:12px"></i><i class="sk sk-line" style="width:210px;height:12px;margin-top:22px"></i><i class="sk sk-line" style="width:100%;height:1px;margin-top:24px"></i><div class="sk-box sk-tldr"><i class="sk sk-line" style="width:80px;height:15px;margin-top:0"></i><i class="sk sk-line" style="width:86%;height:13px;margin-top:18px"></i><i class="sk sk-line" style="width:94%;height:13px;margin-top:18px"></i><i class="sk sk-line" style="width:78%;height:13px;margin-top:18px"></i><i class="sk sk-line" style="width:90%;height:13px;margin-top:18px"></i></div><i class="sk sk-line" style="width:96%;height:14px;margin-top:28px"></i><i class="sk sk-line" style="width:88%;height:14px;margin-top:12px"></i><i class="sk sk-line" style="width:64%;height:14px;margin-top:12px"></i><i class="sk sk-line" style="width:80%;height:14px;margin-top:26px"></i></div><div class="sk-toc-col"><div class="sk-box sk-toc"><i class="sk sk-line" style="width:70px;height:11px;margin-top:0"></i><i class="sk sk-line" style="width:92%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:74%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:80%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:70%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:84%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:90%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:78%;height:13px;margin-top:24px"></i><i class="sk sk-line" style="width:50%;height:13px;margin-top:24px"></i></div><div class="sk-box sk-toc2"><i class="sk sk-line" style="width:60%;height:15px;margin-top:0"></i><i class="sk sk-line" style="width:90%;height:12px;margin-top:16px"></i><i class="sk sk-line" style="width:50%;height:12px;margin-top:8px"></i><i class="sk " style="width:100%;height:44px;margin-top:18px;border-radius:12px"></i></div></div></div></div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('pageLoader'), done = false;
+  var t = setTimeout(function () { if (!done) el.classList.add('show'); }, 350);
+  function hide() {
+    if (done) return; done = true; clearTimeout(t);
+    el.classList.add('hide');
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 400);
+  }
+  if (document.readyState === 'complete') hide();
+  else { window.addEventListener('load', hide); setTimeout(hide, 8000); }
+})();
+</script>
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="hd">
+<div class="hd-in">
+<a class="brand" href="/" aria-label="Rito0223 홈"><span class="brand-logo"><img src="/images/brand/logo-rito.png" alt="리토 Rito0223" width="70" height="30" onerror="this.parentNode.outerHTML='<span class=&quot;brand-txt&quot;>Rito0223</span>'"></span></a>
+<nav class="hd-nav" id="hdNav" aria-label="주요 메뉴">
+<a href="/#products">상품</a>
+<a href="/#guide">부스트 가이드</a>
+<a href="/#why">진행 방식</a>
+<a href="/#faq">자주 묻는 질문</a>
+<a href="/blog/" aria-current="page">블로그</a>
+</nav>
+<div class="hd-right">
+<div class="ask">
+<button type="button" id="askBtn" aria-expanded="false" aria-controls="askMenu">문의하기<svg class="ask-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="ask-menu ask-duo" id="askMenu" role="menu" aria-label="문의 방법" hidden>
+<a role="menuitem" class="ask-pill" href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"></path><path d="M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"></path><path d="M5 13v7h14v-7"></path></svg>번개장터 상점</a>
+<a role="menuitem" class="ask-pill" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a>
+</div>
+</div>
+<button type="button" class="hd-burger" id="hdBurger" aria-controls="hdNav" aria-expanded="false" aria-label="메뉴 열기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="hb1" d="M4 7h16"></path><path class="hb2" d="M4 12h16"></path><path class="hb3" d="M4 17h16"></path></svg></button>
+</div>
+</div>
+</header>
+<main id="main">
+<div class="bl-wrap">
+<div class="post-layout">
+<article class="post">
+<nav class="crumb" aria-label="현재 위치"><a href="/">홈</a><svg class="ico" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg><a href="/blog/">블로그</a><svg class="ico" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg><span class="cur">디스코드 사용법</span></nav>
+<span class="chip">디스코드 사용법</span>
+<h1>디스코드 투표 만드는 법: 투표 기간, 여러 개 고르기, 투표 권한까지 (PC·모바일)</h1>
+<p class="lead">디스코드(디코) 투표 기능으로 서버나 DM에서 투표 올리는 법을 PC·모바일로 적었어요. 답 10개까지, 기간 1시간~1주, 여러 개 고르기, 투표 일찍 끝내기, 투표 만들기 권한 막는 법까지 담았어요.</p>
+<p class="meta"><time datetime="2026-12-10T00:00:00+09:00">2026년 12월 10일</time> 작성<span>· 리토(Rito0223)</span></p>
+<aside class="tldr" aria-label="핵심 요약"><p class="tldr-h">핵심 요약</p><ul><li>채팅창 왼쪽 + 버튼 → 투표를 누르면 바로 만들 수 있어요. 봇은 필요 없어요.</li><li>답은 10개까지 넣을 수 있고, 기간은 1시간·4시간·8시간·24시간·3일·1주 중에서 골라요.</li><li>여러 개 고르기를 켜면 한 사람이 답을 여러 개 찍을 수 있고, 만든 사람은 언제든 투표를 일찍 끝낼 수 있어요.</li><li>익명 투표는 안 돼요. 누가 뭘 찍었는지 볼 수 있으니 민감한 질문은 피하는 게 좋아요.</li></ul></aside>
+<div class="post-body">
+<p>“이번 주 게임 뭐 할래?” 같은 걸 채팅으로 물어보면 답이 흩어져서 정리가 안 돼요. 예전엔 투표봇을 따로 넣거나 이모지 반응으로 셌는데, 지금은 디스코드에 투표 기능이 기본으로 들어 있어요.</p>
+<p>만드는 법부터 기간 설정, 일찍 끝내는 법, 아무나 투표를 못 올리게 막는 법까지 순서대로 볼게요.</p>
+<h2 id="디스코드-투표는-어떻게-만들어요">디스코드 투표는 어떻게 만들어요?</h2>
+<p>채팅 입력창 왼쪽의 <strong>+ 버튼</strong>에서 만들어요. 서버 채널, 음성 채널 채팅, DM, 그룹 DM, 공지 채널 어디서든 돼요.</p>
+<h3>PC·웹에서</h3>
+<ol><li>투표를 올릴 채널이나 DM으로 들어가요.</li><li>채팅창 왼쪽 <strong>+ 버튼</strong>을 누르고 <strong>투표 만들기(Poll)</strong>를 골라요.</li><li>질문을 쓰고, 답을 하나씩 채워요. 답 옆에 이모지도 붙일 수 있어요.</li><li>기간을 고르고, 필요하면 <strong>여러 개 선택 허용</strong>을 체크해요.</li><li><strong>게시</strong>를 누르면 끝이에요.</li></ol>
+<h3>휴대폰에서</h3>
+<ol><li>채팅창 왼쪽 <strong>+</strong>를 누르고 <strong>투표</strong>를 눌러요.</li><li>질문과 답, 기간을 채우고 오른쪽 위 <strong>게시</strong>를 눌러요.</li></ol>
+<blockquote><p>+ 버튼을 눌러도 투표가 안 보이면 두 가지 중 하나예요. 앱이 오래된 버전이거나, 그 채널에서 투표 만들기 권한이 꺼져 있는 거예요. 앱을 업데이트해도 안 보이면 서버 관리자에게 물어보세요.</p></blockquote>
+<h2 id="투표-답은-몇-개까지-기간은-얼마나-돼요">투표 답은 몇 개까지, 기간은 얼마나 돼요?</h2>
+<p>답은 <strong>최대 10개</strong>까지 넣을 수 있어요. 기간은 정해진 보기 중에서 골라요.</p>
+<ul><li>1시간, 4시간, 8시간, 24시간</li><li>3일, 1주</li></ul>
+<p>1주가 가장 길어요. 그보다 오래 받아야 하면 1주짜리를 올리고 끝난 뒤 한 번 더 올리는 수밖에 없어요. 질문은 너무 길면 안 읽히니 한 줄로 끝나게 쓰는 게 좋아요.</p>
+<h2 id="투표는-어떻게-하고-바꿀-수-있나요">투표는 어떻게 하고, 바꿀 수 있나요?</h2>
+<p>답을 고르고 <strong>투표</strong>를 누르면 돼요. 마음이 바뀌면 <strong>투표 취소</strong>를 누르고 다시 고르면 돼요. 투표가 열려 있는 동안은 몇 번이든 바꿀 수 있어요.</p>
+<p>만든 사람이 여러 개 선택을 켜 뒀다면 답을 2개 이상 찍을 수 있어요. 일정 잡기(“가능한 요일 다 골라 주세요”)에 특히 좋아요.</p>
+<h2 id="디스코드-투표는-익명인가요">디스코드 투표는 익명인가요?</h2>
+<p><strong>아니요, 익명이 아니에요.</strong> 디스코드 투표는 익명으로 할 수 없어서, 답 옆 숫자를 누르면 누가 그 답을 골랐는지 보여요.</p>
+<p>그래서 “관리자 중 누가 제일 별로예요?” 같은 질문은 투표로 받지 않는 게 좋아요. 꼭 익명으로 받아야 한다면 구글 폼 같은 설문을 링크로 올리는 쪽이 맞아요.</p>
+<h2 id="투표를-일찍-끝내거나-지우려면">투표를 일찍 끝내거나 지우려면?</h2>
+<p>투표를 만든 사람은 기간이 남아 있어도 <strong>언제든 일찍 끝낼 수 있어요.</strong> 투표 메시지에 마우스를 올리거나 길게 눌러서 메뉴를 열고 <strong>투표 종료</strong>를 누르면 그 순간 결과가 확정돼요.</p>
+<p>투표 자체를 없애고 싶으면 메시지를 삭제하면 돼요. 다만 지운 투표는 되돌릴 수 없어요. 결과를 오래 남기고 싶으면 지우지 말고 메시지를 <strong>고정</strong>해 두세요. 고정하는 법은 <a href="/blog/discord-message-tips/">디스코드 메시지 고정·검색하는 법</a>에 있어요.</p>
+<h2 id="아무나-투표를-못-올리게-막을-수-있나요">아무나 투표를 못 올리게 막을 수 있나요?</h2>
+<p>네. <strong>투표 만들기(Create Polls)</strong> 권한으로 막을 수 있어요. 사람 많은 서버에선 공지 채널이나 일반 채팅에 투표가 계속 올라오면 금방 지저분해져서, 이 권한을 관리자만 갖게 하는 경우가 많아요.</p>
+<ul><li><strong>서버 전체로 막기</strong>: 서버 설정 → 역할 → @everyone(또는 해당 역할) → 권한에서 투표 만들기를 꺼요</li><li><strong>채널 하나만 막기</strong>: 채널 편집 → 권한 → 역할을 고르고 투표 만들기를 ✕로 바꿔요</li><li><strong>투표 전용 채널 만들기</strong>: 다른 채널은 다 막고, #투표 채널에서만 투표 만들기를 ✓로 열어 두면 깔끔해요</li></ul>
+<p>역할과 채널 권한이 겹칠 때 어느 쪽이 이기는지는 <a href="/blog/discord-role-permission/">역할 만들기와 권한 설정</a>에 정리해 뒀어요.</p>
+<h2 id="투표-기능-말고-투표봇이-필요할-때도-있나요">투표 기능 말고 투표봇이 필요할 때도 있나요?</h2>
+<p>대부분은 기본 투표로 충분해요. 봇을 쓰는 건 이런 경우 정도예요.</p>
+<ul><li>익명 투표가 꼭 필요할 때</li><li>1주보다 길게 받아야 할 때</li><li>결과에 따라 역할을 자동으로 주는 것처럼 다른 기능과 엮어야 할 때</li></ul>
+<p>봇을 넣는 방법은 <a href="/blog/discord-bot-add-guide/">디스코드 봇 추가하는 법</a>을 참고하세요. 투표 채널, 공지 채널, 권한까지 처음부터 잘 짜인 서버가 필요하다면 <a href="/discord-server-creation/">디스코드 서버제작</a>으로 한 번에 맞출 수도 있어요.</p>
+</div>
+<section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드 투표는 어디서 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>채팅 입력창 왼쪽 + 버튼을 누르고 투표를 고르면 돼요. 서버 채널, DM, 그룹 DM, 공지 채널에서 만들 수 있어요.</p></details><details class="faq-item"><summary><span>디스코드 투표 답은 몇 개까지 돼요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>최대 10개까지 넣을 수 있어요. 답마다 이모지를 붙일 수도 있어요.</p></details><details class="faq-item"><summary><span>디스코드 투표 기간은 얼마까지 돼요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>1시간, 4시간, 8시간, 24시간, 3일, 1주 중에서 고를 수 있고 1주가 가장 길어요. 만든 사람은 언제든 일찍 끝낼 수 있어요.</p></details><details class="faq-item"><summary><span>디스코드 투표는 익명이에요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>아니요. 익명으로 할 수 없어서 누가 어떤 답을 골랐는지 볼 수 있어요.</p></details><details class="faq-item"><summary><span>투표 버튼이 안 보여요.</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>앱이 오래된 버전이거나 그 채널에서 투표 만들기 권한이 꺼져 있는 경우예요. 앱을 업데이트해 보고, 그래도 안 보이면 서버 관리자에게 권한을 확인해 달라고 하세요.</p></details></section>
+<div class="sources">참고 자료<ul><li><a href="https://support.discord.com/hc/en-us/articles/22163184112407" target="_blank" rel="noopener">디스코드 고객센터 – Polls FAQ</a></li></ul>세부 수치는 디스코드 정책에 따라 바뀔 수 있어요.</div>
+<div class="cta-card"><h2>서버 세팅, 직접 하기 번거롭다면</h2><div class="cta-prods"><a class="cta-prod best" href="/#product-premium" data-product="premium"><img src="/images/premium/1.webp" alt="프리미엄 서버제작 상품 사진" width="56" height="56" loading="lazy"><span class="cp-t"><span class="cp-n">프리미엄 서버제작<em>추천</em></span><span class="cp-p">10,000원<small>맞춤 제작</small></span></span><svg class="cp-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a><a class="cta-prod" href="/#product-basic" data-product="basic"><img src="/images/thumbs/basic.webp" alt="일반 서버제작 상품 사진" width="56" height="56" loading="lazy"><span class="cp-t"><span class="cp-n">일반 서버제작</span><span class="cp-p">4,000원<small>기본 구성</small></span></span><svg class="cp-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a></div><dialog id="pd" aria-labelledby="pdTitle">
+<div class="pd-wrap">
+<button type="button" class="pd-close" id="pdClose" aria-label="닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></button>
+<div class="pd-gallery">
+<div class="pd-main">
+<img id="pdImg" alt="">
+<button type="button" class="pd-nav" id="pdPrev" aria-label="이전 사진" style="left: 12px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" class="pd-nav" id="pdNext" aria-label="다음 사진" style="right: 12px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></button>
+<span class="pd-count" id="pdCount">1 / 1</span>
+</div>
+<div class="pd-thumbs" id="pdThumbs"></div>
+</div>
+<div class="pd-info">
+<p class="pd-kicker">DISCORD</p>
+<h2 class="pd-title" id="pdTitle"></h2>
+<div class="pd-tags" id="pdTags"></div>
+<p class="pd-price" id="pdPrice"></p>
+<p class="pd-desc" id="pdDesc"></p>
+<h3 class="pd-sub">포함 내용</h3>
+<ul class="pd-list" id="pdList"></ul>
+<div class="pd-actions">
+<a class="pd-kakao" href="https://pf.kakao.com/_mSqYxj/chat">카카오톡 문의</a>
+<a class="pd-bunjang" id="pdBunjang" href="https://m.bunjang.co.kr/shops/78481327/products">번개장터 문의</a>
+</div>
+<a class="pd-more" id="pdMore" href="#">자세히 알아보기 →</a>
+</div>
+</div>
+</dialog><script type="application/json" id="pd-data">{"premium": {"title": "디스코드 서버제작 (프리미엄)", "price": "10,000원", "note": "맞춤 제작", "tags": ["rocket", "as"], "desc": "#디스코드\n\n🏆상품 판매 450회 돌파!! 🏆\n\n✨ Rito 상점 ✨\n\n함께한 3년, 함께할 300년\n번개장터 디스코드 관련 1등 샵 rito0223입니다!\n\n👑 프리미엄 디스코드 서버제작 & 기존 서버 수정\n\n기존 서버제작과는 다른 서비스를 가지고 왔습니다\n\n✔️ 출고시간 1시간 이내\n       ㄴ 기존 24시간 이내 -> 1시간으로 단축\n\n✔️ 출고 후 수정 5회 가능\n       ㄴ 기존 0회 수정 -> 5회 수정 가능\n\n✔️ 제작 후 무제한 수정 가능\n       ㄴ 기존 5회 수정 -> 무제한 수정 가능\n\n✔️ 유행하는 이모지 추가\n       ㄴ 유행에 맞는 이모지 추가!\n\n✔️ 모든 봇 세팅\n       ㄴ 어떤 봇이던 세팅해드립니다\n\n✔️ 테러 방지봇\n       ㄴ 테러 방지봇도 추가해드려요\n\n✔️ 이모티콘, 특수문자로 더 이쁘게 채널 제작!\n       ㄴ 텍스트만 있는 채널보다 100배 이뻐지는 채널\n\n✔️ 테러 방지를 위한 모든 행동 로그화\n       ㄴ 다수의 로그 채널을 세팅해 해당 채널들을 통해 모든 행동을 감시해 테러를 방지\n\n✔️ 프리미엄 고객 문의 최우선\n       ㄴ 프리미엄 서버제작을 구매해주신 고객님의 문의 지원을 최우선으로 답장\n\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n\n차원이 다른 빠른 출고,\n더 예쁘게 채널 설정,\n체계적인 역할 설정,\n테러 방지 시스템 설정,\n출고 후 5회 수정 가능,\n제작 후 무제한 수정 가능,\n\n완전한 프리미엄으로 보답드리겠습니다.", "list": ["출고시간 1시간 이내", "출고 후 수정 5회 가능", "제작 후 무제한 수정 가능", "유행하는 이모지 추가", "이모티콘, 특수문자로 더 이쁘게 채널 제작!", "모든 봇 세팅", "테러 방지를 위한 모든 행동 로그화", "테러 방지봇", "프리미엄 고객 문의 최우선"], "images": [{"src": "https://www.rito0223.com/images/premium/1.png", "alt": "디스코드 서버제작 프리미엄 상세 1"}, {"src": "https://www.rito0223.com/images/premium/2.png", "alt": "디스코드 서버제작 프리미엄 상세 2"}, {"src": "https://www.rito0223.com/images/premium/3.png", "alt": "디스코드 서버제작 프리미엄 상세 3"}, {"src": "https://www.rito0223.com/images/premium/4.png", "alt": "디스코드 서버제작 프리미엄 상세 4"}, {"src": "https://www.rito0223.com/images/premium/5.png", "alt": "디스코드 서버제작 프리미엄 상세 5"}, {"src": "https://www.rito0223.com/images/premium/6.png", "alt": "디스코드 서버제작 프리미엄 상세 6"}, {"src": "https://www.rito0223.com/images/premium/7.png", "alt": "디스코드 서버제작 프리미엄 상세 7"}], "bunjang": "https://go.bgzt.link/9pou6p", "more": "https://www.rito0223.com/discord-server-creation/"}, "basic": {"title": "디스코드 서버제작 (일반)", "price": "4,000원", "note": "기본 구성", "tags": [], "desc": "기본 채널 구조와 권한, 봇 1종 연동으로 서버를 빠르게 완성해 드립니다. 처음 서버를 만드시는 분께 적합합니다.", "list": ["기본 채널·카테고리 구성", "기본 역할·권한 설정", "봇 1종 기본 연동"], "images": [{"src": "https://media.bunjang.co.kr/product/245685708_1_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 문의·투표·운영시간 채널 구성 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_2_1789573703_w900.jpg", "alt": "번개장터 디스코드 전문 상점 판매 400회 돌파"}, {"src": "https://media.bunjang.co.kr/product/245685708_3_1789573703_w900.jpg", "alt": "번개장터 거래 내역 450건·후기 300건 이상"}, {"src": "https://media.bunjang.co.kr/product/245685708_4_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 이벤트·티켓·상품 카테고리 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_5_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 명령어·권한부여·음성채널 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_6_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 상단배너·이벤트·커뮤니티 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_7_1789573703_w900.jpg", "alt": "Rito0223 번개장터 상점 가입 정보"}, {"src": "https://media.bunjang.co.kr/product/245685708_8_1789573703_w900.jpg", "alt": "Rito0223 기부 인증"}, {"src": "https://media.bunjang.co.kr/product/245685708_9_1789573703_w900.jpg", "alt": "Rito0223 기부금 결제 완료 내역"}], "bunjang": "https://go.bgzt.link/f98msp", "more": "https://www.rito0223.com/discord-server-creation/"}, "_tags": {"rocket": "<span class=\"tag tag-rocket\" data-tag=\"rocket\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2\"><\/path><path d=\"M9 15l-3-3c1.8-5 6-9 13-9 0 7-4 11.2-9 13z\"><\/path><circle cx=\"15\" cy=\"9\" r=\"1.6\"><\/circle><\/svg>로켓지급<\/span>", "as": "<span class=\"tag tag-as\" data-tag=\"as\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"><\/path><path d=\"m9 12 2 2 4-4\"><\/path><\/svg>무상 AS<\/span>"}}</script><div class="cta-btns"><a class="btn btn-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a><a class="btn btn-line" href="/discord-server-creation/">디스코드 서버제작 자세히 보기</a></div></div>
+<section class="post-section" aria-labelledby="rel-h"><h2 id="rel-h">함께 보면 좋은 글</h2><div class="related"><a href="/blog/discord-soundboard/">디스코드 사운드보드 사용법: 효과음 틀기, 추가하기, 소리 줄이거나 끄는 법<small>디스코드 사용법 · 2026.12.10</small></a><a href="/blog/discord-stream-watch/">디스코드 방송 보는 법: 시청하기, 크게 보기, 방송 소리 조절, 끊김·검은 화면 해결<small>디스코드 사용법 · 2026.12.05</small></a></div></section>
+<a class="back" href="/blog/">← 블로그 전체 글 보기</a>
+</article>
+<aside class="toc" aria-label="목차">
+<div class="toc-in">
+<nav class="toc-box"><p>CONTENTS</p><ol><li><a href="#디스코드-투표는-어떻게-만들어요">디스코드 투표는 어떻게 만들어요?</a></li><li><a href="#투표-답은-몇-개까지-기간은-얼마나-돼요">투표 답은 몇 개까지, 기간은 얼마나 돼요?</a></li><li><a href="#투표는-어떻게-하고-바꿀-수-있나요">투표는 어떻게 하고, 바꿀 수 있나요?</a></li><li><a href="#디스코드-투표는-익명인가요">디스코드 투표는 익명인가요?</a></li><li><a href="#투표를-일찍-끝내거나-지우려면">투표를 일찍 끝내거나 지우려면?</a></li><li><a href="#아무나-투표를-못-올리게-막을-수-있나요">아무나 투표를 못 올리게 막을 수 있나요?</a></li><li><a href="#투표-기능-말고-투표봇이-필요할-때도-있나요">투표 기능 말고 투표봇이 필요할 때도 있나요?</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></nav>
+<div class="toc-cta"><b>직접 하기 번거롭다면</b><span>서버제작·니트로·부스트, 카톡 한 번이면 끝나요.</span><a class="btn btn-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a></div>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<footer class="ft">
+<div class="ft-in">
+<span class="ft-brand"><b>리토 Rito0223</b><span class="sep">|</span><span>디스코드 서버제작 · 니트로 · 서버부스트</span></span>
+<nav aria-label="푸터 메뉴"><a href="/discord-server-creation/">서버제작</a><a href="/discord-nitro/">니트로</a><a href="/discord-server-boost/">서버부스트</a><a href="/about/">리토 소개</a><a href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 문의</a><a href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener noreferrer">번개장터</a></nav>
+<span class="ft-copy">© 2026 리토(Rito0223). All rights reserved.</span>
+</div>
+</footer>
+<div class="mbar" role="region" aria-label="빠른 문의">
+<a class="mbar-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a>
+<a class="mbar-bj" href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener">번개장터 상점</a>
+</div>
+<script src="/blog/blog.js?v=938f0ddf" defer></script>
+</body>
+</html>
