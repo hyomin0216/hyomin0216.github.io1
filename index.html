@@ -826,6 +826,63 @@ button.x-chip:hover{background:rgba(255,255,255,.18)}
 .x-srv-ico img{width:30px;height:auto;display:block}
 .pa-duo .ask-pill-red{background:#fff;color:#000 !important}
 .pa-duo .ask-pill-red:hover,.pa-duo .ask-pill-red:focus-visible{background:#e5e7eb;filter:none}
+
+/* ---------- 판매 상품: 쇼핑몰형 카드 ---------- */
+.sp-wrap{container-type:inline-size}
+.sp-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.sp-card{display:flex;flex-direction:column;border-radius:16px;border:1px solid #262626;background:#121212;overflow:hidden;cursor:pointer;transition:border-color .2s,transform .2s}
+.sp-card:hover{border-color:#4B5563;transform:translateY(-3px)}
+.sp-thumb{position:relative;aspect-ratio:1/1;background:#000;overflow:hidden;border-bottom:1px solid #1F1F1F}
+.sp-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.sp-card:hover .sp-thumb img{transform:scale(1.04)}
+.sp-badges{position:absolute;left:10px;top:10px;right:10px;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.sp-badge{padding:4px 8px;border-radius:6px;background:rgba(18,18,18,.88);border:1px solid #383838;color:#E5E7EB;font-size:11.5px;font-weight:700;line-height:1.3}
+.sp-badge-w{background:#FFFFFF;border-color:#FFFFFF;color:#000000;font-weight:800}
+.sp-body{flex:1;display:flex;flex-direction:column;gap:6px;padding:16px 16px 4px}
+.sp-cat{font-size:12px;font-weight:600;color:#9CA3AF}
+.sp-name{margin:0;font-size:15.5px;line-height:1.4;font-weight:700;color:#FFFFFF;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.sp-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px;margin-top:2px;font-size:14px;color:#D1D5DB;white-space:nowrap}
+.sp-price b{font-size:22px;font-weight:800;letter-spacing:-.02em;color:#FFFFFF;font-variant-numeric:tabular-nums}
+.sp-price b.sp-ask{font-size:18px}
+.sp-price small{font-size:12px;color:#9CA3AF}
+.sp-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.sp-tag{display:inline-flex;align-items:center;gap:4px;min-height:25px;padding:0 8px 0 6px;border-radius:999px;border:0;background:#FFFFFF;color:#000000;font-family:inherit;font-size:11.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.sp-tag:hover{background:#E5E7EB}
+.sp-tag svg{flex-shrink:0}
+.sp-desc{margin:4px 0 0;font-size:12.5px;line-height:1.6;color:#9CA3AF}
+.sp-act{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:14px 16px 16px}
+.sp-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:0 6px;border-radius:10px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.sp-btn-line{border:1px solid #333333;background:#181818;color:#E5E7EB}
+.sp-btn-line:hover{border-color:#6B7280;color:#FFFFFF}
+.sp-btn-w{border:0;background:#FFFFFF;color:#000000}
+.sp-btn-w:hover{background:#E5E7EB}
+.sp-btn:focus-visible,.sp-tag:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}
+.sp-btn .pa-chev{transition:transform .2s ease}
+.pd-ask[aria-expanded="true"] .pa-chev{transform:rotate(180deg)}
+@container (max-width:1100px){.sp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container (max-width:680px){
+  .sp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .sp-card{border-radius:14px}
+  .sp-badges{left:6px;top:6px;right:6px;gap:3px}
+  .sp-badge{font-size:10.5px;padding:3px 6px}
+  .sp-body{padding:12px 12px 2px;gap:4px}
+  .sp-name{font-size:14px}
+  .sp-price b{font-size:18px}
+  .sp-price b.sp-ask{font-size:16px}
+  .sp-price small{display:none}
+  .sp-desc{font-size:12px}
+  .sp-tag{font-size:10.5px;min-height:21px;padding:0 6px;gap:0}
+  .sp-tag svg{display:none}
+  .sp-act{grid-template-columns:minmax(0,1fr);gap:6px;padding:10px 12px 12px}
+  .sp-btn{min-height:42px}
+  .sp-btn-line{order:2}
+}
+@container (max-width:345px){.sp-badge{font-size:10px;padding:3px 5px}.sp-tag{font-size:10px;padding:0 5px;min-height:20px}.sp-badges{left:5px;top:5px;right:4px;gap:3px}}
+/* 예전 카드용 모바일 규칙 무시 */
+.sp-grid .pd-card{padding:0 !important;border-radius:16px !important}
+.sp-grid .pd-card h3.sp-name{font-size:15.5px !important}
+@container (max-width:680px){.sp-grid .pd-card{border-radius:14px !important}.sp-grid .pd-card h3.sp-name{font-size:14px !important}}
+@media (prefers-reduced-motion:reduce){.sp-card,.sp-thumb img{transition:none}.sp-card:hover{transform:none}.sp-card:hover .sp-thumb img{transform:none}}
 </style>
 <script src="/analytics.js" async></script>
 <script src="/popup.js?v=20261124" defer></script>
@@ -939,61 +996,59 @@ button.x-chip:hover{background:rgba(255,255,255,.18)}
 <div><span class="x-k">01 / Products &amp; Pricing</span><h2 class="x-h2">판매 상품 안내</h2><p class="x-sub">필요한 목적에 맞게 최적화된 패키지를 선택해 보세요.</p></div>
 <a class="x-link" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener noreferrer">견적 문의하기 →</a>
 </div>
-<div class="x-pgrid">
-<article class="pd-card pd-best x-card x-card-best" data-product="premium">
-<div class="x-cbody">
-<div class="x-ctop">
-<div class="x-chips"><span class="x-chip x-chip-w">BEST 추천</span><button type="button" class="tag x-chip" data-tag="rocket">로켓지급</button><button type="button" class="tag x-chip" data-tag="as">무상 AS</button></div>
-<div class="x-price">₩10,000</div>
+<div class="sp-wrap"><div class="sp-grid">
+<article class="pd-card sp-card" data-product="premium">
+<div class="sp-thumb"><img src="/images/premium/1.webp" alt="디스코드 서버제작 프리미엄 대표 이미지" width="1000" height="1000" loading="lazy" decoding="async"><div class="sp-badges"><span class="sp-badge sp-badge-w">BEST</span><button type="button" class="tag sp-tag" data-tag="rocket"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>로켓지급</button><button type="button" class="tag sp-tag" data-tag="as"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg>무상 AS</button></div></div>
+<div class="sp-body">
+<span class="sp-cat">서버제작</span>
+<h3 class="sp-name">디스코드 서버제작 프리미엄</h3>
+<div class="sp-price"><b>10,000</b>원</div>
+<p class="sp-desc">1시간 이내 출고 · 수정 5회 · 모든 봇·보안 세팅</p>
 </div>
-<div><h3 class="x-h3 x-h3-lg">서버제작 프리미엄 패키지</h3><p class="x-desc">맞춤 컨셉 설계부터 모든 봇 연동, 테러 방지 보안 및 이모지 디자인, 사후 관리까지 디스코드 서버의 모든 것을 완성도 높게 제작합니다.</p></div>
-<div class="x-feat">
-<span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>1시간 이내 출고 (로켓 지급)</span>
-<span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>출고 후 수정 5회 보장</span>
-<span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"></rect><path d="M12 4v4"></path><circle cx="9" cy="14" r="1"></circle><circle cx="15" cy="14" r="1"></circle></svg>전용 관리 &amp; 안내 봇 전체 세팅</span>
-<span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>테러 방지봇 및 행동 로그 시스템 구축</span>
-<span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><path d="M9 9h.01M15 9h.01"></path></svg>이모지 &amp; 특수문자 채널 레이아웃 꾸미기</span>
-<span><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>1:1 상담 및 문의 최우선 처리</span>
-</div>
-</div>
-<div class="x-cact">
-<button type="button" class="pd-ask x-btn x-btn-w x-grow" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
-<button type="button" class="pd-open x-btn x-btn-line">상세 보기</button>
-</div>
+<div class="sp-act"><button type="button" class="pd-open sp-btn sp-btn-line">상세 보기</button><button type="button" class="pd-ask sp-btn sp-btn-w" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div>
 </article>
-<article class="pd-card x-card" data-product="basic">
-<div class="x-cbody">
-<div class="x-ctop"><span class="x-chip">입문용</span><div class="x-price x-price-sm">₩4,000</div></div>
-<div><h3 class="x-h3">서버제작 일반</h3><p class="x-desc">필수적인 기본 채널과 카테고리 구성, 역할 및 권한 설정, 봇 1종 기본 연동이 포함된 가성비 세팅입니다.</p></div>
-<ul class="x-list"><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>기본 채널·카테고리 구성</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>기본 역할/권한 부여 체계</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>봇 1종 연동 및 테스트</li></ul>
+<article class="pd-card sp-card" data-product="basic">
+<div class="sp-thumb"><img src="/images/thumbs/bj-basic.webp" alt="디스코드 서버제작 일반 대표 이미지" width="1000" height="1000" loading="lazy" decoding="async"><div class="sp-badges"><span class="sp-badge">입문용</span></div></div>
+<div class="sp-body">
+<span class="sp-cat">서버제작</span>
+<h3 class="sp-name">디스코드 서버제작 일반</h3>
+<div class="sp-price"><b>4,000</b>원</div>
+<p class="sp-desc">기본 채널·역할 구성 · 봇 1종 연동</p>
 </div>
-<div class="x-cact"><button type="button" class="pd-ask x-btn x-btn-line x-grow" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" class="pd-open x-btn x-btn-line">상세 보기</button></div>
+<div class="sp-act"><button type="button" class="pd-open sp-btn sp-btn-line">상세 보기</button><button type="button" class="pd-ask sp-btn sp-btn-w" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div>
 </article>
-<article class="pd-card x-card" data-product="boost">
-<div class="x-cbody">
-<div class="x-ctop"><span class="x-chip">인기</span><div class="x-price-txt">레벨별 맞춤 견적</div></div>
-<div><h3 class="x-h3">서버부스트 (LV.1 ~ LV.3)</h3><p class="x-desc">디스코드 서버 레벨 1·2·3 완벽 지원. 목표 레벨에 맞춘 실시간 충전과 안정적 유지 보증을 제공합니다.</p></div>
-<ul class="x-list"><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>1시간 이내 로켓 지급</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>안전한 정품 유지 보증</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>서버 맞춤 개수 견적 상담</li></ul>
+<article class="pd-card sp-card" data-product="boost">
+<div class="sp-thumb"><img src="/images/thumbs/boost.webp" alt="디스코드 서버부스트 LV.1~3 대표 이미지" width="1000" height="1000" loading="lazy" decoding="async"><div class="sp-badges"><span class="sp-badge">인기</span><button type="button" class="tag sp-tag" data-tag="rocket"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>로켓지급</button><button type="button" class="tag sp-tag" data-tag="as"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg>무상 AS</button></div></div>
+<div class="sp-body">
+<span class="sp-cat">서버부스트</span>
+<h3 class="sp-name">디스코드 서버부스트 LV.1~3</h3>
+<div class="sp-price"><b class="sp-ask">가격 문의</b><small>레벨별 견적</small></div>
+<p class="sp-desc">목표 레벨 맞춤 · 1시간 이내 지급</p>
 </div>
-<div class="x-cact"><button type="button" class="pd-ask x-btn x-btn-line x-grow" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" class="pd-open x-btn x-btn-line">상세 보기</button></div>
+<div class="sp-act"><button type="button" class="pd-open sp-btn sp-btn-line">상세 보기</button><button type="button" class="pd-ask sp-btn sp-btn-w" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div>
 </article>
-<article class="pd-card x-card" data-product="nitro">
-<div class="x-cbody">
-<div class="x-ctop"><span class="x-chip">인증 정품</span><div class="x-price-txt">종류별 안내</div></div>
-<div><h3 class="x-h3">디스코드 니트로</h3><p class="x-desc">니트로 일반 / 베이직 전체 취급. 원하는 기간 선택 가능하며 1:1 상담을 통해 안전하고 빠르게 적용해 드립니다.</p></div>
-<ul class="x-list"><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>니트로 &amp; 니트로 베이직</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>1개월 / 1년 등 기간 선택</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>계정 안전 최우선 원칙</li></ul>
+<article class="pd-card sp-card" data-product="nitro">
+<div class="sp-thumb"><img src="/images/thumbs/bj-nitro.webp" alt="디스코드 니트로 · 니트로 베이직 대표 이미지" width="1000" height="1000" loading="lazy" decoding="async"><div class="sp-badges"><span class="sp-badge">인증 정품</span></div></div>
+<div class="sp-body">
+<span class="sp-cat">니트로</span>
+<h3 class="sp-name">디스코드 니트로 · 니트로 베이직</h3>
+<div class="sp-price"><b class="sp-ask">가격 문의</b><small>종류별 안내</small></div>
+<p class="sp-desc">1개월·1년 등 기간 선택 가능</p>
 </div>
-<div class="x-cact"><button type="button" class="pd-ask x-btn x-btn-line x-grow" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" class="pd-open x-btn x-btn-line">상세 보기</button></div>
+<div class="sp-act"><button type="button" class="pd-open sp-btn sp-btn-line">상세 보기</button><button type="button" class="pd-ask sp-btn sp-btn-w" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div>
 </article>
-<article class="pd-card x-card" data-product="bot">
-<div class="x-cbody">
-<div class="x-ctop"><span class="x-chip">커스텀 개발</span><div class="x-price x-price-sm">₩1,000~</div></div>
-<div><h3 class="x-h3">봇 제작 / 맞춤 세팅</h3><p class="x-desc">원하는 특수 기능 봇 제작(최저가 견적) 및 기존 공개 봇 연동 대행. 월 유지비 없는 영구 운영 가이드를 제공합니다.</p></div>
-<ul class="x-list"><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>맞춤 기능 명령 봇 설계</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>24시간 호스팅 가이드 제공</li><li><svg class="ico" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>추가 유지비용 없는 설계</li></ul>
+<article class="pd-card sp-card" data-product="bot">
+<div class="sp-thumb"><img src="/images/thumbs/bj-bot.webp" alt="디스코드 봇 제작 / 맞춤 세팅 대표 이미지" width="1000" height="1000" loading="lazy" decoding="async"><div class="sp-badges"><span class="sp-badge">커스텀</span></div></div>
+<div class="sp-body">
+<span class="sp-cat">봇</span>
+<h3 class="sp-name">디스코드 봇 제작 / 맞춤 세팅</h3>
+<div class="sp-price"><b>1,000</b>원~</div>
+<p class="sp-desc">맞춤 기능 봇 · 유지비 없는 설계</p>
 </div>
-<div class="x-cact"><button type="button" class="pd-ask x-btn x-btn-line x-grow" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><button type="button" class="pd-open x-btn x-btn-line">상세 보기</button></div>
+<div class="sp-act"><button type="button" class="pd-open sp-btn sp-btn-line">상세 보기</button><button type="button" class="pd-ask sp-btn sp-btn-w" aria-haspopup="menu" aria-expanded="false">문의하기<svg class="pa-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div>
 </article>
-</div>
+</div></div>
+
 </section>
 
 <section id="guide" class="x-wrap x-sec">
