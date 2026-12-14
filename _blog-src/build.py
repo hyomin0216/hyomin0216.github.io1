@@ -91,7 +91,11 @@ def render_blocks(blocks, where):
             out.append(f"<table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>")
         elif kind == "img":
             cap = f"<figcaption>{md(val['caption'])}</figcaption>" if val.get("caption") else ""
-            out.append(f'<figure><img src="{esc(val["src"])}" alt="{esc(val.get("alt", ""))}" loading="lazy" decoding="async">{cap}</figure>')
+            wh = f' width="{int(val["w"])}" height="{int(val["h"])}"' if val.get("w") and val.get("h") else ""
+            im = f'<img src="{esc(val["src"])}" alt="{esc(val.get("alt", ""))}"{wh} loading="lazy" decoding="async">'
+            if val.get("m_src"):
+                im = f'<picture><source media="(max-width: 600px)" srcset="{esc(val["m_src"])}">{im}</picture>'
+            out.append(f'<figure>{im}{cap}</figure>')
         elif kind == "html":
             out.append(str(val))
         else:
@@ -288,7 +292,7 @@ def render_post(p, posts):
         extra = f'<meta name="keywords" content="{esc(p["keywords"])}">\n' + extra
     graph = [
         {"@type": "BlogPosting", "@id": url + "#article", "headline": p["title"], "description": p["description"],
-         "image": OG_IMAGE, "url": url, "mainEntityOfPage": url,
+         "image": ([SITE + b["img"]["src"] for b in p["content"] if isinstance(b, dict) and "img" in b and b["img"]["src"].startswith("/")] + [OG_IMAGE]), "url": url, "mainEntityOfPage": url,
          "datePublished": iso(p["date"]), "dateModified": iso(p["updated"]), "inLanguage": "ko-KR",
          "articleSection": p["category"], "keywords": p["keywords"], "wordCount": p["chars"],
          "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
