@@ -30,6 +30,16 @@
       "h2": "PC에서 방송 보는 법"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-stream-watch/live-badge.webp",
+        "alt": "디스코드 음성 채널에서 LIVE 표시가 있는 사람을 눌러 방송 보기를 누르는 화면",
+        "caption": "① 음성 채널에서 LIVE 표시 ② 방송 보기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-stream-watch/live-badge-m.webp"
+      }
+    },
+    {
       "ol": [
         "서버 왼쪽 채널 목록에서 음성 채널을 봐요. 방송 중인 사람 이름 옆에 빨간 **LIVE** 표시가 붙어 있어요.",
         "그 이름을 누르거나 마우스를 올려 ‘방송 보기’를 눌러요.",

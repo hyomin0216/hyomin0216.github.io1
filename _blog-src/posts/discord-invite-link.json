@@ -30,6 +30,16 @@
       "h3": "PC·웹에서"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-invite-link/invite-share.webp",
+        "alt": "디스코드 초대 만들기 창에서 초대 링크를 복사하는 화면",
+        "caption": "① 채널 옆 초대 아이콘 ② 링크 복사 (아래 ‘초대 링크 편집’에서 기간 변경)",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-invite-link/invite-share-m.webp"
+      }
+    },
+    {
       "ol": [
         "초대할 서버에 들어가요.",
         "채널 이름에 마우스를 올리면 오른쪽에 사람 모양 아이콘(초대 만들기)이 보여요. 이걸 눌러요.",
@@ -53,6 +63,16 @@
     },
     {
       "p": "초대 창 아래쪽 **초대 링크 편집**을 누르면 두 가지를 바꿀 수 있어요."
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-invite-link/invite-edit.webp",
+        "alt": "디스코드 초대 링크 편집 창에서 만료 기간과 최대 사용 횟수를 바꾸는 화면",
+        "caption": "① 만료 기간 ② 최대 사용 횟수 — 안 바꾸면 7일 뒤 만료돼요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-invite-link/invite-edit-m.webp"
+      }
     },
     {
       "ul": [

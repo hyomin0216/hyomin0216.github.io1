@@ -52,6 +52,16 @@
       "h3": "내 연령 그룹은 어디서 보나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-age-verification/account-standing.webp",
+        "alt": "디스코드 사용자 설정 계정 상태 화면의 연령 그룹과 인증하기 버튼",
+        "caption": "① 사용자 설정 → 계정 상태 ② 잘못 분류됐다면 여기서 인증",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-age-verification/account-standing-m.webp"
+      }
+    },
+    {
       "p": "사용자 설정 → **계정 상태**에서 볼 수 있어요. 여기서 잘못 분류됐으면 바로 인증해서 바꿀 수 있어요. 내 연령 그룹은 다른 사람에게는 안 보여요."
     },
     {

@@ -24,6 +24,16 @@
       "h2": "서버 알림을 통째로 줄이려면?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-notification-settings/server-notify.webp",
+        "alt": "디스코드 서버 알림 설정 창에서 @멘션만과 everyone 숨기기를 켜는 화면",
+        "caption": "① 서버 알림을 @멘션만으로 ② @everyone·역할 멘션 숨기기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-notification-settings/server-notify-m.webp"
+      }
+    },
+    {
       "ol": [
         "PC는 서버 이름을 우클릭, 휴대폰은 서버 아이콘을 길게 눌러요.",
         "**알림 설정**으로 들어가요.",

@@ -83,6 +83,16 @@
       "h2": "테러를 미리 막는 설정 8가지"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-server-raid-protection/safety.webp",
+        "alt": "디스코드 서버 설정 안전 설정에서 2단계 인증 필수와 인증 레벨, 레이드 보호를 켜는 화면",
+        "caption": "① 서버 설정 → 안전 설정 ② 관리 작업 2단계 인증 필수부터 켜기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-server-raid-protection/safety-m.webp"
+      }
+    },
+    {
       "p": "메뉴 이름은 앱 버전에 따라 조금씩 다를 수 있어요. 대부분 **서버 설정 → 안전 설정(Safety Setup)**과 **역할** 메뉴에 있어요."
     },
     {

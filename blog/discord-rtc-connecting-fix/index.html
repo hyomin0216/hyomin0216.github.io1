@@ -54,6 +54,7 @@
    "headline": "디스코드 RTC 연결 중·경로 없음 해결법: 음성 채널 연결이 안 되거나 끊길 때",
    "description": "디스코드(디코) 음성 채널에 들어가면 ‘RTC 연결 중’, ‘경로 없음’, ‘ICE 확인 중’에서 멈추거나 통화가 자꾸 끊길 때 해결하는 법을 적었어요. 원인, PC·휴대폰에서 순서대로 해볼 것, 서버 운영자가 할 수 있는 것까지 담았어요.",
    "image": [
+    "https://www.rito0223.com/images/blog/discord-rtc-connecting-fix/rtc-status.webp",
     "https://www.rito0223.com/images/brand/og-image.png"
    ],
    "url": "https://www.rito0223.com/blog/discord-rtc-connecting-fix/",
@@ -63,7 +64,7 @@
    "inLanguage": "ko-KR",
    "articleSection": "디스코드 사용법",
    "keywords": "디스코드 연결, 디스코드 RTC 연결 중, 디스코드 경로 없음, 디스코드 연결 안됨, 디코 연결 오류, 디스코드 끊김, 디스코드 음성 연결, 디스코드 통화 끊김",
-   "wordCount": 1505,
+   "wordCount": 1531,
    "author": {
     "@id": "https://www.rito0223.com/#org"
    },
@@ -257,6 +258,7 @@
 <p>음성 채널을 눌렀는데 왼쪽 아래에 ‘RTC 연결 중’만 계속 떠 있고 아무 소리도 안 나는 경우가 있어요. 친구들은 다 들어가 있는데 나만 못 들어가면 정말 답답하죠.</p>
 <p>이 문제는 마이크 문제가 아니라 연결 문제예요. 원인과 해결 순서를 차례로 적어 볼게요.</p>
 <h2 id="RTC-연결-중-경로-없음은-무슨-뜻인가요">RTC 연결 중, 경로 없음은 무슨 뜻인가요?</h2>
+<figure><picture><source media="(max-width: 600px)" srcset="/images/blog/discord-rtc-connecting-fix/rtc-status-m.webp"><img src="/images/blog/discord-rtc-connecting-fix/rtc-status.webp" alt="디스코드 음성 패널에 RTC 연결 중이 표시된 모습과 상태별 의미" width="1200" height="720" loading="lazy" decoding="async"></picture><figcaption>앞의 세 가지는 대부분 내 쪽 연결(방화벽·VPN) 문제예요</figcaption></figure>
 <p>디스코드는 음성과 화면공유를 실시간 연결(RTC)로 주고받아요. 음성 채널에 들어갈 때 이 연결을 만드는 중이라는 뜻이고, 몇 초 안에 끝나야 정상이에요. 계속 멈춰 있으면 중간에서 무언가 막고 있는 거예요.</p>
 <ul><li><strong>RTC 연결 중 / 연결 중</strong>: 음성 서버와 연결을 만드는 중에 멈춤</li><li><strong>ICE 확인 중</strong>: 연결할 길을 찾는 중에 멈춤</li><li><strong>경로 없음(No Route)</strong>: 연결할 길을 못 찾음</li><li><strong>엔드포인트 대기 중</strong>: 디스코드 음성 서버 응답을 기다리는 중</li></ul>
 <p>디스코드 공식 안내로는 앞의 세 가지는 대부분 방화벽이나 VPN처럼 <strong>내 쪽 연결을 방해하는 것</strong> 때문이고, 엔드포인트 대기 중은 디스코드 서버에 문제가 있을 때 드물게 나와요.</p>

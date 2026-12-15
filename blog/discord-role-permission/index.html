@@ -54,6 +54,8 @@
    "headline": "디스코드 역할 만들기와 권한 설정: 색깔·순서·채널별 권한 한 번에 정리",
    "description": "디스코드(디코) 역할 만드는 법, 역할 색깔과 따로 표시하기, 역할 순서가 중요한 이유, 위험한 권한, 채널별 권한 설정, 역할 아이콘(부스트 레벨 2)까지 적었어요.",
    "image": [
+    "https://www.rito0223.com/images/blog/discord-role-permission/role-edit.webp",
+    "https://www.rito0223.com/images/blog/discord-role-permission/channel-perm.webp",
     "https://www.rito0223.com/images/brand/og-image.png"
    ],
    "url": "https://www.rito0223.com/blog/discord-role-permission/",
@@ -63,7 +65,7 @@
    "inLanguage": "ko-KR",
    "articleSection": "서버 세팅 가이드",
    "keywords": "디스코드 역할, 디스코드 권한, 디스코드 역할 만들기, 디스코드 권한 설정, 디코 역할, 디스코드 역할 색깔, 디스코드 채널 권한, 디스코드 역할 아이콘",
-   "wordCount": 1529,
+   "wordCount": 1587,
    "author": {
     "@id": "https://www.rito0223.com/#org"
    },
@@ -257,6 +259,7 @@
 <p>서버 운영에서 제일 많이 꼬이는 게 역할이랑 권한이에요. “분명히 권한 줬는데 왜 안 보여요?”, “봇이 역할을 못 줘요” 같은 문제는 거의 다 여기서 생겨요.</p>
 <p>역할 만드는 법부터, 순서가 왜 중요한지, 채널별로 권한을 거는 법까지 차례로 적어 볼게요.</p>
 <h2 id="디스코드-역할은-어떻게-만드나요">디스코드 역할은 어떻게 만드나요?</h2>
+<figure><picture><source media="(max-width: 600px)" srcset="/images/blog/discord-role-permission/role-edit-m.webp"><img src="/images/blog/discord-role-permission/role-edit.webp" alt="디스코드 서버 설정 역할 편집 화면에서 권한을 켜는 모습" width="1200" height="720" loading="lazy" decoding="async"></picture><figcaption>① 서버 설정 → 역할 ② 권한 탭에서 필요한 권한만 켜기</figcaption></figure>
 <ol><li>서버 이름을 눌러 <strong>서버 설정 → 역할</strong>로 들어가요.</li><li><strong>역할 만들기</strong>를 눌러요.</li><li><strong>표시</strong> 탭에서 이름과 색깔을 정해요.</li><li><strong>권한</strong> 탭에서 이 역할이 할 수 있는 일을 켜고 저장해요.</li></ol>
 <p>멤버에게 역할을 주려면 멤버 목록에서 이름을 우클릭(휴대폰은 길게 누르기)하고 <strong>역할</strong>에서 체크하면 돼요.</p>
 <h3>같이 켜 두면 좋은 설정</h3>
@@ -272,6 +275,7 @@
 <h2 id="everyone-역할은-뭔가요">@everyone 역할은 뭔가요?</h2>
 <p>서버에 있는 모든 사람이 자동으로 가진 기본 역할이에요. 지울 수 없고, 여기서 정한 권한이 모든 사람의 기본값이 돼요. 그래서 @everyone 권한은 최소한으로 두고, 필요한 권한은 다른 역할에 따로 주는 게 안전해요.</p>
 <h2 id="채널마다-권한을-다르게-하려면">채널마다 권한을 다르게 하려면?</h2>
+<figure><picture><source media="(max-width: 600px)" srcset="/images/blog/discord-role-permission/channel-perm-m.webp"><img src="/images/blog/discord-role-permission/channel-perm.webp" alt="디스코드 채널 권한에서 everyone은 메시지 보내기 거부, 운영진은 허용하는 예시" width="1200" height="720" loading="lazy" decoding="async"></picture><figcaption>✓ 허용 · / 기본값 · ✗ 거부 — 공지 채널은 @everyone 쓰기 ✗, 운영진만 ✓</figcaption></figure>
 <ol><li>채널 이름 옆 톱니바퀴(채널 편집)를 누르고 <strong>권한</strong>으로 들어가요.</li><li><strong>역할 또는 멤버 추가</strong>로 권한을 바꿀 역할을 골라요.</li><li>권한마다 <strong>✓(허용)</strong>, <strong>/(기본값 따르기)</strong>, <strong>✗(거부)</strong> 중에 골라요.</li></ol>
 <p>예를 들어 공지 채널은 @everyone의 ‘메시지 보내기’를 ✗로, 운영진 역할만 ✓로 두면 운영진만 글을 쓸 수 있는 공지방이 돼요. 비공개 채널 만드는 법은 <a href="/blog/discord-channel-guide/">디스코드 채널 만들기</a>에 있어요.</p>
 <blockquote><p>권한을 걸고 나서 잘 됐는지 확인하려면 서버 설정 → 역할에서 역할을 고르고 <strong>역할로 서버 보기</strong>를 눌러 보세요. 그 역할을 가진 사람 눈에 서버가 어떻게 보이는지 그대로 볼 수 있어요.</p></blockquote>

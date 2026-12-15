@@ -24,6 +24,16 @@
       "p": "자주 쓰는 것부터 바로 따라 쓸 수 있게 적어 볼게요. 앞에 적은 대로 입력하면 오른쪽처럼 보여요."
     },
     {
+      "img": {
+        "src": "/images/blog/discord-text-formatting/format-cheatsheet.webp",
+        "alt": "디스코드 채팅 꾸미기 문법(큰 글씨, 굵게, 취소선, 스포일러, 코드, 인용, 작은 글씨)과 결과 비교",
+        "caption": "자주 쓰는 꾸미기 문법 한눈에 보기 (코드 기호는 영어 자판에서)",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-text-formatting/format-cheatsheet-m.webp"
+      }
+    },
+    {
       "h2": "디스코드 코드블록은 어떻게 쓰나요?"
     },
     {

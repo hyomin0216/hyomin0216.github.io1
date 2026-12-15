@@ -27,6 +27,16 @@
       "h2": "RTC 연결 중, 경로 없음은 무슨 뜻인가요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-rtc-connecting-fix/rtc-status.webp",
+        "alt": "디스코드 음성 패널에 RTC 연결 중이 표시된 모습과 상태별 의미",
+        "caption": "앞의 세 가지는 대부분 내 쪽 연결(방화벽·VPN) 문제예요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-rtc-connecting-fix/rtc-status-m.webp"
+      }
+    },
+    {
       "p": "디스코드는 음성과 화면공유를 실시간 연결(RTC)로 주고받아요. 음성 채널에 들어갈 때 이 연결을 만드는 중이라는 뜻이고, 몇 초 안에 끝나야 정상이에요. 계속 멈춰 있으면 중간에서 무언가 막고 있는 거예요."
     },
     {

@@ -30,6 +30,16 @@
       "h2": "서버 나가는 법 (멤버)"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-server-leave-delete-transfer/leave.webp",
+        "alt": "디스코드 서버 메뉴 맨 아래 서버 나가기 위치",
+        "caption": "① 서버 이름 누르기(또는 아이콘 우클릭) ② 맨 아래 서버 나가기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-server-leave-delete-transfer/leave-m.webp"
+      }
+    },
+    {
       "ul": [
         "**PC**: 왼쪽 서버 목록에서 서버 아이콘을 우클릭 → ‘서버 나가기’",
         "**휴대폰**: 서버에 들어가서 위쪽 서버 이름을 누르고 → 메뉴 아래쪽 ‘서버 나가기’"
@@ -46,6 +56,16 @@
     },
     {
       "h2": "서버 주인을 넘기는 법 (소유권 이전)"
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-server-leave-delete-transfer/transfer.webp",
+        "alt": "디스코드 서버 설정 멤버 목록에서 소유권 이전을 누르는 화면",
+        "caption": "① 서버 설정 → 멤버 ② 넘길 사람 ⋯ → 소유권 이전",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-server-leave-delete-transfer/transfer-m.webp"
+      }
     },
     {
       "p": "서버는 남기고 나만 빠지고 싶다면 소유권을 넘기면 돼요. 넘길 사람이 서버에 들어와 있어야 해요."

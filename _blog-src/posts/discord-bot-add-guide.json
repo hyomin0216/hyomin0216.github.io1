@@ -33,6 +33,16 @@
       "h3": "방법 1. 봇 초대 링크로 추가"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-bot-add-guide/authorize.webp",
+        "alt": "디스코드 봇 초대 화면에서 서버를 고르고 권한을 확인한 뒤 승인하는 모습",
+        "caption": "① 봇을 넣을 서버 고르기 ② 권한 확인(관리자는 신중하게) ③ 승인",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-bot-add-guide/authorize-m.webp"
+      }
+    },
+    {
       "ol": [
         "넣고 싶은 봇의 공식 사이트에서 **초대(Invite) / 서버에 추가** 버튼을 누릅니다.",
         "디스코드 로그인 후 **서버 선택** 목록에서 봇을 넣을 서버를 고릅니다.",

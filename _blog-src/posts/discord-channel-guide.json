@@ -30,6 +30,16 @@
       "h3": "PC·웹에서"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-channel-guide/create-channel.webp",
+        "alt": "디스코드 채널 만들기 창에서 채널 유형과 이름, 비공개 여부를 정하는 화면",
+        "caption": "① 채널 유형 ② 이름 ③ 채널 만들기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-channel-guide/create-channel-m.webp"
+      }
+    },
+    {
       "ol": [
         "채널을 넣을 카테고리 이름 옆 **+** 버튼을 눌러요. 서버 이름 메뉴에서 **채널 만들기**를 눌러도 돼요.",
         "채널 종류를 고르고 이름을 적어요.",

@@ -71,6 +71,16 @@
       "h2": "진짜 선물과 가짜를 구별하는 5가지 체크"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-free-nitro-scam/real-vs-fake.webp",
+        "alt": "디스코드 진짜 니트로 선물과 가짜 선물 링크 메시지를 비교한 그림",
+        "caption": "진짜 선물은 DM 안 선물 카드로 오고, 다시 로그인하라고 하지 않아요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-free-nitro-scam/real-vs-fake-m.webp"
+      }
+    },
+    {
       "ol": [
         "**니트로는 유료예요.** 모르는 사람이 이유 없이 무료로 주는 경우는 거의 없어요. ‘공짜’라는 말부터 의심하세요.",
         "**링크 주소를 한 글자씩 보세요.** `discord`를 `dlscord`, `discorcl`, `disc0rd`처럼 살짝 바꾼 주소가 가장 흔해요. 진짜 선물 링크는 `discord.gift` 또는 `discord.com` 주소예요.",

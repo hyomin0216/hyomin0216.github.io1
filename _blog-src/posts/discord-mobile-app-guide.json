@@ -45,6 +45,16 @@
       "h2": "디스코드 모바일 화면은 어떻게 생겼나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-mobile-app-guide/you-bar.webp",
+        "alt": "디스코드 휴대폰 앱 화면 아래 You Bar와 주요 동작을 설명한 그림",
+        "caption": "요즘 디스코드 앱은 화면 맨 아래 내 프로필 줄에서 대부분 시작해요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-mobile-app-guide/you-bar-m.webp"
+      }
+    },
+    {
       "p": "요즘 앱은 화면 맨 아래에 내 프로필 사진, 이름, 상태가 보이는 줄이 항상 떠 있어요. 디스코드는 이걸 ‘You Bar’라고 불러요. 대부분의 메뉴가 여기서 시작해요."
     },
     {

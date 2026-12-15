@@ -45,6 +45,16 @@
       "h2": "2단계 인증은 어떻게 켜나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-account-security/two-factor.webp",
+        "alt": "디스코드 사용자 설정 내 계정 화면에서 2단계 인증 활성화 버튼 위치",
+        "caption": "① 사용자 설정 → 내 계정 ② 2단계 인증 활성화",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-account-security/two-factor-m.webp"
+      }
+    },
+    {
       "p": "2단계 인증을 켜 두면 비밀번호가 새도 내 휴대폰 없이는 로그인이 안 돼요. 계정 보안에서 가장 효과가 큰 설정이에요."
     },
     {
@@ -63,6 +73,16 @@
     },
     {
       "h2": "내 계정에 로그인된 기기는 어떻게 확인하나요?"
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-account-security/devices.webp",
+        "alt": "디스코드 사용자 설정 기기 화면에서 모르는 기기를 로그아웃하는 위치",
+        "caption": "① 사용자 설정 → 기기 ② 모르는 기기는 바로 로그아웃",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-account-security/devices-m.webp"
+      }
     },
     {
       "p": "사용자 설정 → **기기**에 들어가면 지금 로그인된 컴퓨터와 휴대폰이 다 나와요. 모르는 기기가 있으면 그 기기만 로그아웃시키거나, **다른 모든 기기에서 로그아웃**으로 한 번에 정리할 수 있어요."

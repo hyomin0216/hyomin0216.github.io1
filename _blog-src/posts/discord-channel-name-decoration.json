@@ -82,6 +82,16 @@
       "h2": "바로 쓰는 꾸미기 예시"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-channel-name-decoration/before-after.webp",
+        "alt": "디스코드 채널 이름을 이모지와 구분선으로 꾸미기 전과 후 비교",
+        "caption": "같은 규칙(이모지 + ┃ + 이름)으로 맞추면 훨씬 정돈돼 보여요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-channel-name-decoration/before-after-m.webp"
+      }
+    },
+    {
       "p": "아래 예시는 그대로 복사해서 써도 돼요. 한 서버 안에서는 **한 가지 스타일만 골라 통일**하는 게 가장 깔끔해요."
     },
     {

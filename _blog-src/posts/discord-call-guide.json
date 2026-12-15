@@ -30,6 +30,16 @@
       "h2": "친구와 1:1 통화는 어떻게 하나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-call-guide/dm-call.webp",
+        "alt": "디스코드 DM 화면 위쪽의 음성 통화와 영상 통화 버튼 위치",
+        "caption": "DM 위쪽 전화 버튼은 음성 통화, 카메라 버튼은 영상 통화",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-call-guide/dm-call-m.webp"
+      }
+    },
+    {
       "ul": [
         "**PC**: 친구와의 DM을 열고 위쪽 전화 버튼(음성) 또는 카메라 버튼(영상)을 눌러요",
         "**휴대폰**: DM을 열고 위쪽 전화 버튼이나 카메라 버튼을 눌러요"

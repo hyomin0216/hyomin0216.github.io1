@@ -34,6 +34,16 @@
       ]
     },
     {
+      "img": {
+        "src": "/images/blog/discord-block-ignore/block-menu.webp",
+        "alt": "디스코드 멤버 목록에서 사용자 메뉴를 열어 차단을 누르는 화면",
+        "caption": "① 상대 프로필(또는 이름 우클릭) ② … 메뉴에서 차단",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-block-ignore/block-menu-m.webp"
+      }
+    },
+    {
       "h2": "차단하면 어떻게 되나요?"
     },
     {
@@ -59,6 +69,16 @@
     },
     {
       "p": "차단은 너무 세게 느껴질 때 쓰는 게 **무시하기**예요. 친구 관계는 그대로 두고, 상대 쪽 소식만 내 화면에서 숨겨요."
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-block-ignore/block-vs-ignore.webp",
+        "alt": "디스코드 차단과 무시하기의 차이를 비교한 그림",
+        "caption": "차단은 확실하게, 무시하기는 상대가 모르게",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-block-ignore/block-vs-ignore-m.webp"
+      }
     },
     {
       "ul": [

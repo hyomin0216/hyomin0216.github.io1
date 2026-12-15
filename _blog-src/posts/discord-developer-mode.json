@@ -27,6 +27,16 @@
       "h2": "디스코드 개발자 모드는 어떻게 켜나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-developer-mode/dev-mode.webp",
+        "alt": "디스코드 사용자 설정 고급 메뉴의 개발자 모드 스위치",
+        "caption": "① 사용자 설정 → 고급 ② 개발자 모드 켜기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-developer-mode/dev-mode-m.webp"
+      }
+    },
+    {
       "ul": [
         "**PC·웹**: 왼쪽 아래 톱니바퀴(사용자 설정) → 앱 설정의 **고급** → **개발자 모드** 켜기",
         "**휴대폰**: 화면 아래쪽 내 프로필 → 오른쪽 위 톱니바퀴 → **고급** → **개발자 모드** 켜기"
@@ -37,6 +47,16 @@
     },
     {
       "h2": "개발자 모드를 켜면 뭐가 생기나요?"
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-developer-mode/copy-id.webp",
+        "alt": "디스코드에서 사용자 이름을 우클릭해 사용자 ID 복사를 누르는 화면",
+        "caption": "개발자 모드를 켜면 우클릭 메뉴 맨 아래에 ‘ID 복사’가 생겨요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-developer-mode/copy-id-m.webp"
+      }
     },
     {
       "p": "우클릭(휴대폰은 길게 누르기) 메뉴 맨 아래에 ID 복사가 생겨요."

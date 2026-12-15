@@ -35,6 +35,16 @@
       ]
     },
     {
+      "img": {
+        "src": "/images/blog/discord-mic-sound-fix/voice-settings.webp",
+        "alt": "디스코드 음성 및 비디오 설정에서 입력 장치와 출력 장치, 마이크 테스트 위치",
+        "caption": "① 사용자 설정 → 음성 및 비디오 ② 입력·출력 장치 확인 ③ 마이크 테스트",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-mic-sound-fix/voice-settings-m.webp"
+      }
+    },
+    {
       "h2": "마이크 테스트는 되는데 상대가 못 듣는다면?"
     },
     {

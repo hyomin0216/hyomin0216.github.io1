@@ -30,6 +30,16 @@
       "h3": "PC·웹에서"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-custom-emoji/emoji-upload.webp",
+        "alt": "디스코드 서버 설정 이모지 화면의 이모지 업로드 버튼과 남은 칸",
+        "caption": "① 서버 설정 → 이모지 ② 이모지 업로드",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-custom-emoji/emoji-upload-m.webp"
+      }
+    },
+    {
       "ol": [
         "서버 이름을 눌러 **서버 설정**으로 들어가요.",
         "왼쪽 메뉴에서 **이모지**를 눌러요.",

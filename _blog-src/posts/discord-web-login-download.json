@@ -41,6 +41,16 @@
       "h2": "QR코드 로그인은 어떻게 하나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-web-login-download/qr-login.webp",
+        "alt": "디스코드 웹 로그인 화면 오른쪽의 QR 코드 로그인 위치",
+        "caption": "비밀번호 대신 오른쪽 QR 코드를 휴대폰 앱(설정 → QR 코드 스캔)으로 찍어도 돼요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-web-login-download/qr-login-m.webp"
+      }
+    },
+    {
       "p": "휴대폰 디스코드 앱이 이미 로그인돼 있다면, 비밀번호를 치지 않고 PC에 로그인할 수 있어요."
     },
     {

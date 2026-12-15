@@ -27,6 +27,16 @@
       "h3": "PC·웹에서"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-nitro-gift-cancel/gift-icon.webp",
+        "alt": "디스코드 DM 메시지 입력창 오른쪽의 선물 아이콘 위치",
+        "caption": "PC에서는 DM 입력창 오른쪽 선물(🎁) 아이콘을 눌러요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-nitro-gift-cancel/gift-icon-m.webp"
+      }
+    },
+    {
       "ol": [
         "선물할 친구와의 DM을 열어요.",
         "메시지 입력창 오른쪽에 있는 선물(🎁) 아이콘을 눌러요.",
@@ -73,6 +83,16 @@
     },
     {
       "h2": "디스코드 니트로 구독 해지는 어떻게 하나요?"
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-nitro-gift-cancel/cancel.webp",
+        "alt": "디스코드 사용자 설정 구독 화면의 구독 취소 버튼 위치",
+        "caption": "① 사용자 설정 → 구독 ② 구독 취소",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-nitro-gift-cancel/cancel-m.webp"
+      }
     },
     {
       "ul": [

@@ -65,6 +65,16 @@
       "h2": "서버 별명 바꾸는 법"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-nickname-change/server-profile.webp",
+        "alt": "디스코드 서버에서 내 이름을 우클릭해 서버 프로필 편집을 누르는 화면",
+        "caption": "① 서버에서 내 이름 우클릭 ② 서버 프로필 편집 → 서버 별명",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-nickname-change/server-profile-m.webp"
+      }
+    },
+    {
       "ol": [
         "별명을 바꿀 서버에 들어가요.",
         "오른쪽 멤버 목록이나 채팅에서 내 이름을 우클릭해요. (휴대폰은 서버 이름 → 서버 프로필 편집)",

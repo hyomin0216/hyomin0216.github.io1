@@ -46,6 +46,16 @@
       "h3": "내 계정에 추가하기 (관리자가 아니어도 돼요)"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-translate-language/translate-app.webp",
+        "alt": "디스코드 외국어 메시지를 우클릭해 앱 메뉴에서 번역 앱을 고르는 화면",
+        "caption": "① 메시지 우클릭(또는 ⋯) ② 앱 → 번역 앱 · 결과는 나한테만 보여요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-translate-language/translate-app-m.webp"
+      }
+    },
+    {
       "ol": [
         "앱 디렉터리에서 “translate”를 검색해요.",
         "번역 앱을 골라 **앱 추가 → 내 앱에 추가**를 눌러요.",

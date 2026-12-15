@@ -27,6 +27,16 @@
       "h2": "디스코드 역할은 어떻게 만드나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-role-permission/role-edit.webp",
+        "alt": "디스코드 서버 설정 역할 편집 화면에서 권한을 켜는 모습",
+        "caption": "① 서버 설정 → 역할 ② 권한 탭에서 필요한 권한만 켜기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-role-permission/role-edit-m.webp"
+      }
+    },
+    {
       "ol": [
         "서버 이름을 눌러 **서버 설정 → 역할**로 들어가요.",
         "**역할 만들기**를 눌러요.",
@@ -89,6 +99,16 @@
     },
     {
       "h2": "채널마다 권한을 다르게 하려면?"
+    },
+    {
+      "img": {
+        "src": "/images/blog/discord-role-permission/channel-perm.webp",
+        "alt": "디스코드 채널 권한에서 everyone은 메시지 보내기 거부, 운영진은 허용하는 예시",
+        "caption": "✓ 허용 · / 기본값 · ✗ 거부 — 공지 채널은 @everyone 쓰기 ✗, 운영진만 ✓",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-role-permission/channel-perm-m.webp"
+      }
     },
     {
       "ol": [

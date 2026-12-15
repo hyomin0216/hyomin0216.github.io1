@@ -27,6 +27,16 @@
       "h2": "디스코드 서버 부스트는 어떻게 하나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/how-to-boost-discord-server/boost-menu.webp",
+        "alt": "디스코드 서버 이름 메뉴에서 서버 부스트를 누르는 화면",
+        "caption": "① 서버 이름 누르기 ② 서버 부스트 → 이 서버 부스트하기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/how-to-boost-discord-server/boost-menu-m.webp"
+      }
+    },
+    {
       "p": "PC와 모바일 모두 순서는 같아요."
     },
     {

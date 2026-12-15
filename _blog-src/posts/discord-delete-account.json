@@ -53,6 +53,16 @@
       "h2": "PC에서 계정 삭제하는 법"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-delete-account/delete-buttons.webp",
+        "alt": "디스코드 사용자 설정 내 계정 맨 아래의 계정 비활성화와 계정 삭제 버튼",
+        "caption": "① 사용자 설정 → 내 계정 ② 맨 아래 계정 삭제(쉬려면 비활성화)",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-delete-account/delete-buttons-m.webp"
+      }
+    },
+    {
       "ol": [
         "왼쪽 아래 톱니바퀴(사용자 설정)를 눌러요.",
         "‘내 계정’에서 맨 아래까지 내려요.",

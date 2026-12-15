@@ -44,6 +44,16 @@
       ]
     },
     {
+      "img": {
+        "src": "/images/blog/discord-orbs-quests/quest.webp",
+        "alt": "디스코드 퀘스트를 수락하고 조건을 채워 오브를 받는 순서",
+        "caption": "퀘스트 수락 → 조건 채우기 → 보상 받기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-orbs-quests/quest-m.webp"
+      }
+    },
+    {
       "p": "지금 가진 오브는 퀘스트 홈이나 상점 오른쪽 위에서 볼 수 있어요. 퀘스트는 나라와 기기마다 열리는 게 달라서, 사람마다 보이는 퀘스트가 다를 수 있어요."
     },
     {

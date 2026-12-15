@@ -30,6 +30,16 @@
       "h3": "PC·웹에서"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-photo-file-upload/upload.webp",
+        "alt": "디스코드 채팅 입력창 왼쪽 플러스 버튼을 눌러 파일 업로드를 고르는 화면",
+        "caption": "① 입력창 왼쪽 + ② 파일 업로드 (끌어다 놓기·Ctrl+V도 돼요)",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-photo-file-upload/upload-m.webp"
+      }
+    },
+    {
       "ul": [
         "**끌어다 놓기**: 사진 파일을 채팅창 위로 끌어다 놓으면 올라가요",
         "**붙여 넣기**: 캡처한 화면이나 복사한 사진을 채팅창에서 Ctrl+V 하면 바로 올라가요",

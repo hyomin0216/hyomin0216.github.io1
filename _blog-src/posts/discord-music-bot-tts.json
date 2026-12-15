@@ -35,6 +35,16 @@
       ]
     },
     {
+      "img": {
+        "src": "/images/blog/discord-music-bot-tts/slash.webp",
+        "alt": "디스코드 채팅창에 슬래시를 입력해 노래봇 명령어 목록을 띄운 화면",
+        "caption": "음성 채널에 먼저 들어간 뒤, 채팅창에 / 를 치면 봇 명령어가 떠요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-music-bot-tts/slash-m.webp"
+      }
+    },
+    {
       "p": "봇을 넣으려면 서버 주인이거나 서버 관리하기 권한이 있어야 해요. 봇 추가 과정은 [디스코드 봇 추가하는 법](/blog/discord-bot-add-guide/)에 자세히 적어 뒀어요."
     },
     {

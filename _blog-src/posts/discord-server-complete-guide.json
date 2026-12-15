@@ -58,6 +58,16 @@
       "h2": "3단계. 채널과 카테고리를 짜요"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-server-complete-guide/channel-layout.webp",
+        "alt": "디스코드 서버 채널을 안내, 채팅, 음성, 운영진 카테고리 순서로 짠 예시",
+        "caption": "안내 → 채팅 → 음성 → 운영진 순서로 카테고리를 묶어요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-server-complete-guide/channel-layout-m.webp"
+      }
+    },
+    {
       "p": "채널은 ‘처음 온 사람이 위에서 아래로 읽어 내려가는 순서’로 놓는 게 핵심이에요. 보통 안내(공지·규칙) → 대화 → 음성 → 운영진 순서예요. 비슷한 채널은 카테고리로 묶어서 권한도 한 번에 거세요."
     },
     {

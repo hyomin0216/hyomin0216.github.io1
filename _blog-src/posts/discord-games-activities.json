@@ -44,6 +44,16 @@
       "h2": "음성 채널에서 액티비티는 어떻게 시작하나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-games-activities/activity.webp",
+        "alt": "디스코드 음성 채널에서 앱 실행 버튼을 눌러 게임을 고르는 화면",
+        "caption": "① 앱 실행(로켓) 버튼 ② 하고 싶은 게임 고르기",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-games-activities/activity-m.webp"
+      }
+    },
+    {
       "ol": [
         "서버의 음성 채널에 들어가요.",
         "통화 화면 아래쪽 **앱 실행** 버튼(로켓 모양)을 눌러요.",

@@ -27,6 +27,16 @@
       "h2": "디스코드 오버레이는 어떻게 켜나요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-overlay/overlay.webp",
+        "alt": "디스코드 사용자 설정 게임 오버레이 화면의 게임 내 오버레이 활성화 스위치",
+        "caption": "① 사용자 설정 → 게임 오버레이 ② 게임 내 오버레이 활성화",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-overlay/overlay-m.webp"
+      }
+    },
+    {
       "ol": [
         "디스코드 PC 앱에서 왼쪽 아래 톱니바퀴(사용자 설정)를 눌러요.",
         "왼쪽 메뉴 **게임 오버레이**로 들어가요.",

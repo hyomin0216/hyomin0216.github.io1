@@ -52,6 +52,16 @@
       "h3": "3. 캐시 폴더 지우기"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-not-opening-fix/cache-folders.webp",
+        "alt": "윈도우 실행 창에 %appdata%\\discord를 입력하고 Cache, Code Cache, GPUCache 폴더를 지우는 모습",
+        "caption": "① Win + R → %appdata%\\discord ② Cache·Code Cache·GPUCache 폴더만 삭제",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-not-opening-fix/cache-folders-m.webp"
+      }
+    },
+    {
       "ol": [
         "작업 관리자에서 디스코드를 **완전히 종료**합니다.",
         "`Win + R` 을 누르고 `%appdata%\\discord` 를 입력해 엽니다.",

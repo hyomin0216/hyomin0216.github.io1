@@ -48,6 +48,16 @@
       "h2": "서버제작을 맡기면 뭐가 다른가요?"
     },
     {
+      "img": {
+        "src": "/images/blog/discord-server-creation-checklist/diy-vs-pro.webp",
+        "alt": "디스코드 서버를 직접 만들 때와 서버제작을 맡길 때의 차이 비교",
+        "caption": "작은 친구 서버는 직접, 공개·대형 서버는 맡기는 게 빨라요",
+        "w": 1200,
+        "h": 720,
+        "m_src": "/images/blog/discord-server-creation-checklist/diy-vs-pro-m.webp"
+      }
+    },
+    {
       "p": "제일 큰 차이는 시간이에요. 처음 해 보면 며칠씩 걸리는 걸, 해 본 사람이 하면 훨씬 빨리 끝나요. 권한 실수 같은 것도 처음부터 안 생기고요."
     },
     {
