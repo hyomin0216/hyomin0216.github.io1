@@ -9,7 +9,7 @@
  *   - 다시 보지 않기: 이 기기에서는 같은 팝업이 다시 안 떠요.
  */
 (function () {
-  var IMAGE = '/images/popup/notice-20261124.png';
+  var IMAGE = '';   // 2026-12-22 비활성화. 다시 켤 때 이미지 주소를 넣어요 (이전: /images/popup/notice-20261124.png)
   var LINK = '';
   var VERSION = '20261124';
   var ALT = '안내사항: 번개장터 상점 일시 이용 제한 안내, 카카오톡 구매·문의는 정상 운영';
