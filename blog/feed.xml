@@ -6,7 +6,23 @@
   <atom:link href="https://www.rito0223.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>디스코드 서버 세팅·서버부스트·니트로·보안 정보 가이드</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 15 Dec 2026 11:13:04 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 15:39:41 +0900</lastBuildDate>
+  <item>
+   <title>디스코드에서 전화번호 인증이 필요하다고 뜰 때 이렇게 하면 돼요</title>
+   <link>https://www.rito0223.com/blog/discord-phone-verification/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-phone-verification/</guid>
+   <category>디스코드 사용법</category>
+   <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드(디코)에서 ‘인증이 필요해요’가 뜨거나 서버가 전화번호 인증을 요구할 때 휴대폰 번호로 인증하는 방법을 그림으로 정리했어요. 번호 변경·삭제하는 곳, 인증이 안 되는 이유(다른 계정에 연결된 번호, 인터넷전화 번호, 너무 잦은 시도)와 해결법, 인증 코드 사기 주의점까지 담았어요.</description>
+  </item>
+  <item>
+   <title>디스코드 서버에서 욕설과 금지어를 자동으로 막는 방법을 알려드려요</title>
+   <link>https://www.rito0223.com/blog/discord-automod-word-filter/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-automod-word-filter/</guid>
+   <category>운영 팁</category>
+   <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드(디코) 서버에서 욕설·광고·금지어를 자동으로 막는 AutoMod 설정법을 그림으로 정리했어요. 안전 설정에서 규칙 만드는 곳, 한국어 금지어를 직접 넣어야 하는 이유, 와일드카드(*) 쓰는 법, 차단·알림·타임아웃 고르기, 예외 역할·채널, 설정했는데 안 걸릴 때 확인할 것까지 담았어요.</description>
+  </item>
   <item>
    <title>디스코드 유튜브 같이 보는 법: Watch Together 시작·사용법과 안 될 때 (PC·모바일)</title>
    <link>https://www.rito0223.com/blog/discord-youtube-watch-together/</link>
