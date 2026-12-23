@@ -1,21 +1,27 @@
 /* Rito0223 첫 방문 팝업
- * 바꾸는 곳은 아래 설정 세 줄뿐이에요.
+ * 바꾸는 곳은 아래 설정 줄들이에요.
  *   IMAGE   : 세로 이미지 주소 (권장 1080×1350). 비워 두면 팝업이 뜨지 않아요.
  *   LINK    : 이미지를 눌렀을 때 갈 주소. 비워 두면 눌러도 이동하지 않아요.
  *   VERSION : 이미지를 새로 바꿀 때 숫자를 올리면 '다시 보지 않기'를 눌렀던 사람에게도 새 팝업이 한 번 떠요.
+ *   START / END : 뜨기 시작하는 시각과 끝나는 시각. 비워 두면 제한이 없어요.
  * 동작
  *   - 사이트에 처음 들어온 페이지에서만 떠요. 같은 방문 중 다른 페이지로 가면 안 떠요.
  *   - 닫기: 이번 방문에서만 닫혀요. 다음에 새로 들어오면 다시 떠요.
  *   - 다시 보지 않기: 이 기기에서는 같은 팝업이 다시 안 떠요.
  */
 (function () {
-  var IMAGE = '';   // 2026-12-22 비활성화. 다시 켤 때 이미지 주소를 넣어요 (이전: /images/popup/notice-20261124.png)
+  var IMAGE = '/images/popup/notice-20270101.png';
   var LINK = '';
-  var VERSION = '20261124';
-  var ALT = '안내사항: 번개장터 상점 일시 이용 제한 안내, 카카오톡 구매·문의는 정상 운영';
-  var W = 864, H = 1112;   // 이미지 가로·세로 픽셀 (비율을 맞추는 데 써요)
+  var VERSION = '20270101';
+  var START = '2027-01-01T00:00:00+09:00';   // 이 시각(한국 시간)부터 떠요. 비우면 바로 떠요
+  var END = '';                              // 이 시각부터 안 떠요. 비우면 계속 떠요
+  var ALT = '안내사항: 2027년 새해 인사. 지난 한 해 찾아 주셔서 감사합니다. 구매와 문의는 카카오톡으로 남겨 주세요.';
+  var W = 864, H = 1106;   // 이미지 가로·세로 픽셀 (비율을 맞추는 데 써요)
 
   if (!IMAGE) return;
+  var now = Date.now();
+  if (START && now < Date.parse(START)) return;
+  if (END && now >= Date.parse(END)) return;
   var SEEN = 'rito_popup_seen', NEVER = 'rito_popup_never';
   function get(store, k) { try { return window[store].getItem(k); } catch (e) { return null; } }
   function set(store, k, v) { try { window[store].setItem(k, v); } catch (e) {} }

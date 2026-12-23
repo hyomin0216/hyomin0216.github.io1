@@ -252,7 +252,7 @@ def page(head, body, sk="post"):
 <head>
 {head}
 <script src="/analytics.js" async></script>
-<script src="/popup.js?v=20261222" defer></script>
+<script src="/popup.js?v=20270101" defer></script>
 </head>
 <body>
 <div id="pageLoader" class="pl" role="status" aria-live="polite">
