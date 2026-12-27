@@ -6,7 +6,31 @@
   <atom:link href="https://www.rito0223.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>디스코드 서버 세팅·서버부스트·니트로·보안 정보 가이드</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:23:22 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:09:44 +0900</lastBuildDate>
+  <item>
+   <title>디스코드 인증 코드가 안 올 때 이렇게 해보세요</title>
+   <link>https://www.rito0223.com/blog/discord-verification-code/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-verification-code/</guid>
+   <category>디스코드 사용법</category>
+   <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드 인증 코드가 안 오거나 틀렸다고 나올 때 해결하는 방법을 상황별로 정리했어요. 이메일 인증 메일 다시 보내기, 문자 코드가 안 올 때, 인증 앱 6자리 코드가 안 맞을 때, 휴대폰을 바꿔서 로그인이 막혔을 때 백업 코드로 들어가는 법까지 그림으로 담았어요.</description>
+  </item>
+  <item>
+   <title>디스코드를 깔았다면 이 설정 7가지부터 바꿔보세요</title>
+   <link>https://www.rito0223.com/blog/discord-settings-guide/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-settings-guide/</guid>
+   <category>디스코드 사용법</category>
+   <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드를 처음 깔았을 때 바꿔 두면 편한 설정 7가지를 그림으로 정리했어요. 마이크와 소음 억제, 알림, 모르는 사람 DM 막기, 자동 실행 끄기, 단축키, 하드웨어 가속, 2단계 인증까지 담았고, 2026년에 이름이 바뀐 설정 메뉴가 어디로 갔는지도 알려드려요.</description>
+  </item>
+  <item>
+   <title>디스코드 피닉스로 바꾸면 앱이 정말 가벼워질까요?</title>
+   <link>https://www.rito0223.com/blog/discord-phoenix/</link>
+   <guid isPermaLink="true">https://www.rito0223.com/blog/discord-phoenix/</guid>
+   <category>디스코드 사용법</category>
+   <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+   <description>디스코드가 앱을 새로 만든 ‘피닉스(Phoenix)’를 공개했어요. 기존 앱과 뭐가 다른지, 지금 누가 쓸 수 있는지, PC와 휴대폰에서 켜고 되돌리는 방법, 메뉴가 안 보일 때 확인할 것, 무료 계정은 언제 쓸 수 있는지까지 그림으로 정리했어요.</description>
+  </item>
   <item>
    <title>디스코드에서 전화번호 인증이 필요하다고 뜰 때 이렇게 하면 돼요</title>
    <link>https://www.rito0223.com/blog/discord-phone-verification/</link>
