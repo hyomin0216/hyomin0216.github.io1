@@ -10,13 +10,13 @@
  *   - 다시 보지 않기: 이 기기에서는 같은 팝업이 다시 안 떠요.
  */
 (function () {
-  var IMAGE = '/images/popup/notice-20270101.png';
+  var IMAGE = '/images/popup/newyear-2027.png';
   var LINK = '';
-  var VERSION = '20270101';
+  var VERSION = '20270101b';
   var START = '2027-01-01T00:00:00+09:00';   // 이 시각(한국 시간)부터 떠요. 비우면 바로 떠요
   var END = '';                              // 이 시각부터 안 떠요. 비우면 계속 떠요
-  var ALT = '안내사항: 2027년 새해 인사. 지난 한 해 찾아 주셔서 감사합니다. 구매와 문의는 카카오톡으로 남겨 주세요.';
-  var W = 864, H = 1106;   // 이미지 가로·세로 픽셀 (비율을 맞추는 데 써요)
+  var ALT = '2027 새해 복 많이 받으세요. 많은 고객님들 덕분에 리뷰 300개 이상을 달성했습니다. 한 분 한 분 남겨 주신 후기, 진심으로 감사합니다. 새해에는 바라시는 일 모두 이루시고, 웃을 일 많은 한 해 보내시길 바랍니다. 김효민 드림.';
+  var W = 1080, H = 1440;   // 이미지 가로·세로 픽셀 (비율을 맞추는 데 써요)
 
   if (!IMAGE) return;
   var now = Date.now();
@@ -33,7 +33,7 @@
   var css = '' +
     '.rp-dim{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.66);display:flex;align-items:center;justify-content:center;padding:20px;animation:rpIn .25s ease-out}' +
     '.rp-pop{position:relative;width:min(420px,100%);border-radius:16px;overflow:hidden;background:#141414;border:1px solid #2A2A2A;box-shadow:0 24px 60px rgba(0,0,0,.6);animation:rpUp .3s ease-out;font-family:"Plus Jakarta Sans","Noto Sans KR",system-ui,sans-serif}' +
-    '.rp-img{display:block;width:100%;background:#000}' +
+    '.rp-img{display:block;width:100%;background:#C13C35}' +
     '.rp-img img{display:block;width:100%;height:auto;max-height:calc(100vh - 120px);max-height:calc(100dvh - 120px);object-fit:contain}' +
     '.rp-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:20px;line-height:1;cursor:pointer}' +
     '.rp-bar{display:flex;border-top:1px solid #2A2A2A}' +
