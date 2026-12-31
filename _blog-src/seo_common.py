@@ -58,7 +58,7 @@ ICONS = """<link rel="icon" href="https://www.rito0223.com/favicon.ico" sizes="4
 <link rel="manifest" href="https://www.rito0223.com/site.webmanifest">"""
 
 
-def head_meta(title, desc, url, og_type="website", extra=""):
+def head_meta(title, desc, url, og_type="website", extra="", image=OG_IMAGE, image_alt="Rito0223 디스코드 서버제작·니트로·서버부스트"):
     return f"""<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
@@ -80,14 +80,14 @@ def head_meta(title, desc, url, og_type="website", extra=""):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image" content="{image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
+<meta property="og:image:alt" content="{image_alt}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
-<meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image" content="{image}">
 {extra}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" media="print" onload="this.media='all'">

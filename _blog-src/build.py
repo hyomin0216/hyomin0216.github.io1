@@ -35,6 +35,7 @@ POSTS_DIR = os.path.join(HERE, "posts")
 KST = ZoneInfo("Asia/Seoul")
 HOME_MODIFIED = "2026-11-02"   # 메인 페이지를 고치면 이 날짜도 바꿔 주세요
 SERVICE_MODIFIED = "2026-11-02"
+SERVICE_MODIFIED_BY_PAGE = {"discord-nitro": "2026-12-31"}   # 특정 서비스 페이지만 고쳤을 때 여기에 날짜를 적어 주세요
 esc = html.escape
 import skeleton
 SK_MARKUP = {"post": skeleton.blog_post(), "list": skeleton.blog_list(), "main": skeleton.main()}
@@ -121,7 +122,7 @@ def load_posts():
                 sys.exit(f"[오류] {name}: '{k}' 값이 비어 있어요")
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", meta["slug"]):
             sys.exit(f"[오류] {name}: slug는 영문 소문자·숫자·하이픈(-)만 쓸 수 있어요 → {meta['slug']}")
-        for k in ("date", "updated"):
+        for k in ("date", "updated", "checked"):
             if meta.get(k) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta[k]):
                 sys.exit(f"[오류] {name}: {k}는 2026-10-26 같은 형식이어야 해요 → {meta[k]}")
         if meta.get("draft"):
@@ -281,6 +282,42 @@ def breadcrumb(items):
     return {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
 
+# ---------------------------------------------------------------- 함께 보면 좋은 글
+RELATED_COUNT = 4
+
+
+def _words(p):
+    text = f"{p.get('seo_title') or ''} {p['title']} {p['keywords']}".lower()
+    return {w for w in re.findall(r"[a-z0-9가-힣]+", text) if len(w) > 1 and w not in ("디스코드", "디코", "방법", "하는")}
+
+
+def link_related(posts):
+    """주제가 가까운 글을 골라 p["related"]에 넣어요. 다른 글에서 링크를 적게 받은 글일수록 먼저 골라서,
+    아무 데서도 연결되지 않는 글이 없게 해요."""
+    words = {p["slug"]: _words(p) for p in posts}
+    body_links = {p["slug"]: set(re.findall(r'href="/blog/([a-z0-9-]+)/', p["body"])) - {p["slug"]} for p in posts}
+    freq, inbound = {}, {p["slug"]: 0 for p in posts}
+    for ws in words.values():
+        for w in ws:
+            freq[w] = freq.get(w, 0) + 1
+    for links in body_links.values():
+        for s in links:
+            if s in inbound:
+                inbound[s] += 1
+    for p in sorted(posts, key=lambda x: x["slug"]):
+        me = p["slug"]
+
+        def score(o):
+            s = sum(math.log(len(posts) / freq[w]) for w in words[me] & words[o["slug"]])
+            s += 2 if o["category"] == p["category"] else 0
+            s += 2 if me in body_links[o["slug"]] else 0
+            s -= 3 if o["slug"] in body_links[me] else 0   # 본문에 이미 링크한 글은 뒤로
+            return s + 6 / (1 + inbound[o["slug"]])
+
+        p["related"] = sorted((o for o in posts if o["slug"] != me), key=lambda o: (-score(o), o["slug"]))[:RELATED_COUNT]
+        for o in p["related"]:
+            inbound[o["slug"]] += 1
+
 # ---------------------------------------------------------------- 글 페이지
 def render_post(p, posts):
     url = f"{SITE}/blog/{p['slug']}/"
@@ -290,12 +327,15 @@ def render_post(p, posts):
              f'<meta property="article:section" content="{esc(p["category"])}">\n')
     if p["keywords"]:
         extra = f'<meta name="keywords" content="{esc(p["keywords"])}">\n' + extra
+    og_rel = f"/images/blog/{p['slug']}/og.jpg"
+    og_img = SITE + og_rel if os.path.exists(os.path.join(ROOT, og_rel.lstrip("/"))) else OG_IMAGE
     graph = [
         {"@type": "BlogPosting", "@id": url + "#article", "headline": p["title"], "description": p["description"],
-         "image": ([SITE + b["img"]["src"] for b in p["content"] if isinstance(b, dict) and "img" in b and b["img"]["src"].startswith("/")] + [OG_IMAGE]), "url": url, "mainEntityOfPage": url,
+         "image": ([SITE + b["img"]["src"] for b in p["content"] if isinstance(b, dict) and "img" in b and b["img"]["src"].startswith("/")] + [og_img]), "url": url, "mainEntityOfPage": url,
          "datePublished": iso(p["date"]), "dateModified": iso(p["updated"]), "inLanguage": "ko-KR",
          "articleSection": p["category"], "keywords": p["keywords"], "wordCount": p["chars"],
-         "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+         "author": {"@type": "Organization", "@id": SITE + "/#org", "name": "리토", "url": SITE + "/about/"}, "publisher": {"@id": SITE + "/#org"},
+         **({"citation": [u for _, u in p["sources"]]} if p["sources"] else {}),
          "isPartOf": {"@id": SITE + "/blog/#blog"},
          "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".post h1", ".tldr"]}},
         ORG,
@@ -303,7 +343,7 @@ def render_post(p, posts):
     ]
     if p["faq"]:
         graph.append(faq_schema(url, p["faq"]))
-    head = (head_meta(esc(title), esc(p.get("meta_description") or p["description"]), url, og_type="article", extra=extra)
+    head = (head_meta(esc(title), esc(p.get("meta_description") or p["description"]), url, og_type="article", extra=extra, image=og_img, image_alt=esc(p["title"]))
             + f'\n<link rel="stylesheet" href="/blog/blog.css?v={ASSET_V}">\n' + ld_json(graph))
 
     tldr = ""
@@ -336,12 +376,12 @@ def render_post(p, posts):
         prods += PD_DIALOG + '<script type="application/json" id="pd-data">' + PD_DATA + '</script>'
     cd_html = f"<p>{cd}</p>" if cd else ""
     cta = f'''<div class="cta-card"><h2>{ct}</h2>{cd_html}{prods}<div class="cta-btns"><a class="btn btn-kakao" href="{KAKAO}" target="_blank" rel="noopener">{ICON_CHAT}카카오톡 문의</a><a class="btn btn-line" href="{cu}">{cl}</a></div></div>'''
-    others = [o for o in posts if o["slug"] != p["slug"]]
-    rel = [o for o in others if o["category"] == p["category"]] + [o for o in others if o["category"] != p["category"]]
+    rel = p["related"]
     related = ('<section class="post-section" aria-labelledby="rel-h"><h2 id="rel-h">함께 보면 좋은 글</h2><div class="related">'
-               + "".join(f'<a href="/blog/{o["slug"]}/">{esc(o["title"])}<small>{esc(o["category"])} · {dot(o["date"])}</small></a>' for o in rel[:2])
+               + "".join(f'<a href="/blog/{o["slug"]}/">{esc(o["title"])}<small>{esc(o["category"])} · {dot(o["date"])}</small></a>' for o in rel)
                + "</div></section>") if rel else ""
     updated = f' · <span>{kdate(p["updated"])} 수정</span>' if p["updated"] != p["date"] else ""
+    checked = f'<span>· {kdate(p["checked"])} 디스코드 공식 문서로 수치 확인</span>' if p.get("checked") else ""
     toc_items = p["toc"] + ([("faq", "자주 묻는 질문")] if p["faq"] else [])
     toc = "".join(f'<li><a href="#{hid}">{esc(t)}</a></li>' for hid, t in toc_items)
 
@@ -355,7 +395,7 @@ def render_post(p, posts):
 <span class="chip">{esc(p["category"])}</span>
 <h1>{esc(p["title"])}</h1>
 <p class="lead">{esc(p["description"])}</p>
-<p class="meta"><time datetime="{iso(p["date"])}">{kdate(p["date"])}</time> 작성{updated}<span>· 리토(Rito0223)</span></p>
+<p class="meta"><time datetime="{iso(p["date"])}">{kdate(p["date"])}</time> 작성{updated}<span>· <a href="/about/">리토(Rito0223)</a></span>{checked}</p>
 {tldr}
 <div class="post-body">
 {p["body"]}
@@ -489,7 +529,7 @@ def render_sitemap(posts):
     <image:image><image:loc>{OG_IMAGE}</image:loc><image:title>Rito0223 디스코드 서버제작·니트로·서버부스트</image:title></image:image>{imgs}
   </url>''']
     for path in ("about", "discord-server-creation", "discord-nitro", "discord-server-boost"):
-        rows.append(f"  <url><loc>{SITE}/{path}/</loc><lastmod>{SERVICE_MODIFIED}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
+        rows.append(f"  <url><loc>{SITE}/{path}/</loc><lastmod>{SERVICE_MODIFIED_BY_PAGE.get(path, SERVICE_MODIFIED)}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
     rows.append(f"  <url><loc>{SITE}/blog/</loc><lastmod>{latest}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>")
     for p in posts:
         rows.append(f"  <url><loc>{SITE}/blog/{p['slug']}/</loc><lastmod>{p['updated']}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>")
@@ -534,7 +574,7 @@ def render_llms(posts):
 
 ### 디스코드 니트로
 - 니트로 베이직: 모든 서버에서 커스텀 이모지·스티커, 파일 업로드 50MB, 서버 부스트 미포함
-- 니트로: 파일 업로드 500MB, HD 스트리밍(최대 4K 60fps), 서버 부스트 2개 + 추가 부스트 30% 할인, 애니메이션 아바타·프로필
+- 니트로: 파일 업로드 1GB, HD 스트리밍(최대 4K 60fps), 서버 부스트 2개 + 추가 부스트 30% 할인, 애니메이션 아바타·프로필
 - 구매: 원하는 종류와 기간을 카카오톡 또는 번개장터로 알려주면 안내
 
 ### 디스코드 서버부스트 (디스코드 공식 기준)
@@ -701,6 +741,7 @@ def main():
     slugs = [p["slug"] for p in posts]
     if len(slugs) != len(set(slugs)):
         sys.exit("[오류] slug가 겹치는 글이 있어요")
+    link_related(posts)
     print(f"글 {len(posts)}개를 빌드합니다 → {ROOT}")
     for p in posts:
         write(f"blog/{p['slug']}/index.html", render_post(p, posts))

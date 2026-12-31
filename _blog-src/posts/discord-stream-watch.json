@@ -6,7 +6,7 @@
   "meta_description": "디스코드 방송은 음성 채널의 LIVE 표시를 누르면 볼 수 있어요. 크게 보기, 방송 소리만 조절하기, 끊김·검은 화면 해결법까지 정리했어요.",
   "category": "디스코드 사용법",
   "date": "2026-12-05",
-  "updated": "2026-12-05",
+  "updated": "2026-12-31",
   "keywords": "디스코드 방송, 디스코드 방송 보기, 디스코드 방송 시청, 디코 방송, 디스코드 방송 소리, 디스코드 방송 끊김, 디스코드 방송 검은화면, 디스코드 라이브",
   "draft": false,
   "cta": "server",
@@ -27,7 +27,7 @@
       "html": "<figure class=\"dg\"><svg class=\"dg-w\" viewBox=\"0 0 720 94\" role=\"img\" aria-label=\"디스코드 방송을 보는 네 단계\"><defs><marker id=\"dgA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" class=\"dg-ah\"/></marker></defs><rect class=\"dg-box dg-on\" x=\"8\" y=\"10\" width=\"164\" height=\"74\" rx=\"14\"/><text class=\"dg-t-on\" x=\"26\" y=\"43.0\">LIVE 표시 찾기</text><text class=\"dg-s-on\" x=\"26\" y=\"63.0\">음성 채널 이름 옆</text><line class=\"dg-ln\" x1=\"174\" y1=\"47\" x2=\"184\" y2=\"47\" marker-end=\"url(#dgA)\"/><rect class=\"dg-box\" x=\"186\" y=\"10\" width=\"164\" height=\"74\" rx=\"14\"/><text class=\"dg-t\" x=\"204\" y=\"43.0\">방송 보기 누르기</text><text class=\"dg-s\" x=\"204\" y=\"63.0\">채널에 같이 들어가요</text><line class=\"dg-ln\" x1=\"352\" y1=\"47\" x2=\"362\" y2=\"47\" marker-end=\"url(#dgA)\"/><rect class=\"dg-box\" x=\"364\" y=\"10\" width=\"164\" height=\"74\" rx=\"14\"/><text class=\"dg-t\" x=\"382\" y=\"43.0\">창 크기 바꾸기</text><text class=\"dg-s\" x=\"382\" y=\"63.0\">팝아웃·전체 화면</text><line class=\"dg-ln\" x1=\"530\" y1=\"47\" x2=\"540\" y2=\"47\" marker-end=\"url(#dgA)\"/><rect class=\"dg-box\" x=\"542\" y=\"10\" width=\"164\" height=\"74\" rx=\"14\"/><text class=\"dg-t\" x=\"560\" y=\"43.0\">방송 음량 조절</text><text class=\"dg-s\" x=\"560\" y=\"63.0\">목소리와 따로</text></svg><svg class=\"dg-n\" viewBox=\"0 0 360 306\" role=\"img\" aria-label=\"디스코드 방송을 보는 네 단계\"><defs><marker id=\"dgA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" class=\"dg-ah\"/></marker></defs><rect class=\"dg-box dg-on\" x=\"8\" y=\"8\" width=\"344\" height=\"62\" rx=\"14\"/><circle class=\"dg-num-on\" cx=\"38\" cy=\"39.0\" r=\"14\"/><text class=\"dg-numt-on\" x=\"38\" y=\"44.0\" text-anchor=\"middle\">1</text><text class=\"dg-t-on\" x=\"64\" y=\"35.0\">LIVE 표시 찾기</text><text class=\"dg-s-on\" x=\"64\" y=\"55.0\">음성 채널 이름 옆</text><line class=\"dg-ln\" x1=\"180.0\" y1=\"71\" x2=\"180.0\" y2=\"83\" marker-end=\"url(#dgA)\"/><rect class=\"dg-box\" x=\"8\" y=\"84\" width=\"344\" height=\"62\" rx=\"14\"/><circle class=\"dg-num\" cx=\"38\" cy=\"115.0\" r=\"14\"/><text class=\"dg-numt\" x=\"38\" y=\"120.0\" text-anchor=\"middle\">2</text><text class=\"dg-t\" x=\"64\" y=\"111.0\">방송 보기 누르기</text><text class=\"dg-s\" x=\"64\" y=\"131.0\">채널에 같이 들어가요</text><line class=\"dg-ln\" x1=\"180.0\" y1=\"147\" x2=\"180.0\" y2=\"159\" marker-end=\"url(#dgA)\"/><rect class=\"dg-box\" x=\"8\" y=\"160\" width=\"344\" height=\"62\" rx=\"14\"/><circle class=\"dg-num\" cx=\"38\" cy=\"191.0\" r=\"14\"/><text class=\"dg-numt\" x=\"38\" y=\"196.0\" text-anchor=\"middle\">3</text><text class=\"dg-t\" x=\"64\" y=\"187.0\">창 크기 바꾸기</text><text class=\"dg-s\" x=\"64\" y=\"207.0\">팝아웃·전체 화면</text><line class=\"dg-ln\" x1=\"180.0\" y1=\"223\" x2=\"180.0\" y2=\"235\" marker-end=\"url(#dgA)\"/><rect class=\"dg-box\" x=\"8\" y=\"236\" width=\"344\" height=\"62\" rx=\"14\"/><circle class=\"dg-num\" cx=\"38\" cy=\"267.0\" r=\"14\"/><text class=\"dg-numt\" x=\"38\" y=\"272.0\" text-anchor=\"middle\">4</text><text class=\"dg-t\" x=\"64\" y=\"263.0\">방송 음량 조절</text><text class=\"dg-s\" x=\"64\" y=\"283.0\">목소리와 따로</text></svg><figcaption>디스코드 방송은 음성 채널에서 LIVE 표시를 찾아 누르기만 하면 돼요.</figcaption></figure>"
     },
     {
-      "h2": "PC에서 방송 보는 법"
+      "h2": "PC에서 디스코드 방송은 어떻게 보나요?"
     },
     {
       "img": {
@@ -51,7 +51,7 @@
       "p": "DM 통화 중에 친구가 화면을 공유한 경우에는 통화 화면에 방송이 바로 떠요."
     },
     {
-      "h2": "휴대폰에서 방송 보는 법"
+      "h2": "휴대폰으로도 방송을 볼 수 있나요?"
     },
     {
       "ol": [
@@ -64,7 +64,7 @@
       "p": "휴대폰은 데이터를 꽤 많이 써요. 길게 볼 거라면 와이파이에서 보세요."
     },
     {
-      "h2": "방송을 크게 보거나 따로 띄우려면"
+      "h2": "방송을 크게 보거나 따로 띄우려면 어떻게 하나요?"
     },
     {
       "ul": [
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "h2": "방송 소리만 따로 조절하려면"
+      "h2": "방송 소리만 줄일 수 있나요?"
     },
     {
       "p": "방송 소리(게임 소리, 영상 소리)가 너무 커서 친구 목소리가 안 들릴 때가 있죠. 방송 화면을 우클릭하면(휴대폰은 길게 누르기) **방송 음량**이 따로 있어요. 친구 목소리는 그대로 두고 방송 소리만 줄일 수 있어요."
@@ -86,11 +86,11 @@
       ]
     },
     {
-      "h2": "방송이 끊기거나 안 보일 때"
+      "h2": "방송이 끊기거나 검은 화면이면 어떻게 하나요?"
     },
     {
       "ul": [
-        "**검은 화면만 보여요**: 사용자 설정 → 고급(또는 음성 및 비디오)에서 하드웨어 가속을 껐다 켜 보세요. 방송하는 쪽 문제일 수도 있으니 다른 사람도 검은 화면인지 물어보세요",
+        "**검은 화면만 보여요**: 사용자 설정 → 시스템(예전 앱은 고급 또는 음성 및 비디오)에서 하드웨어 가속을 껐다 켜 보세요. 방송하는 쪽 문제일 수도 있으니 다른 사람도 검은 화면인지 물어보세요",
         "**뚝뚝 끊기거나 흐려요**: 화질은 방송하는 사람이 정하고, 시청하는 쪽은 인터넷 속도에 따라 자동으로 낮아져요. 다른 다운로드나 영상 탭을 닫아 보세요",
         "**LIVE 표시가 안 보여요**: 그 음성 채널을 볼 권한이 없거나, 방송이 이미 끝났을 수 있어요",
         "**방송 보기를 눌러도 반응이 없어요**: 음성 채널 입장이 막힌 상태일 수 있어요. ([RTC 연결 중 해결법](/blog/discord-rtc-connecting-fix/))"
@@ -130,6 +130,12 @@
     {
       "q": "디스코드 방송 소리가 안 들려요.",
       "a": "방송하는 사람이 화면공유할 때 소리 공유를 켜야 방송 소리가 나와요. 켜져 있다면 방송 음량이 0인지 확인하세요."
+    }
+  ],
+  "sources": [
+    {
+      "name": "디스코드 공식: 방송과 화면공유",
+      "url": "https://support.discord.com/hc/en-us/articles/360040816151"
     }
   ]
 }

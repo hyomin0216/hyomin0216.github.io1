@@ -124,5 +124,11 @@
       "q": "게임하는 중이라고 프로필에 뜨게 하려면요?",
       "a": "사용자 설정 → 활동 개인정보 보호에서 활동 상태 공유를 켜면 디스코드가 하고 있는 게임을 프로필에 보여 줘요."
     }
+  ],
+  "sources": [
+    {
+      "name": "디스코드 공식 블로그: 액티비티로 같이 게임하고 영상 보기",
+      "url": "https://discord.com/blog/server-activities-games-voice-watch-together"
+    }
   ]
 }

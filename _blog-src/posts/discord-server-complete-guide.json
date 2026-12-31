@@ -209,5 +209,15 @@
       "q": "디스코드 서버 세팅을 맡길 수 있나요?",
       "a": "네. 리토(Rito0223) 서버제작으로 채널·역할·권한·봇·보안까지 목적에 맞게 맡길 수 있어요. 일반은 4,000원부터, 프리미엄은 10,000원이에요."
     }
+  ],
+  "sources": [
+    {
+      "name": "디스코드 공식: 서버 설정 안내",
+      "url": "https://support.discord.com/hc/en-us/articles/33023827550359"
+    },
+    {
+      "name": "디스코드 공식: 권한 설정 FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/206029707"
+    }
   ]
 }

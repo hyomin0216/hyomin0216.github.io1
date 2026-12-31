@@ -194,5 +194,14 @@
       "a": "네. Rito0223에서 채널·역할·권한·봇·디자인까지 목적에 맞게 세팅해 드려요. 일반 4,000원부터, 프리미엄은 10,000원입니다."
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "name": "디스코드 공식: 서버 설정 안내",
+      "url": "https://support.discord.com/hc/en-us/articles/33023827550359"
+    },
+    {
+      "name": "디스코드 공식: 권한 설정 FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/206029707"
+    }
+  ]
 }
