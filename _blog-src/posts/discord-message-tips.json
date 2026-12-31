@@ -133,5 +133,15 @@
       "q": "옛날 디스코드 메시지는 어떻게 찾아요?",
       "a": "PC는 오른쪽 위 검색창, 휴대폰은 돋보기를 눌러 검색해요. from:, in:, has:link 같은 필터를 붙이면 더 빨리 찾을 수 있어요."
     }
+  ],
+  "sources": [
+    {
+      "name": "디스코드 공식: 메시지 수정하기",
+      "url": "https://support.discord.com/hc/en-us/articles/207618817"
+    },
+    {
+      "name": "디스코드 공식: 메시지 고정 FAQ",
+      "url": "https://support.discord.com/hc/en-us/articles/221421867"
+    }
   ]
 }

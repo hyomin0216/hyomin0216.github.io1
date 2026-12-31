@@ -1,7 +1,7 @@
 {
   "slug": "discord-account-security",
   "title": "디스코드 계정이 해킹당하지 않으려면 이것부터 설정하세요",
-  "seo_title": "디스코드 계정 보안: 비밀번호·2단계 인증",
+  "seo_title": "디스코드 계정 보안 설정, 해킹 막는 법",
   "description": "디스코드(디코) 계정을 지키는 법을 적었어요. 비밀번호 바꾸는 곳, 2단계 인증 켜는 법과 백업 코드, 로그인된 기기 정리, 계정이 해킹됐을 때 순서대로 할 일까지 담았어요.",
   "meta_description": "디스코드 비밀번호 바꾸는 곳과 2단계 인증 켜는 법, 해킹당했을 때 순서대로 할 일까지. 백업 코드와 로그인 기기 정리도 같이 적었어요.",
   "category": "운영 팁",
@@ -153,8 +153,12 @@
   ],
   "sources": [
     {
-      "name": "디스코드 고객센터",
-      "url": "https://support.discord.com/hc/ko"
+      "name": "디스코드 공식: 2단계 인증 설정",
+      "url": "https://support.discord.com/hc/en-us/articles/219576828"
+    },
+    {
+      "name": "디스코드 공식: 2단계 인증 코드를 잃어버렸을 때",
+      "url": "https://support.discord.com/hc/en-us/articles/115001221072"
     }
   ]
 }

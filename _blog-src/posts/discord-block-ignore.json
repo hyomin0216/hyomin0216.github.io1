@@ -131,5 +131,15 @@
       "q": "무시하기와 차단은 뭐가 달라요?",
       "a": "무시하기는 친구를 유지한 채 상대 메시지와 알림만 숨기고, 상대에게 알리지 않아요. 차단은 친구가 끊기고 DM과 친구 요청이 막혀요."
     }
+  ],
+  "sources": [
+    {
+      "name": "디스코드 공식: 차단과 개인정보 설정",
+      "url": "https://support.discord.com/hc/en-us/articles/217916488"
+    },
+    {
+      "name": "디스코드 공식: 사용자 무시하기",
+      "url": "https://support.discord.com/hc/en-us/articles/28084948873623"
+    }
   ]
 }

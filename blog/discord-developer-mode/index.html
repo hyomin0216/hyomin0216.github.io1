@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>디스코드 개발자 모드 켜기·ID 복사 | Rito(리토)</title>
-<meta name="description" content="디스코드 개발자 모드는 설정 → 고급에서 켜요. 사용자·서버·채널 ID 복사하는 법과 ID가 필요한 경우, 개발자 포털 주의점까지 정리했어요.">
+<meta name="description" content="디스코드 개발자 모드는 설정 → 개발자(예전 앱은 고급)에서 켜요. 사용자·서버·채널 ID 복사하는 법과 ID가 필요한 경우, 개발자 포털 주의점까지 정리했어요.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Rito0223">
 <link rel="canonical" href="https://www.rito0223.com/blog/discord-developer-mode/">
@@ -25,25 +25,25 @@
 <meta property="og:site_name" content="리토 Rito0223">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="디스코드 개발자 모드 켜기·ID 복사 | Rito(리토)">
-<meta property="og:description" content="디스코드 개발자 모드는 설정 → 고급에서 켜요. 사용자·서버·채널 ID 복사하는 법과 ID가 필요한 경우, 개발자 포털 주의점까지 정리했어요.">
+<meta property="og:description" content="디스코드 개발자 모드는 설정 → 개발자(예전 앱은 고급)에서 켜요. 사용자·서버·채널 ID 복사하는 법과 ID가 필요한 경우, 개발자 포털 주의점까지 정리했어요.">
 <meta property="og:url" content="https://www.rito0223.com/blog/discord-developer-mode/">
-<meta property="og:image" content="https://www.rito0223.com/images/brand/og-image.png">
+<meta property="og:image" content="https://www.rito0223.com/images/blog/discord-developer-mode/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rito0223 디스코드 서버제작·니트로·서버부스트">
+<meta property="og:image:alt" content="디스코드 개발자 모드를 켜면 ID를 바로 복사할 수 있어요">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="디스코드 개발자 모드 켜기·ID 복사 | Rito(리토)">
-<meta name="twitter:description" content="디스코드 개발자 모드는 설정 → 고급에서 켜요. 사용자·서버·채널 ID 복사하는 법과 ID가 필요한 경우, 개발자 포털 주의점까지 정리했어요.">
-<meta name="twitter:image" content="https://www.rito0223.com/images/brand/og-image.png">
+<meta name="twitter:description" content="디스코드 개발자 모드는 설정 → 개발자(예전 앱은 고급)에서 켜요. 사용자·서버·채널 ID 복사하는 법과 ID가 필요한 경우, 개발자 포털 주의점까지 정리했어요.">
+<meta name="twitter:image" content="https://www.rito0223.com/images/blog/discord-developer-mode/og.jpg">
 <meta name="keywords" content="디스코드 개발자 모드, 디스코드 개발자, 디스코드 ID 복사, 디스코드 사용자 ID, 디스코드 서버 ID, 디코 개발자 모드, 디스코드 개발자 포털, 디스코드 봇 만들기">
 <meta property="article:published_time" content="2026-11-25T00:00:00+09:00">
-<meta property="article:modified_time" content="2026-11-25T00:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-31T00:00:00+09:00">
 <meta property="article:section" content="디스코드 사용법">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"></noscript>
-<link rel="stylesheet" href="/blog/blog.css?v=938f0ddf">
+<link rel="stylesheet" href="/blog/blog.css?v=c843e962">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -56,22 +56,28 @@
    "image": [
     "https://www.rito0223.com/images/blog/discord-developer-mode/dev-mode.webp",
     "https://www.rito0223.com/images/blog/discord-developer-mode/copy-id.webp",
-    "https://www.rito0223.com/images/brand/og-image.png"
+    "https://www.rito0223.com/images/blog/discord-developer-mode/og.jpg"
    ],
    "url": "https://www.rito0223.com/blog/discord-developer-mode/",
    "mainEntityOfPage": "https://www.rito0223.com/blog/discord-developer-mode/",
    "datePublished": "2026-11-25T00:00:00+09:00",
-   "dateModified": "2026-11-25T00:00:00+09:00",
+   "dateModified": "2026-12-31T00:00:00+09:00",
    "inLanguage": "ko-KR",
    "articleSection": "디스코드 사용법",
    "keywords": "디스코드 개발자 모드, 디스코드 개발자, 디스코드 ID 복사, 디스코드 사용자 ID, 디스코드 서버 ID, 디코 개발자 모드, 디스코드 개발자 포털, 디스코드 봇 만들기",
-   "wordCount": 1174,
+   "wordCount": 1189,
    "author": {
-    "@id": "https://www.rito0223.com/#org"
+    "@type": "Organization",
+    "@id": "https://www.rito0223.com/#org",
+    "name": "리토",
+    "url": "https://www.rito0223.com/about/"
    },
    "publisher": {
     "@id": "https://www.rito0223.com/#org"
    },
+   "citation": [
+    "https://support.discord.com/hc/en-us/articles/206346498"
+   ],
    "isPartOf": {
     "@id": "https://www.rito0223.com/blog/#blog"
    },
@@ -161,7 +167,7 @@
      "name": "디스코드 개발자 모드는 어디서 켜요?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "PC는 사용자 설정 → 고급 → 개발자 모드, 휴대폰은 화면 아래쪽 내 프로필 → 톱니바퀴 → 고급 → 개발자 모드에서 켜요."
+      "text": "PC는 사용자 설정 → 개발자(예전 앱은 고급) → 개발자 모드, 휴대폰은 화면 아래쪽 내 프로필 → 톱니바퀴 → 개발자 → 개발자 모드에서 켜요."
      }
     },
     {
@@ -253,14 +259,14 @@
 <span class="chip">디스코드 사용법</span>
 <h1>디스코드 개발자 모드를 켜면 ID를 바로 복사할 수 있어요</h1>
 <p class="lead">디스코드(디코) 개발자 모드를 PC·모바일에서 켜는 법과, 켜면 생기는 ID 복사 기능, 봇 설정·신고할 때 ID가 필요한 경우, 직접 봇을 만들 때 쓰는 개발자 포털과 봇 토큰 주의점까지 적었어요.</p>
-<p class="meta"><time datetime="2026-11-25T00:00:00+09:00">2026년 11월 25일</time> 작성<span>· 리토(Rito0223)</span></p>
-<aside class="tldr" aria-label="핵심 요약"><p class="tldr-h">핵심 요약</p><ul><li>개발자 모드는 사용자 설정 → 고급에서 켜요. 휴대폰도 설정 안 고급 메뉴에 있어요.</li><li>켜면 사람, 서버, 채널, 메시지를 우클릭(휴대폰은 길게 누르기)했을 때 ‘ID 복사’가 생겨요.</li><li>ID는 봇 설정, 로그 확인, 디스코드 신고 때 많이 써요. 사용자명을 바꿔도 숫자 ID는 그대로예요.</li><li>직접 봇을 만들려면 개발자 포털(discord.com/developers)에서 앱을 만들어요. 봇 토큰은 비밀번호처럼 절대 남에게 주면 안 돼요.</li></ul></aside>
+<p class="meta"><time datetime="2026-11-25T00:00:00+09:00">2026년 11월 25일</time> 작성 · <span>2026년 12월 31일 수정</span><span>· <a href="/about/">리토(Rito0223)</a></span></p>
+<aside class="tldr" aria-label="핵심 요약"><p class="tldr-h">핵심 요약</p><ul><li>개발자 모드는 사용자 설정 → 개발자(예전 앱은 고급)에서 켜요. 안 보이면 설정 검색창에 ‘개발자’를 넣으세요.</li><li>켜면 사람, 서버, 채널, 메시지를 우클릭(휴대폰은 길게 누르기)했을 때 ‘ID 복사’가 생겨요.</li><li>ID는 봇 설정, 로그 확인, 디스코드 신고 때 많이 써요. 사용자명을 바꿔도 숫자 ID는 그대로예요.</li><li>직접 봇을 만들려면 개발자 포털(discord.com/developers)에서 앱을 만들어요. 봇 토큰은 비밀번호처럼 절대 남에게 주면 안 돼요.</li></ul></aside>
 <div class="post-body">
 <p>봇 설정 안내를 보다 보면 “여기에 채널 ID를 넣으세요”, “서버 ID를 복사하세요” 같은 말이 자주 나와요. 그런데 디스코드 어디를 봐도 ID 복사 버튼이 안 보이죠. 개발자 모드를 켜야 나오는 기능이라서 그래요.</p>
 <p>이름 때문에 어려워 보이지만, 개발자가 아니어도 그냥 켜 두고 써도 되는 설정이에요.</p>
 <h2 id="디스코드-개발자-모드는-어떻게-켜나요">디스코드 개발자 모드는 어떻게 켜나요?</h2>
-<figure><picture><source media="(max-width: 600px)" srcset="/images/blog/discord-developer-mode/dev-mode-m.webp"><img src="/images/blog/discord-developer-mode/dev-mode.webp" alt="디스코드 사용자 설정 고급 메뉴의 개발자 모드 스위치" width="1200" height="720" loading="lazy" decoding="async"></picture><figcaption>① 사용자 설정 → 고급 ② 개발자 모드 켜기</figcaption></figure>
-<ul><li><strong>PC·웹</strong>: 왼쪽 아래 톱니바퀴(사용자 설정) → 앱 설정의 <strong>고급</strong> → <strong>개발자 모드</strong> 켜기</li><li><strong>휴대폰</strong>: 화면 아래쪽 내 프로필 → 오른쪽 위 톱니바퀴 → <strong>고급</strong> → <strong>개발자 모드</strong> 켜기</li></ul>
+<figure><picture><source media="(max-width: 600px)" srcset="/images/blog/discord-developer-mode/dev-mode-m.webp"><img src="/images/blog/discord-developer-mode/dev-mode.webp" alt="디스코드 사용자 설정 개발자 메뉴의 개발자 모드 스위치" width="1200" height="720" loading="lazy" decoding="async"></picture><figcaption>① 사용자 설정 → 개발자 ② 개발자 모드 켜기</figcaption></figure>
+<ul><li><strong>PC·웹</strong>: 왼쪽 아래 톱니바퀴(사용자 설정) → <strong>개발자</strong>(예전 앱은 고급) → <strong>개발자 모드</strong> 켜기</li><li><strong>휴대폰</strong>: 화면 아래쪽 내 프로필 → 오른쪽 위 톱니바퀴 → <strong>개발자</strong>(예전 앱은 고급) → <strong>개발자 모드</strong> 켜기</li></ul>
 <p>켜도 화면이 바뀌거나 계정에 문제가 생기지 않아요. 메뉴에 ‘ID 복사’ 항목이 하나 더 생길 뿐이에요.</p>
 <h2 id="개발자-모드를-켜면-뭐가-생기나요">개발자 모드를 켜면 뭐가 생기나요?</h2>
 <figure><picture><source media="(max-width: 600px)" srcset="/images/blog/discord-developer-mode/copy-id-m.webp"><img src="/images/blog/discord-developer-mode/copy-id.webp" alt="디스코드에서 사용자 이름을 우클릭해 사용자 ID 복사를 누르는 화면" width="1200" height="720" loading="lazy" decoding="async"></picture><figcaption>개발자 모드를 켜면 우클릭 메뉴 맨 아래에 ‘ID 복사’가 생겨요</figcaption></figure>
@@ -277,8 +283,8 @@
 <h2 id="봇-세팅이-막막하다면">봇 세팅이 막막하다면</h2>
 <p>입장 인사, 역할 자동 지급, 인증, 로그처럼 ID를 여러 개 넣어야 하는 봇 세팅은 처음이면 시간이 꽤 걸려요. 서버 구조부터 봇 연결까지 한 번에 맞추고 싶다면 <a href="/discord-server-creation/">디스코드 서버제작</a>으로 맡기셔도 돼요.</p>
 </div>
-<section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드 개발자 모드는 어디서 켜요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>PC는 사용자 설정 → 고급 → 개발자 모드, 휴대폰은 화면 아래쪽 내 프로필 → 톱니바퀴 → 고급 → 개발자 모드에서 켜요.</p></details><details class="faq-item"><summary><span>개발자 모드를 켜면 위험한가요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>아니요. 메뉴에 ID 복사 항목이 생길 뿐이고 계정이나 화면에는 변화가 없어요.</p></details><details class="faq-item"><summary><span>디스코드 서버 ID는 어떻게 복사해요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>개발자 모드를 켠 뒤 왼쪽 서버 아이콘을 우클릭(휴대폰은 길게 누르기)하고 &#x27;서버 ID 복사&#x27;를 누르면 돼요.</p></details><details class="faq-item"><summary><span>디스코드 사용자 ID는 바뀌나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>아니요. 숫자 ID는 계정이 만들어질 때 정해지고, 사용자명을 바꿔도 그대로예요.</p></details><details class="faq-item"><summary><span>디스코드 봇은 어디서 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>개발자 포털(discord.com/developers)에서 앱과 봇을 만들고 초대 링크로 서버에 넣어요. 봇을 계속 움직이게 하려면 코드를 짜서 서버에서 실행해야 해요.</p></details></section>
-
+<section class="post-section" id="faq" aria-labelledby="faq-h"><h2 id="faq-h">자주 묻는 질문</h2><details class="faq-item"><summary><span>디스코드 개발자 모드는 어디서 켜요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>PC는 사용자 설정 → 개발자(예전 앱은 고급) → 개발자 모드, 휴대폰은 화면 아래쪽 내 프로필 → 톱니바퀴 → 개발자 → 개발자 모드에서 켜요.</p></details><details class="faq-item"><summary><span>개발자 모드를 켜면 위험한가요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>아니요. 메뉴에 ID 복사 항목이 생길 뿐이고 계정이나 화면에는 변화가 없어요.</p></details><details class="faq-item"><summary><span>디스코드 서버 ID는 어떻게 복사해요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>개발자 모드를 켠 뒤 왼쪽 서버 아이콘을 우클릭(휴대폰은 길게 누르기)하고 &#x27;서버 ID 복사&#x27;를 누르면 돼요.</p></details><details class="faq-item"><summary><span>디스코드 사용자 ID는 바뀌나요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>아니요. 숫자 ID는 계정이 만들어질 때 정해지고, 사용자명을 바꿔도 그대로예요.</p></details><details class="faq-item"><summary><span>디스코드 봇은 어디서 만들어요?</span><svg class="faq-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary><p>개발자 포털(discord.com/developers)에서 앱과 봇을 만들고 초대 링크로 서버에 넣어요. 봇을 계속 움직이게 하려면 코드를 짜서 서버에서 실행해야 해요.</p></details></section>
+<div class="sources">참고 자료<ul><li><a href="https://support.discord.com/hc/en-us/articles/206346498" target="_blank" rel="noopener">디스코드 공식: 사용자·서버·메시지 ID 찾기</a></li></ul>세부 수치는 디스코드 정책에 따라 바뀔 수 있어요.</div>
 <div class="cta-card"><h2>서버 세팅, 직접 하기 번거롭다면</h2><div class="cta-prods"><a class="cta-prod best" href="/#product-premium" data-product="premium"><img src="/images/premium/1.webp" alt="프리미엄 서버제작 상품 사진" width="56" height="56" loading="lazy"><span class="cp-t"><span class="cp-n">프리미엄 서버제작<em>추천</em></span><span class="cp-p">10,000원<small>맞춤 제작</small></span></span><svg class="cp-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a><a class="cta-prod" href="/#product-basic" data-product="basic"><img src="/images/thumbs/basic.webp" alt="일반 서버제작 상품 사진" width="56" height="56" loading="lazy"><span class="cp-t"><span class="cp-n">일반 서버제작</span><span class="cp-p">4,000원<small>기본 구성</small></span></span><svg class="cp-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a></div><dialog id="pd" aria-labelledby="pdTitle">
 <div class="pd-wrap">
 <button type="button" class="pd-close" id="pdClose" aria-label="닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></button>
@@ -307,7 +313,7 @@
 </div>
 </div>
 </dialog><script type="application/json" id="pd-data">{"premium": {"title": "디스코드 서버제작 (프리미엄)", "price": "10,000원", "note": "맞춤 제작", "tags": ["rocket", "as"], "desc": "#디스코드\n\n🏆상품 판매 450회 돌파!! 🏆\n\n✨ Rito 상점 ✨\n\n함께한 3년, 함께할 300년\n번개장터 디스코드 관련 1등 샵 rito0223입니다!\n\n👑 프리미엄 디스코드 서버제작 & 기존 서버 수정\n\n기존 서버제작과는 다른 서비스를 가지고 왔습니다\n\n✔️ 출고시간 1시간 이내\n       ㄴ 기존 24시간 이내 -> 1시간으로 단축\n\n✔️ 출고 후 수정 5회 가능\n       ㄴ 기존 0회 수정 -> 5회 수정 가능\n\n✔️ 제작 후 무제한 수정 가능\n       ㄴ 기존 5회 수정 -> 무제한 수정 가능\n\n✔️ 유행하는 이모지 추가\n       ㄴ 유행에 맞는 이모지 추가!\n\n✔️ 모든 봇 세팅\n       ㄴ 어떤 봇이던 세팅해드립니다\n\n✔️ 테러 방지봇\n       ㄴ 테러 방지봇도 추가해드려요\n\n✔️ 이모티콘, 특수문자로 더 이쁘게 채널 제작!\n       ㄴ 텍스트만 있는 채널보다 100배 이뻐지는 채널\n\n✔️ 테러 방지를 위한 모든 행동 로그화\n       ㄴ 다수의 로그 채널을 세팅해 해당 채널들을 통해 모든 행동을 감시해 테러를 방지\n\n✔️ 프리미엄 고객 문의 최우선\n       ㄴ 프리미엄 서버제작을 구매해주신 고객님의 문의 지원을 최우선으로 답장\n\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n\n차원이 다른 빠른 출고,\n더 예쁘게 채널 설정,\n체계적인 역할 설정,\n테러 방지 시스템 설정,\n출고 후 5회 수정 가능,\n제작 후 무제한 수정 가능,\n\n완전한 프리미엄으로 보답드리겠습니다.", "list": ["출고시간 1시간 이내", "출고 후 수정 5회 가능", "제작 후 무제한 수정 가능", "유행하는 이모지 추가", "이모티콘, 특수문자로 더 이쁘게 채널 제작!", "모든 봇 세팅", "테러 방지를 위한 모든 행동 로그화", "테러 방지봇", "프리미엄 고객 문의 최우선"], "images": [{"src": "https://www.rito0223.com/images/premium/1.png", "alt": "디스코드 서버제작 프리미엄 상세 1"}, {"src": "https://www.rito0223.com/images/premium/2.png", "alt": "디스코드 서버제작 프리미엄 상세 2"}, {"src": "https://www.rito0223.com/images/premium/3.png", "alt": "디스코드 서버제작 프리미엄 상세 3"}, {"src": "https://www.rito0223.com/images/premium/4.png", "alt": "디스코드 서버제작 프리미엄 상세 4"}, {"src": "https://www.rito0223.com/images/premium/5.png", "alt": "디스코드 서버제작 프리미엄 상세 5"}, {"src": "https://www.rito0223.com/images/premium/6.png", "alt": "디스코드 서버제작 프리미엄 상세 6"}, {"src": "https://www.rito0223.com/images/premium/7.png", "alt": "디스코드 서버제작 프리미엄 상세 7"}], "bunjang": "https://go.bgzt.link/9pou6p", "more": "https://www.rito0223.com/discord-server-creation/"}, "basic": {"title": "디스코드 서버제작 (일반)", "price": "4,000원", "note": "기본 구성", "tags": [], "desc": "기본 채널 구조와 권한, 봇 1종 연동으로 서버를 빠르게 완성해 드립니다. 처음 서버를 만드시는 분께 적합합니다.", "list": ["기본 채널·카테고리 구성", "기본 역할·권한 설정", "봇 1종 기본 연동"], "images": [{"src": "https://media.bunjang.co.kr/product/245685708_1_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 문의·투표·운영시간 채널 구성 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_2_1789573703_w900.jpg", "alt": "번개장터 디스코드 전문 상점 판매 400회 돌파"}, {"src": "https://media.bunjang.co.kr/product/245685708_3_1789573703_w900.jpg", "alt": "번개장터 거래 내역 450건·후기 300건 이상"}, {"src": "https://media.bunjang.co.kr/product/245685708_4_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 이벤트·티켓·상품 카테고리 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_5_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 명령어·권한부여·음성채널 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_6_1789573703_w900.jpg", "alt": "디스코드 서버제작 일반 - 상단배너·이벤트·커뮤니티 예시"}, {"src": "https://media.bunjang.co.kr/product/245685708_7_1789573703_w900.jpg", "alt": "Rito0223 번개장터 상점 가입 정보"}, {"src": "https://media.bunjang.co.kr/product/245685708_8_1789573703_w900.jpg", "alt": "Rito0223 기부 인증"}, {"src": "https://media.bunjang.co.kr/product/245685708_9_1789573703_w900.jpg", "alt": "Rito0223 기부금 결제 완료 내역"}], "bunjang": "https://go.bgzt.link/f98msp", "more": "https://www.rito0223.com/discord-server-creation/"}, "_tags": {"rocket": "<span class=\"tag tag-rocket\" data-tag=\"rocket\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2\"><\/path><path d=\"M9 15l-3-3c1.8-5 6-9 13-9 0 7-4 11.2-9 13z\"><\/path><circle cx=\"15\" cy=\"9\" r=\"1.6\"><\/circle><\/svg>로켓지급<\/span>", "as": "<span class=\"tag tag-as\" data-tag=\"as\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"><\/path><path d=\"m9 12 2 2 4-4\"><\/path><\/svg>무상 AS<\/span>"}}</script><div class="cta-btns"><a class="btn btn-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a><a class="btn btn-line" href="/discord-server-creation/">디스코드 서버제작 자세히 보기</a></div></div>
-<section class="post-section" aria-labelledby="rel-h"><h2 id="rel-h">함께 보면 좋은 글</h2><div class="related"><a href="/blog/discord-verification-code/">디스코드 인증 코드가 안 올 때 이렇게 해보세요<small>디스코드 사용법 · 2026.12.28</small></a><a href="/blog/discord-settings-guide/">디스코드를 깔았다면 이 설정 7가지부터 바꿔보세요<small>디스코드 사용법 · 2026.12.28</small></a></div></section>
+<section class="post-section" aria-labelledby="rel-h"><h2 id="rel-h">함께 보면 좋은 글</h2><div class="related"><a href="/blog/discord-poll/">디스코드 투표는 봇 없이도 바로 만들 수 있어요<small>디스코드 사용법 · 2026.12.10</small></a><a href="/blog/discord-games-activities/">디스코드로 통화하면서 친구와 바로 게임할 수 있어요<small>디스코드 사용법 · 2026.11.17</small></a><a href="/blog/discord-web-login-download/">디스코드는 설치하지 않아도 웹에서 바로 쓸 수 있어요<small>디스코드 사용법 · 2026.11.03</small></a><a href="/blog/discord-overlay/">디스코드 오버레이가 게임에서 안 보일 때 이렇게 해보세요<small>디스코드 사용법 · 2026.11.17</small></a></div></section>
 <a class="back" href="/blog/">← 블로그 전체 글 보기</a>
 </article>
 <aside class="toc" aria-label="목차">
@@ -330,6 +336,6 @@
 <a class="mbar-kakao" href="https://pf.kakao.com/_mSqYxj/chat" target="_blank" rel="noopener"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5 21l4.3-2.4c.9.2 1.8.4 2.7.4 5.5 0 10-3.6 10-8s-4.5-8-10-8z"></path></svg>카카오톡 문의</a>
 <a class="mbar-bj" href="https://m.bunjang.co.kr/shops/78481327/products" target="_blank" rel="noopener">번개장터 상점</a>
 </div>
-<script src="/blog/blog.js?v=938f0ddf" defer></script>
+<script src="/blog/blog.js?v=c843e962" defer></script>
 </body>
 </html>
